@@ -1,63 +1,76 @@
 ---
-title: "CBAM wchodzi na konstrukcje stalowe — co projekt rozszerzenia od 2028 oznacza dla producentów wyrobów budowlanych"
-reviewed: "2026-06-04"
+title: "CBAM obejmie 417 wyrobów przetworzonych od 2028 r. Które wyroby budowlane ze stali znalazły się w uzgodnionym wykazie?"
+reviewed: "2026-12-11"
 date: "2026-06-04"
 author: "Mikołaj Junosza-Szaniawski | Redakcja NowyCPR.pl | Multicert Sp. z o.o."
 category: "Środowisko"
 tags: ["CBAM", "stal konstrukcyjna", "emisje wbudowane", "import", "ślad węglowy", "CPR 2024"]
-excerpt: "Komisja Europejska zaproponowała objęcie granicznym mechanizmem węglowym CBAM około 180 wyrobów przetworzonych od 2028 — w tym konstrukcji stalowych, łączników, profili i prefabrykowanych budynków ze stali. Wyjaśniamy, czym CBAM różni się od obowiązków CPR na ten sam wyrób i dlaczego o koszcie decydują emisje kupowanej stali, a nie fabrykacja."
+excerpt: "Rada UE i Parlament Europejski wstępnie uzgodniły, że od 1 stycznia 2028 r. CBAM obejmie dodatkowo 417 wyrobów przetworzonych ze stali lub aluminium. Uzgodniony wykaz obejmuje m.in. budynki prefabrykowane i moduły budowlane ze stali, gwoździe, siatki, zawiasy i okucia do drzwi i okien. Konstrukcje stalowe, rury i śruby są już objęte CBAM. Wyjaśniamy, czym obowiązki CBAM różnią się od obowiązków wynikających z CPR."
 image_url: /images/blog/cbam-konstrukcje-stalowe-rozszerzenie-2028.jpg
 template: "regulacja"
 sources:
-  - Projekt COM(2025) 989 i legislacja CBAM — DG TAXUD|https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en
-  - Rozporządzenie (UE) 2023/956 ustanawiające CBAM — pełny tekst (PL)|https://eur-lex.europa.eu/eli/reg/2023/956/oj/pol
-  - Rozporządzenie (UE) 2024/3110 (CPR) — pełny tekst (PL)|https://eur-lex.europa.eu/eli/reg/2024/3110/oj/pol
+  - Rada UE, komunikat prasowy z 1 grudnia 2026 r. o porozumieniu w sprawie CBAM|https://www.consilium.europa.eu/pl/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/
+  - Rada UE, dokument 16912/26 z 9 grudnia 2026 r. — tekst kompromisu z wykazem kodów CN (w języku angielskim)|https://data.consilium.europa.eu/doc/document/ST-16912-2026-INIT/en/pdf
+  - Komisja Europejska, komunikat IP/26/2634 z 1 grudnia 2026 r.|https://ec.europa.eu/commission/presscorner/detail/pl/ip_26_2634
+  - Rozporządzenie (UE) 2023/956 ustanawiające CBAM, załącznik I|https://eur-lex.europa.eu/eli/reg/2023/956/oj/pol
+  - Rozporządzenie (UE) 2024/3110 (CPR), pełny tekst|https://eur-lex.europa.eu/eli/reg/2024/3110/oj/pol
 ---
 
-# CBAM wchodzi na konstrukcje stalowe — co projekt rozszerzenia od 2028 oznacza dla producentów wyrobów budowlanych
+# CBAM obejmie 417 wyrobów przetworzonych od 2028 r. Które wyroby budowlane ze stali znalazły się w uzgodnionym wykazie?
 
-Przez pierwsze lata graniczny mechanizm węglowy CBAM obejmował stal surową i półwyroby. To się zmienia. **17 grudnia 2025** Komisja Europejska opublikowała [projekt (COM(2025) 989)](https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en) rozszerzający CBAM **w dół łańcucha wartości** — na wyroby przetworzone i gotowe zawierające stal i aluminium. Dla producentów konstrukcji stalowych i innych metalowych wyrobów budowlanych to projekt, który warto zrozumieć już teraz.
+**Aktualizacja z 11 grudnia 2026 r.** Pierwsza wersja tego artykułu z czerwca 2026 r. opisywała wniosek Komisji i błędnie wskazywała konstrukcje stalowe, rury i śruby jako wyroby, które CBAM obejmie dopiero od 2028 r. Te wyroby są już objęte CBAM. Artykuł opisuje teraz porozumienie Rady i Parlamentu z 1 grudnia 2026 r. oraz tekst kompromisu z 9 grudnia 2026 r.
 
-## Co proponuje Komisja
+**W skrócie:**
 
-Projekt zmienia [rozporządzenie CBAM (UE) 2023/956](https://eur-lex.europa.eu/eli/reg/2023/956/oj/pol), dodając około **180 wyrobów przetworzonych**. Wybrano je dlatego, że łączą **wysokie ryzyko ucieczki emisji** z **wysoką zawartością stali lub aluminium** — średnio około 79 procent masy. Rozszerzenie miałoby obowiązywać od **1 stycznia 2028**. Projekt zaostrza też reguły **przeciwdziałania obchodzeniu** — na przykład traktuje złom i wybrane półwyroby jako prekursory, by ukrócić nieprawidłowe deklaracje.
+- Od 1 stycznia 2028 r. mechanizm dostosowywania cen na granicach z uwzględnieniem emisji CO₂ (CBAM) obejmie dodatkowo **417 wyrobów przetworzonych** ze stali lub aluminium. Wniosek Komisji z grudnia 2025 r. przewidywał 180 wyrobów.
+- **Konstrukcje stalowe (pozycja 7308 Nomenklatury scalonej, CN), rury, śruby (7318) i ścianki szczelne są już objęte CBAM.**
+- Wśród nowych pozycji są **budynki prefabrykowane i moduły budowlane ze stali**, gwoździe, siatki i ogrodzenia, liny stalowe oraz zawiasy i okucia do drzwi i okien.
+- **CBAM i CPR to odrębne przepisy.** Spełnienie wymagań CPR i oznakowanie wyrobu znakiem CE nie zwalniają importera z obowiązków wynikających z CBAM.
 
-Trzeba podkreślić: to **projekt**. Musi przejść zwykłą procedurę ustawodawczą Unii, więc dokładna lista wyrobów i daty mogą się jeszcze zmienić. Kierunek jest jednak jednoznaczny.
+## Co uzgodniły Rada i Parlament?
 
-### Które wyroby budowlane są na celowniku
+Komisja Europejska przedstawiła 17 grudnia 2025 r. wniosek COM(2025) 989 w sprawie rozszerzenia CBAM na wyroby przetworzone. Rada i Parlament 1 grudnia 2026 r. wstępnie uzgodniły zmianę [rozporządzenia (UE) 2023/956](https://eur-lex.europa.eu/eli/reg/2023/956/oj/pol). Komitet Stałych Przedstawicieli zatwierdził 9 grudnia 2026 r. ostateczny tekst kompromisu, a Rada udostępniła go wraz z wykazem kodów CN ([dokument 16912/26](https://data.consilium.europa.eu/doc/document/ST-16912-2026-INIT/en/pdf)). Według [komunikatu Rady](https://www.consilium.europa.eu/pl/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/), [komunikatu Komisji](https://ec.europa.eu/commission/presscorner/detail/pl/ip_26_2634) i tekstu kompromisu porozumienie obejmuje:
 
-| Rodzina | Przykłady z projektu |
+- **417 wyrobów przetworzonych od 1 stycznia 2028 r.** Według Komisji większość pozycji stanowią wyroby przemysłowe, w których łączny udział stali i aluminium wynosi średnio prawie 80%. Według komunikatu Komisji wyroby wybrano według trzech kryteriów. Koszt emisji stanowi co najmniej 5% kosztu wyrobu. Udział przywozu w unijnym rynku tego wyrobu wynosi co najmniej 10% w ujęciu ilościowym. Emisje z produkcji wynoszą co najmniej 150 tys. ton CO₂.
+- **Sprzedaż na odległość.** Od 1 lipca 2028 r. przepisy o upoważnionym zgłaszającym CBAM obejmą także importerów, którzy przywożą towary w ramach sprzedaży na odległość. O zwolnieniu decyduje łączna masa netto towarów wliczanych do progu, przywiezionych przez importera w roku kalendarzowym, a nie masa pojedynczej przesyłki.
+- **Przeciwdziałanie obchodzeniu przepisów.** Komisja otrzyma szersze uprawnienia do przeciwdziałania nadużyciom i praktykom polegającym na przesuwaniu zasobów.
+
+**Porozumienie wymaga jeszcze formalnego przyjęcia** przez Parlament i Radę. Zgodnie z tekstem kompromisu rozporządzenie wejdzie w życie trzeciego dnia po publikacji w Dzienniku Urzędowym UE, a rozszerzony wykaz towarów będzie stosowany od 1 stycznia 2028 r. Zgodnie z obowiązującymi przepisami sprzedaż certyfikatów CBAM rozpocznie się 1 lutego 2027 r., a pierwszą deklarację CBAM za 2026 r. należy złożyć do 30 września 2027 r.
+
+## Które wyroby budowlane ze stali obejmie CBAM?
+
+W lewej kolumnie podajemy wyroby z żeliwa i stali wymienione w [załączniku I do rozporządzenia (UE) 2023/956](https://eur-lex.europa.eu/eli/reg/2023/956/oj/pol), a w prawej – wybrane wyroby stosowane w budownictwie, które dodaje [tekst kompromisu](https://data.consilium.europa.eu/doc/document/ST-16912-2026-INIT/en/pdf) (załącznik I). Symbol „ex” przed kodem wskazuje, że CBAM obejmuje tylko część towarów z tego kodu, opisaną w wykazie.
+
+| Wyroby już objęte CBAM (załącznik I) | Wybrane wyroby dodane od 1 stycznia 2028 r. |
 |---|---|
-| Wyroby z żeliwa i stali | Konstrukcje stalowe, profile zamknięte, rury, ścianki szczelne, materiały kolejowe |
-| Metale przetworzone | Śruby, wkręty, gwoździe, siatki i ogrodzenia, okucia |
-| Meble metalowe i budynki | Meble na ramie metalowej oraz prefabrykowane budynki zawierające stal lub aluminium |
+| Konstrukcje i części konstrukcji z żeliwa lub stali (7308), z wyłączeniem budynków prefabrykowanych | Pozostałe budynki prefabrykowane wykonane całkowicie lub głównie z żeliwa lub stali (9406 90 38), moduły budowlane ze stali (9406 20 00) |
+| Ścianki szczelne i spawane kształtowniki (7301), elementy torów kolejowych (7302) | Gwoździe, pinezki i podobne artykuły z żeliwa lub stali, z wyłączeniem artykułów z główkami z miedzi (7317 00) |
+| Rury, przewody rurowe i profile drążone (7303–7306), łączniki rur (7307) | Siatki, ogrodzenia i kraty z drutu stalowego, blacha cięto-ciągniona (wybrane kody 7314) |
+| Zbiorniki i pojemniki (7309–7310), pojemniki na gaz sprężony lub skroplony (7311 00) | Splotki, liny i kable z żeliwa lub stali, nieizolowane elektrycznie (7312 10) |
+| Wkręty, śruby, nakrętki i nity (7318), pozostałe artykuły z żeliwa lub stali (7326) | Zawiasy, okucia do drzwi i okien, samozamykacze do drzwi (ex 8302) |
 
-Dla branży budowlanej najważniejsze są dwie pierwsze rodziny: konstrukcje stalowe oraz łączniki i kotwy — czyli wyroby, które wielu producentów już dziś wprowadza na rynek na podstawie norm zharmonizowanych i znaku CE.
+Producent, który przywozi do UE konstrukcje, rury lub łączniki ze stali, podlega więc obowiązkom wynikającym z CBAM już teraz. Obowiązek sprawozdawczy obejmował te wyroby od 1 października 2023 r., a od 1 stycznia 2026 r. trwa okres docelowy, w którym rozlicza się emisje wbudowane. Importer jest zwolniony z tych obowiązków, jeżeli łączna masa netto przywiezionych przez niego towarów wliczanych do progu nie przekracza 50 t w roku kalendarzowym (art. 2a i załącznik VII do rozporządzenia 2023/956). Odrębnie obowiązują wyłączenia według kraju pochodzenia towarów.
 
-## CBAM a CPR — dwa różne reżimy na ten sam wyrób
+Pozycja 7308 wyłącza budynki prefabrykowane z zakresu konstrukcji stalowych. Od 1 stycznia 2028 r. CBAM obejmie budynki prefabrykowane odpowiadające kodom i opisom z pozycji 9406 w wykazie. Rozszerzenie obejmie także elementy przywożone spoza UE na potrzeby produkcji, np. okucia, zawiasy i liny.
 
-To rozróżnienie jest źródłem największych nieporozumień. **CPR** (rozporządzenie [(UE) 2024/3110](https://eur-lex.europa.eu/eli/reg/2024/3110/oj/pol)) odpowiada za **właściwości użytkowe** wyrobu budowlanego, deklarację właściwości użytkowych, znak CE i system oceny AVS. **CBAM** to instrument **graniczny**: nakłada cenę węglową na **emisje wbudowane** wyrobu przy jego przywozie do Unii, tak aby importer ponosił koszt zbliżony do tego, który producent unijny ponosi w systemie handlu uprawnieniami do emisji.
+## Czym obowiązki CBAM różnią się od obowiązków CPR?
 
-To są dwa odrębne reżimy, które **nie zastępują się nawzajem**. Konstrukcja stalowa może jednocześnie podlegać ocenie AVS i znakowi CE według CPR oraz — po przyjęciu rozszerzenia — rozliczeniu CBAM przy imporcie. Obowiązkowość normy zharmonizowanej dla konstrukcyjnych wyrobów metalowych opisaliśmy osobno w artykule [Stal konstrukcyjna w nowym CPR](/blog/stal-konstrukcyjna-cpr-2024-obowiazkowa-norma); tutaj skupiamy się na warstwie węglowej.
+[Rozporządzenie (UE) 2024/3110](https://eur-lex.europa.eu/eli/reg/2024/3110/oj/pol) (CPR) określa zasady deklarowania właściwości użytkowych wyrobu budowlanego, oznakowania CE i oceny zgodności. Obowiązki te spoczywają na producencie, który wprowadza wyrób do obrotu, bez względu na miejsce produkcji. CBAM obejmuje przywóz określonych towarów z państw trzecich na obszar celny Unii oraz dostawy na szelf kontynentalny i do wyłącznej strefy ekonomicznej państw członkowskich na warunkach określonych w art. 2 ust. 2 rozporządzenia 2023/956. Upoważniony zgłaszający CBAM przekazuje do umorzenia certyfikaty odpowiadające emisjom wbudowanym w te towary. Sama sprzedaż w UE wyrobu wytworzonego w UE nie powoduje obowiązków CBAM. Jeżeli jednak produkt powstały w procedurze uszlachetniania czynnego zostaje dopuszczony do obrotu w Unii, upoważniony zgłaszający CBAM rozlicza emisje wbudowane w przywiezione materiały objęte CBAM, z których ten produkt powstał.
 
-## Jeden mechanizm decyduje o koszcie
+Te przepisy nie zastępują się wzajemnie. Producent wprowadzający do obrotu wyrób budowlany objęty normą zharmonizowaną utrzymaną w mocy na podstawie art. 95 ust. 3 rozporządzenia 2024/3110 sporządza deklarację właściwości użytkowych i umieszcza oznakowanie CE na warunkach rozporządzenia (UE) nr 305/2011, także wtedy, gdy wyrób wytworzono poza UE. Jeżeli ten wyrób jest jednocześnie towarem objętym CBAM, przy jego przywozie upoważniony zgłaszający CBAM rozlicza także emisje wbudowane. Podstawę deklaracji dla konstrukcyjnych wyrobów metalowych opisaliśmy w artykule [Stal konstrukcyjna a nowy CPR](/blog/stal-konstrukcyjna-cpr-2024-obowiazkowa-norma).
 
-Najważniejszy punkt do zapamiętania: dla wyrobów przetworzonych CBAM przypisywałby emisje wbudowane **wyłącznie prekursorom stalowym i aluminiowym** użytym w wyrobie — a **nie** Twojej fabrykacji, spawaniu czy montażowi. Innymi słowy, ekspozycja CBAM to w istocie emisje wbudowane **metalu, który kupujesz**.
+Dane o emisjach są potrzebne zarówno do rozliczenia CBAM, jak i do deklaracji sporządzanej według CPR. Zgodnie z art. 15 ust. 3 lit. a) CPR deklaracja właściwości użytkowych i zgodności obejmuje od 8 stycznia 2026 r. skutki zmiany klimatu wymienione w załączniku II lit. a)–d). Dotyczy to deklaracji sporządzanych według rozporządzenia 2024/3110, także na podstawie europejskiej oceny technicznej. Wyroby, których właściwości użytkowe deklaruje się według norm zharmonizowanych utrzymanych w mocy na podstawie art. 95 ust. 3 CPR, nadal podlegają przepisom rozporządzenia (UE) nr 305/2011. Dane huty o emisjach mogą posłużyć upoważnionemu zgłaszającemu CBAM do rozliczenia emisji wbudowanych, a producentowi do obliczeń w deklaracji środowiskowej wyrobu (EPD) i w deklaracji właściwości użytkowych i zgodności. Każde z tych obliczeń wykonuje się metodą właściwą dla danego dokumentu.
 
-Konsekwencja jest praktyczna: **dane emisyjne dostawcy stali stają się czynnikiem napędzającym koszt CBAM**. Producent kupujący niskoemisyjną stal z pieca łukowego elektrycznego, ze zweryfikowanymi danymi, poniesie znacznie niższy rachunek niż ten, kto nie udokumentuje pochodzenia i intensywności emisyjnej swoich wsadów — przy identycznym wyrobie gotowym.
+## Od czego zależy koszt CBAM dla wyrobu przetworzonego?
 
-## Co powinien zrobić producent konstrukcji stalowych
+Według wniosku Komisji emisje wbudowane wyrobu przetworzonego oblicza się wyłącznie dla zawartych w nim prekursorów (materiałów wsadowych), przede wszystkim stali i aluminium. Nie obejmują one emisji z cięcia, spawania ani montażu. Tekst kompromisu z 9 grudnia 2026 r. utrzymuje tę zasadę: emisje wbudowane w wyroby przetworzone ogranicza się do emisji zawartych w materiałach wsadowych (prekursorach). Uwzględnia się materiały wsadowe pochodzące z państw trzecich, które nie są wyłączone z CBAM na podstawie załącznika III.
 
-Trzy działania mają sens niezależnie od tego, kiedy projekt stanie się prawem:
+Emisyjność stali wpływa na liczbę certyfikatów, które upoważniony zgłaszający CBAM przekazuje do umorzenia. Koszt zależy także od ceny certyfikatów, korekty z tytułu bezpłatnego przydziału uprawnień w Unii i odliczenia opłaty emisyjnej faktycznie uiszczonej w państwie trzecim. Producent, który kupuje stal wytopioną w piecu łukowym wraz ze zweryfikowanymi danymi o emisjach, może ponieść niższy koszt niż producent bez dokumentów potwierdzających pochodzenie stali i jej emisyjność. Warunkiem jest, aby obliczenie na podstawie danych rzeczywistych dało niższą należność niż obliczenie na podstawie wartości domyślnych.
 
-1. **Zmapuj wsady stalowe.** Które huty, które trasy produkcji (wielki piec czy piec łukowy), które kraje pochodzenia. To dane, które będą napędzać ekspozycję w 2028.
-2. **Żądaj od dostawców zweryfikowanych danych emisyjnych**, a nie tylko atestów hutniczych. Te same dane na poziomie instalacji wspierają deklarację środowiskową wyrobu (EPD) i pozycję CBAM.
-3. **Preferuj niskoemisyjną, dobrze udokumentowaną stal.** Gdy dwaj dostawcy są poza tym równi, zweryfikowana niskoemisyjna stal staje się mierzalną przewagą kosztową od 2028.
+## Jakie dane producent powinien zebrać przed 2028 r.?
 
-Mapowanie danych jest przydatne tak czy inaczej — pokrywa się z tym, czego producent potrzebuje do deklaracji środowiskowej wyrobu i do obowiązkowej deklaracji śladu węglowego, którą CPR 2024/3110 wprowadza do informacji o wyrobie.
+1. **Źródła stali.** Huty, technologia wytwarzania (wielki piec i konwertor tlenowy albo piec łukowy) i kraje pochodzenia.
+2. **Zweryfikowane dane o emisjach od dostawców**, a nie tylko świadectwa odbioru. Dane dotyczące instalacji służą zarówno do rozliczenia CBAM, jak i do opracowania EPD.
+3. **Kody CN przywożonych wyrobów i elementów.** Należy porównać je z wykazem w tekście kompromisu, zwłaszcza w przypadku budynków prefabrykowanych, siatek, gwoździ, lin oraz okuć i zawiasów przywożonych spoza UE.
 
-## Podsumowanie
-
-Rozszerzenie CBAM na wyroby przetworzone wciąż jest projektem, ale jego logika jest prosta i trwała: o koszcie granicznym decyduje **emisyjność stali**, nie sama obróbka. Producenci konstrukcji stalowych, którzy już teraz uporządkują dane o pochodzeniu i śladzie węglowym swojej stali, wejdą w 2028 rok przygotowani — i z przewagą wobec konkurencji, która tego nie zrobi.
-
-Jeśli masz pytania o wymagania i przebieg weryfikacji deklaracji środowiskowej wyrobu w kontekście obowiązków CPR, [napisz do nas](mailto:biuro@multicert.pl).
+Szczegółowy opis porozumienia zamieściliśmy na portalu EPD Polska: [CBAM obejmie 417 wyrobów przetworzonych od 2028 r.](https://epd.org.pl/cbam-wyroby-przetworzone-2028-konstrukcje-stalowe/) Pytania o wymagania i przebieg weryfikacji deklaracji środowiskowej wyrobu prosimy kierować na adres [biuro@multicert.pl](mailto:biuro@multicert.pl).
