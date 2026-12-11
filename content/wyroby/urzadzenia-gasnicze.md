@@ -33,6 +33,8 @@ Rodzina obejmuje: systemy sygnalizacji pożarowej (SSP) – centrale, czujniki d
 | Automatyczne systemy tłumienia wybuchu | EN 16750 |
 | Dysze zraszaczowe | EN 12259-3 |
 | Stałe urządzenia pianowe | EN 13565-1 |
+| Hydranty wewnętrzne z wężem półsztywnym | EN 671-1 |
+| Hydranty wewnętrzne z wężem płasko składanym | EN 671-2 |
 
 ## System AVS i certyfikacja
 
@@ -106,7 +108,7 @@ Producent klapy dymowej (EN 12101-2) deklaruje:
 
 ## Checklist producenta
 
-- [ ] Zidentyfikować właściwą normę EN (EN 54-x, EN 12259-x, EN 12094-x, EN 12101-x, EN 16750) dla każdego wyrobu
+- [ ] Zidentyfikować właściwą normę EN (EN 54-x, EN 12259-x, EN 12094-x, EN 12101-x, EN 16750, EN 671-x) dla każdego wyrobu
 - [ ] Nawiązać kontakt z [CNBOP-PIB](https://www.cnbop.pl) (NB 1438) jako wiodącą polską jednostką notyfikowaną dla wyrobów ppoż.
 - [ ] Przeprowadzić pełne badanie ITT pod nadzorem jednostki notyfikowanej (AVS 1)
 - [ ] Wdrożyć system FPC z kompletną dokumentacją procesu produkcji i badań kontrolnych
