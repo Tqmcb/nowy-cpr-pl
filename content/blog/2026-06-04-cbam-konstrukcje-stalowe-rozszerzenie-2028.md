@@ -1,4 +1,5 @@
 ---
+# VALIDATED-CPR: 2026-12-11 (lata 2027-2028 dotyczą CBAM, nie planu prac CPR; jedyna data CPR to 8.01.2026, art. 15 ust. 3)
 title: "CBAM obejmie 417 wyrobów przetworzonych od 2028 r. Które wyroby budowlane ze stali znalazły się w uzgodnionym wykazie?"
 reviewed: "2026-12-11"
 date: "2026-06-04"
