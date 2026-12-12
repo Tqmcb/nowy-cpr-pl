@@ -24,7 +24,7 @@ W tym artykule odpowiadamy na nie krok po kroku. Nie podajemy gotowej listy dat 
 
 Nowy CPR rozkłada wymianę norm w czasie. Każda rodzina wyrobów ma własny harmonogram: inne tempo prac technicznych, inne daty wniosków normalizacyjnych i inny moment nadania normie statusu obowiązkowego. Pełny obraz tego rozłożenia zawiera [Plan Prac CPR 2026-2029](/blog/plan-prac-cpr-2026-2029).
 
-Skutek jest taki, że w danym momencie dwa różne wyroby mogą podlegać dwóm różnym reżimom — jeden wciąż staremu powołaniu, drugi już nowemu. Nie istnieje jedna data, po której „wszystko jest nowe". Jest za to jedna zasada nadrzędna: **stare powołanie obowiązuje, dopóki nie zostanie zastąpione nowym, a momentem zmiany jest publikacja odniesienia w Dzienniku Urzędowym Unii Europejskiej**.
+Skutek jest taki, że w danym momencie dwa różne wyroby mogą podlegać dwóm różnym reżimom — jeden wciąż staremu powołaniu, drugi już nowemu. Nie istnieje jedna data, po której „wszystko jest nowe". Jest za to jedna zasada: **nowe obowiązki zaczynają się dla danej rodziny wyrobów rok po przyjęciu przez Komisję aktu wykonawczego, chyba że akt wskaże późniejszą datę** (art. 95 ust. 9 CPR 2024/3110). Odniesienie do starej normy Komisja wycofuje w ciągu roku od rozpoczęcia stosowania tych obowiązków (art. 95 ust. 10). Początek nowych obowiązków nie zależy więc od wycofania starej normy.
 
 ## Cztery pytania, które ustalają stan dla Twojego wyrobu
 
@@ -32,12 +32,12 @@ Aby ustalić, co obowiązuje konkretny wyrób, wystarczy odpowiedzieć po kolei 
 
 - **Do której rodziny wyrobów należy mój wyrób?** To punkt wyjścia — rodzina determinuje harmonogram. Pomaga w tym lektura przypisanej rodzinie struktury, którą wyjaśniamy w artykule [Jak czytać normę zharmonizowaną — przewodnik po Załączniku ZA](/blog/jak-czytac-norme-zharmonizowana-zalacznik-za).
 - **Na jakim etapie harmonogramu jest ta rodzina?** Czy prace dopiero ruszają, czy norma jest już bliska nadania obowiązkowości. Dla wyrobów sektorowych daty zestawiamy w osobnych artykułach — między innymi o [stali konstrukcyjnej](/blog/stal-konstrukcyjna-cpr-2024-obowiazkowa-norma), [cemencie](/blog/cement-cpr-2024-normy-obowiazkowe-etykieta-sladu-weglowego) oraz [kruszywach i mieszankach mineralno-asfaltowych](/blog/kruszywa-mieszanki-mineralno-asfaltowe-cpr-2024).
-- **Czy nowe odniesienie zostało już opublikowane w Dzienniku Urzędowym Unii Europejskiej?** To jedyne wiążące źródło. Dopóki publikacji nie ma, obowiązuje dotychczasowe powołanie — niezależnie od zapowiadanych terminów.
-- **Czy obowiązuje okres przejściowy między starym a nowym powołaniem?** Jeśli tak, trzeba ustalić jego ramy i to, od kiedy nowa podstawa staje się jedyną dopuszczalną.
+- **Czy Komisja przyjęła akt wykonawczy dla tej rodziny?** Akty są publikowane w Dzienniku Urzędowym Unii Europejskiej. Dopóki aktu nie ma, stosuje się dotychczasowe normy zharmonizowane — niezależnie od zapowiadanych terminów.
+- **Od kiedy stosuje się nowe obowiązki?** Do daty przyjęcia aktu należy dodać rok i sprawdzić, czy akt nie wskazuje daty późniejszej. Normę można stosować dobrowolnie od dnia przyjęcia aktu wykonawczego (art. 5 ust. 8), a od wejścia specyfikacji w życie producent może na jej podstawie sporządzić DoP&C (art. 95 ust. 9).
 
 ## Najczęstszy błąd — mylenie zapowiedzi z faktem
 
-Największym ryzykiem w okresie koegzystencji jest potraktowanie daty z Planu Prac jako daty zmiany obowiązków. To dwie różne rzeczy. Plan Prac wyznacza cele i kolejność, ale **wiążący jest dopiero opublikowany akt i odniesienie w Dzienniku Urzędowym Unii Europejskiej**. Producent, który zmieni podstawę deklaracji „na zapas", zanim nowe powołanie zacznie obowiązywać, naraża się na zarzut oparcia deklaracji na nieaktualnej lub jeszcze niewiążącej podstawie.
+Największym ryzykiem w okresie koegzystencji jest potraktowanie daty z Planu Prac jako daty zmiany obowiązków. To dwie różne rzeczy. Plan Prac wyznacza cele i kolejność, ale **wiążący jest dopiero opublikowany akt i odniesienie w Dzienniku Urzędowym Unii Europejskiej**. Producent, który zmieni podstawę deklaracji „na zapas", zanim nowa specyfikacja wejdzie w życie, naraża się na zarzut oparcia deklaracji na niewłaściwej podstawie.
 
 Drugą stroną tego samego błędu jest zwłoka — założenie, że „skoro nic się jeszcze nie zmieniło, mam czas". Mechanizm, który decyduje o tym, kiedy norma staje się obowiązkowa, a kiedy pozostaje dobrowolna, rozkładamy w artykule [Cztery ścieżki harmonizacji w CPR 2024](/blog/cztery-sciezki-harmonizacji-cpr-2024).
 
@@ -51,7 +51,7 @@ Multicert jako jednostka certyfikująca i weryfikująca sprawdza w toku audytu, 
 
 ## Podsumowanie
 
-W okresie koegzystencji nie ma jednej daty, po której obowiązują nowe normy — jest harmonogram rozłożony rodzina po rodzinie i jedna nadrzędna zasada: stare powołanie trwa, dopóki nie zastąpi go nowe odniesienie opublikowane w Dzienniku Urzędowym Unii Europejskiej. Cztery pytania — rodzina, etap, publikacja, okres przejściowy — pozwalają producentowi ustalić stan dla własnego wyrobu bez zgadywania. A rzetelny rejestr podstaw normatywnych sprawia, że każda kolejna zmiana to aktualizacja, a nie pożar.
+W okresie koegzystencji nie ma jednej daty, po której obowiązują nowe normy — jest harmonogram rozłożony rodzina po rodzinie i jedna zasada: nowe obowiązki zaczynają się rok po przyjęciu aktu wykonawczego, chyba że akt wskaże późniejszą datę. Cztery pytania — rodzina, etap, akt wykonawczy, data stosowania — pozwalają producentowi ustalić stan dla własnego wyrobu bez zgadywania. A rzetelny rejestr podstaw normatywnych sprawia, że każda kolejna zmiana to aktualizacja, a nie pożar.
 
 ---
 

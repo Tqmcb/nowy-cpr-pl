@@ -36,7 +36,7 @@ CPR 2024/3110 wprowadza szczególnie istotne zmiany dla kruszyw z recyklingu –
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Dla kruszyw z rodziny 24 obowiązuje wyłącznie **System AVS 2+**:
 

@@ -366,7 +366,7 @@ export default function Services() {
                   </div>
                   <div className="lg:col-span-5 lg:border-l lg:pl-8" style={{ borderColor: "oklch(86% .012 264)" }}>
                     <p className="text-base leading-[1.7] mb-4" style={{ color: "oklch(42% .02 264)" }}>
-                      CPR (UE) 2024/3110 wchodzi w życie etapami. Od 8 stycznia 2026 r. obowiązują główne przepisy, ale stary format DoP (305/2011) pozostaje ważny — do czasu przyjęcia nowej hTS dla danej rodziny wyrobów.
+                      CPR (UE) 2024/3110 wchodzi w życie etapami. Od 8 stycznia 2026 r. obowiązują główne przepisy, ale DoP według rozporządzenia 305/2011 sporządza się do czasu rozpoczęcia nowych obowiązków dla danej rodziny wyrobów, czyli co do zasady do upływu roku od przyjęcia aktu wykonawczego.
                     </p>
                     <p className="text-base leading-[1.7]" style={{ color: "oklch(42% .02 264)" }}>
                       Firmy, które <strong style={{ color: "oklch(55% .22 27)", fontWeight: 600 }}>zaczną przygotowanie teraz</strong>, unikną chaosu ostatniej chwili i kosztownych błędów w dokumentacji.

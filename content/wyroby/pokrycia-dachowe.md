@@ -36,11 +36,11 @@ Jedną ze specyfik rodziny 22 jest klasa odporności ogniowej **BROOF** – klas
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Dla wyrobów z rodziny 22 obowiązuje:
 
-- **System AVS 3** – w modelu docelowym będzie dotyczył dachówek ceramicznych i betonowych, pap bitumicznych i membran dachowych stosowanych w budynkach o wymaganiach pożarowych (klasa BROOF). Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu, w tym w klasyfikacji BROOF. Do czasu publikacji odpowiedniej hTS producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
+- **System AVS 3** – w modelu docelowym będzie dotyczył dachówek ceramicznych i betonowych, pap bitumicznych i membran dachowych stosowanych w budynkach o wymaganiach pożarowych (klasa BROOF). Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu, w tym w klasyfikacji BROOF. Do dnia rozpoczęcia nowych obowiązków producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
 - **System AVS 4** – dla wyrobów pomocniczych (podkłady, folie, elementy uzupełniające), wykładzin dachowych do zastosowań nieobciążonych ogniowo oraz wyrobów do budynków mieszkalnych bez szczególnych wymagań pożarowych.
 - **System AVS 3+** – walidacja danych środowiskowych (wyników LCA) dla deklaracji GWP i wskaźników cyrkulacyjnych, szczególnie dla blach metalowych (nieskończona recyklowalność metali).
 
@@ -82,7 +82,7 @@ Pokrycia dachowe same w sobie nie zapewniają izolacyjności cieplnej, lecz ich 
 
 ## Zmiany względem CPR 305/2011
 
-1. **Deklarowanie GWP** – docelowo będzie wymagane w DoP&C po publikacji odpowiednich hTS i aktów wykonawczych.
+1. **Deklarowanie GWP** – będzie wymagane w DoP&C rok po przyjęciu aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę.
 2. **Cyrkulacja** – deklarowanie możliwości recyklingu, szczególnie ważne dla metali i PVC (membrany).
 3. **Substancje niebezpieczne** – papy z modyfikatorami polimerowymi (APP, SBS) muszą być sprawdzone pod kątem SVHC; membrany PVC – bez ftalanów z listy REACH.
 4. **System 3+ dla danych środowiskowych** – walidacja danych środowiskowych przez JN (dotyczy zwłaszcza producentów blach, którzy deklarują recykling).

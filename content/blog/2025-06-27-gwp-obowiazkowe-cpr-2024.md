@@ -5,7 +5,7 @@ date: "2025-06-27"
 author: "Mikołaj Junosza-Szaniawski | Redakcja NowyCPR.pl | Multicert Sp. z o.o."
 category: "Środowisko"
 tags: ["GWP", "ślad węglowy", "EPD", "CPR 2024", "właściwości środowiskowe", "LCA"]
-excerpt: "CPR 2024/3110 planuje obowiązkowe deklarowanie GWP — ale dopiero po opublikowaniu nowej normy zharmonizowanej dla Twojej grupy wyrobów i zakończeniu okresu koegzystencji. Na marzec 2026 żadna taka norma nie wyszła. Dowiedz się jak działa ten mechanizm i dlaczego warto zbierać dane już teraz."
+excerpt: "CPR 2024/3110 wprowadza obowiązek deklarowania GWP osobno dla każdej rodziny wyrobów: co do zasady rok po przyjęciu przez Komisję aktu wykonawczego dotyczącego nowej normy. Dowiedz się, jak działa ten mechanizm i dlaczego warto zbierać dane już teraz."
 image_url: /images/blog/gwp-obowiazkowe-cpr-2024-v2.jpg
 template: "analiza"
 sources:
@@ -39,9 +39,9 @@ Harmonogram wygląda następująco:
 
 | Etap | Termin | Co się dzieje |
 |---|---|---|
-| GWP obowiązkowe dla wyrobów z nową hTS | po zakończeniu okresu koegzystencji po publikacji hTS w Dz.U. UE (typowo 12–36 mies. po publikacji) | Wyroby objęte zaktualizowaną normą zharmonizowaną muszą deklarować wskaźniki GWP (Załącznik II, pkt a–d) w DoP&C — **na kwiecień 2026 żadna nowa hTS z CPR 2024/3110 nie została jeszcze opublikowana** |
-| Pełna lista wskaźników środowiskowych | 9 stycznia 2030 | Wszystkie podstawowe wskaźniki z Załącznika II (pkt e–m) |
-| Pełne raportowanie cyklu życia | 9 stycznia 2032 | Wszystkie wskaźniki z Załącznika II obowiązkowe |
+| GWP obowiązkowe dla wyrobów z nową hTS | rok po przyjęciu przez Komisję aktu wykonawczego dla danej rodziny wyrobów, chyba że akt wskaże późniejszą datę (art. 95 ust. 9) | Wyroby objęte zaktualizowaną normą zharmonizowaną muszą deklarować wskaźniki GWP (Załącznik II, pkt a–d) w DoP&C — **na kwiecień 2026 żadna nowa hTS z CPR 2024/3110 nie została jeszcze opublikowana** |
+| Kolejne wskaźniki środowiskowe w DoP&C | 9 stycznia 2030 | Dochodzą wskaźniki z Załącznika II pkt e–m, w tym zubożenie warstwy ozonowej |
+| Wszystkie wskaźniki z Załącznika II w DoP&C | 9 stycznia 2032 | Dochodzą wskaźniki z pkt n–s. Wszystkie wskaźniki, od GWP począwszy, podaje się dla całego cyklu życia wyrobu |
 
 Dla producentów kluczowe jest to, że **termin dotyczy daty, od której dla danej rodziny wyrobów zaczyna obowiązywać zaktualizowana harmonizowana specyfikacja techniczna (hTS)** — nie ma jednej globalnej daty dla wszystkich wyrobów. Producent betonu komórkowego może mieć obowiązek wcześniej niż producent uszczelek.
 
@@ -139,15 +139,15 @@ Unijny rejestr cyfrowych paszportów działa od 20 lipca 2026 r., ale nie jest p
 
 Obserwuję w branży pewne rozchwianie między dwoma skrajnymi postawami wobec GWP. Część producentów bagatelizuje temat: „to jeszcze daleko, normy nie ma, nic nie muszę". Druga część podchodzi panicznie: „muszę mieć EPD już teraz albo stracę rynek". Prawda, jak zwykle, leży pośrodku.
 
-Mechanizm uruchomienia obowiązku GWP jest precyzyjnie opisany w CPR 2024/3110 — aktywuje się dopiero po publikacji zaktualizowanej normy zharmonizowanej dla danej rodziny wyrobów i po zakończeniu okresu koegzystencji. Na kwiecień 2026 żadna taka norma nie weszła jeszcze w życie. To oznacza, że **nie istnieje dziś żaden producent wyrobów budowlanych, który jest prawnie zobowiązany do deklarowania GWP** na mocy CPR 2024/3110.
+Mechanizm uruchomienia obowiązku GWP jest precyzyjnie opisany w CPR 2024/3110 — obowiązek rozpoczyna się rok po przyjęciu aktu wykonawczego dla danej rodziny wyrobów, chyba że akt wskaże późniejszą datę. Na kwiecień 2026 żadna nowa norma zharmonizowana według CPR 2024/3110 nie weszła jeszcze w życie. Mimo to producent, który dobrowolnie sporządza DoP&C na podstawie europejskiego dokumentu oceny i europejskiej oceny technicznej, **musi podać w niej GWP** (art. 13 ust. 1 i art. 15 ust. 3).
 
-Jednak — i to jest kluczowe — zbieranie danych do LCA jest procesem długotrwałym i kosztownym. Producenci, którzy zaczną teraz: zbierać faktury energetyczne, weryfikować dane emisyjne dostawców surowców i kontaktować się z centrum badań EPD, będą w nieporównanie lepszej pozycji gdy obowiązek w końcu nadejdzie. Ci, którzy poczekają do ostatniej chwili, zapłacą wielokrotnie więcej i zrobią to pod presją czasu.
+Niezależnie od terminu zbieranie danych do LCA jest procesem długotrwałym i kosztownym. Producenci, którzy zaczną teraz: zbierać faktury energetyczne, weryfikować dane emisyjne dostawców surowców i kontaktować się z centrum badań EPD, będą w nieporównanie lepszej pozycji gdy obowiązek w końcu nadejdzie. Ci, którzy poczekają do ostatniej chwili, zapłacą wielokrotnie więcej i zrobią to pod presją czasu.
 
 Mój praktyczny wniosek: **zacznij zbierać dane energetyczne i surowcowe już teraz**, nawet jeśli formalna EPD jeszcze nie jest wymagana. To inwestycja, która z każdym rokiem procentuje.
 
 ## Podsumowanie
 
-GWP przestaje być dobrowolnym wyróżnieniem — staje się obowiązkiem. Obowiązek deklarowania wskaźników GWP (Załącznik II, pkt a–d) aktywuje się dla każdej rodziny wyrobów **po zakończeniu okresu koegzystencji następującego po publikacji zaktualizowanej normy zharmonizowanej (hTS) w Dzienniku Urzędowym UE** (zazwyczaj 12–36 miesięcy od publikacji hTS) — nie ma jednej globalnej daty dla wszystkich wyrobów. Na kwiecień 2026 żadna nowa hTS wynikająca z CPR 2024/3110 nie została jeszcze opublikowana. Pełne wdrożenie środowiskowych wymagań CPR 2024 nastąpi do 9 stycznia 2032 r. Producenci, którzy zaczną zbierać dane i obliczać GWP teraz, będą gotowi na termin i zyskają przewagę w zielonych przetargach.
+GWP przestaje być dobrowolnym wyróżnieniem — staje się obowiązkiem. Obowiązek deklarowania wskaźników GWP (Załącznik II, pkt a–d) rozpoczyna się dla każdej rodziny wyrobów **rok po przyjęciu przez Komisję aktu wykonawczego, który wprowadza obowiązek stosowania nowej normy zharmonizowanej (hTS)**, chyba że akt wskaże późniejszą datę (art. 95 ust. 9). Wycofanie starej normy nie jest warunkiem: Komisja wycofuje ją w ciągu roku od rozpoczęcia stosowania nowych obowiązków (art. 95 ust. 10). Nie ma jednej globalnej daty dla wszystkich wyrobów. Na kwiecień 2026 żadna nowa hTS wynikająca z CPR 2024/3110 nie została jeszcze opublikowana. Od 9 stycznia 2030 r. i 9 stycznia 2032 r. w DoP&C podaje się kolejne wskaźniki z Załącznika II. Producenci, którzy zaczną zbierać dane i obliczać GWP teraz, będą gotowi na termin i zyskają przewagę w zielonych przetargach.
 
 ---
 

@@ -40,12 +40,12 @@ Kluczowym kryterium rozgraniczającym rodziny 28 i 29 jest **przeznaczenie mediu
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Dla rodziny 28 obowiązują systemy AVS (Assessment and Verification of Constancy of Performance) nr **3** i **4**:
 
 - **System AVS 4** – dla rur i zbiorników o niższym ryzyku (kanalizacja deszczowa, niepodciśnieniowe rury odpływowe): producent samodzielnie wykonuje badania wstępne i prowadzi ZKP.
-- **System AVS 3** – w modelu docelowym będzie dotyczył rur gazowych, preizolowanych ciepłowniczych i zbiorników podziemnych. Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do czasu publikacji odpowiedniej hTS producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP; nowy układ dokumentacji i oznakowania CE będzie wynikał z przyszłej specyfikacji.
+- **System AVS 3** – w modelu docelowym będzie dotyczył rur gazowych, preizolowanych ciepłowniczych i zbiorników podziemnych. Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do dnia rozpoczęcia nowych obowiązków producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP; nowy układ dokumentacji i oznakowania CE będzie wynikał z przyszłej specyfikacji.
 
 System AVS 3 jest obligatoryjny dla rur do przesyłu gazu ze względu na bezpośrednie zagrożenie bezpieczeństwa publicznego (BWR 2 – Bezpieczeństwo pożarowe i wybuchowe).
 

@@ -106,7 +106,7 @@ function generateChecklist(state: WizardState): ChecklistItem[] {
   items.push({
     step: stepNum++,
     title: "Zidentyfikuj obowiązującą normę hEN (stary system, nadal aktualny)",
-    description: `Twój wyrób podlega aktualnie normom: ${product.mainNorms.join(", ") || "skonsultuj z ekspertem"}. To są istniejące normy hEN wg CPR 305/2011 — nadal obowiązują do czasu publikacji nowych hTS pod CPR 2024. Sprawdź Załącznik ZA normy, aby ustalić wymagane właściwości do zadeklarowania w DoP.`,
+    description: `Twój wyrób podlega aktualnie normom: ${product.mainNorms.join(", ") || "skonsultuj z ekspertem"}. To są istniejące normy hEN wg CPR 305/2011 — zachowują ważność do czasu wycofania ich przez Komisję (art. 95 ust. 3 CPR 2024/3110). Sprawdź Załącznik ZA normy, aby ustalić wymagane właściwości do zadeklarowania w DoP.`,
     link: product.familyNumbers.length > 0
       ? { label: "Sprawdź w katalogu wyrobów", to: "/wyroby" }
       : undefined,
@@ -172,7 +172,7 @@ function generateChecklist(state: WizardState): ChecklistItem[] {
     step: stepNum++,
     title: "Teraz: wystaw DoP (stary system) | Docelowo: DoP&C",
     description:
-      "Do czasu publikacji hTS dla Twojej rodziny wyrobów wystawiaj Deklarację Właściwości Użytkowych (DoP) wg CPR 305/2011 na dotychczasowych zasadach. DoP&C zastąpi DoP dopiero po wejściu w życie właściwej hTS — na marzec 2026 żadna hTS nie została jeszcze opublikowana. Już teraz możesz zapoznać się z wymaganiami przyszłego DoP&C (Załącznik III CPR 2024) i przygotować dokumentację ZKP.",
+      "DoP&C zastąpi DoP rok po przyjęciu przez Komisję aktu wykonawczego dla Twojej rodziny wyrobów, chyba że akt wskaże późniejszą datę. Do tego czasu wystawiaj Deklarację Właściwości Użytkowych (DoP) wg CPR 305/2011 na dotychczasowych zasadach. Na marzec 2026 żadna hTS nie została jeszcze opublikowana. Już teraz możesz zapoznać się z wymaganiami przyszłego DoP&C (Załącznik V CPR 2024) i przygotować dokumentację ZKP.",
     link: { label: "Pobierz szablon DoP i DoP&C", to: "/documents" },
     critical: true,
   });
@@ -199,7 +199,7 @@ function generateChecklist(state: WizardState): ChecklistItem[] {
       step: stepNum++,
       title: "Zaktualizuj dokumentację z CPR 305/2011 na CPR 2024",
       description:
-        "Przygotuj się na przejście: gdy zostanie opublikowana hTS dla Twojej rodziny wyrobów, będziesz musiał zamienić starą DoP na nową DoP&C i zaktualizować oznakowanie CE zgodnie z art. 20. Już teraz możesz dostosowywać dokumentację ZKP. Istniejące certyfikaty JN mogą być podstawą do uproszczonej procedury.",
+        "Przygotuj się na przejście: rok po przyjęciu aktu wykonawczego dla Twojej rodziny wyrobów, chyba że akt wskaże późniejszą datę, trzeba będzie sporządzić DoP&C i stosować zasady oznakowania CE z art. 17–18. Już teraz możesz dostosowywać dokumentację ZKP. Istniejące certyfikaty JN mogą być podstawą do uproszczonej procedury.",
       critical: true,
     });
   }
@@ -322,7 +322,7 @@ export default function CeWizard() {
                         <div className="text-sm text-slate-700 leading-relaxed">
                           <strong className="text-[oklch(55%_.22_27)]">Na marzec 2026 żadne nowe normy zharmonizowane (hTS) pod CPR 2024 nie zostały opublikowane.</strong>{" "}
                           Obowiązują nadal stare normy hEN i system AVCP/certyfikacji wg CPR 305/2011.
-                          Kreator pokazuje <strong>docelową ścieżkę wg CPR 2024</strong> — pomaga przygotować się na zmiany, które wejdą w życie po publikacji hTS (najwcześniej 2027–2029).
+                          Kreator pokazuje <strong>docelową ścieżkę wg CPR 2024</strong> — pomaga przygotować się na zmiany, które zaczną obowiązywać osobno dla każdej rodziny wyrobów.
                         </div>
                       </div>
                       <h2 className="text-xl font-semibold text-[oklch(20%_.03_264)] mb-2 flex items-center gap-2">
@@ -572,7 +572,7 @@ export default function CeWizard() {
                 <div className="flex items-start gap-3 p-4 rounded-[2px] bg-[oklch(55%_.22_27)]/5 border border-[oklch(55%_.22_27)]/20 mb-6">
                   <AlertTriangle className="w-5 h-5 text-[oklch(55%_.22_27)] shrink-0 mt-0.5" />
                   <div className="text-sm text-slate-700 leading-relaxed">
-                    <strong className="text-[oklch(55%_.22_27)]">Ważne:</strong> Poniższe kroki opisują docelowy proces według CPR 2024. Nowe obowiązki (DoP&C, AVS, nowe oznakowanie CE) wchodzą w życie <strong>dopiero po opublikowaniu zharmonizowanych specyfikacji technicznych (hTS)</strong> dla danej rodziny wyrobów. Do tego czasu stosuj dotychczasowe normy hEN i system AVCP. Checklista pomoże Ci przygotować się na nadchodzące zmiany.
+                    <strong className="text-[oklch(55%_.22_27)]">Ważne:</strong> Poniższe kroki opisują docelowy proces według CPR 2024. Nowe obowiązki (DoP&C, AVS, nowe oznakowanie CE) zaczynają się <strong>rok po przyjęciu przez Komisję aktu wykonawczego</strong> dla danej rodziny wyrobów, chyba że akt wskaże późniejszą datę. Do tego czasu stosuj dotychczasowe normy hEN i system AVCP. Checklista pomoże Ci przygotować się na nadchodzące zmiany.
                   </div>
                 </div>
 

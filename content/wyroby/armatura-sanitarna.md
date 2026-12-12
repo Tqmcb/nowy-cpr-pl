@@ -34,11 +34,11 @@ Rodzina obejmuje: miski ustępowe (WC) – podwieszane i stojące, zbiorniki sp�
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Wyroby sanitarne podlegają systemowi **AVS 3 lub AVS 4**:
 
-**System AVS 3** będzie w modelu docelowym stosowany dla ceramiki sanitarnej (misy WC EN 997, umywalki EN 14688) i złożonych wyrobów akrylowych (wanny EN 14527, brodziki). Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do czasu publikacji odpowiedniej hTS producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
+**System AVS 3** będzie w modelu docelowym stosowany dla ceramiki sanitarnej (misy WC EN 997, umywalki EN 14688) i złożonych wyrobów akrylowych (wanny EN 14527, brodziki). Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do dnia rozpoczęcia nowych obowiązków producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
 
 **System AVS 4** może być stosowany dla prostszych wyrobów i akcesoriów sanitarnych, gdzie producent samodzielnie przeprowadza ITT i zarządza całą dokumentacją. Dotyczy to m.in. zlewów ze stali nierdzewnej (EN 13310), prostych brodzików z tworzyw sztucznych.
 
@@ -75,7 +75,7 @@ Producent wanny akrylowej (EN 14527) deklaruje:
 
 *Oszczędność wody*: Miski WC z systemem dual-flush (3/6 l) i ultra-low flush (2/4 l, a nawet 2/3 l) są bezpośrednim instrumentem ochrony zasobów wodnych. CPR 2024 będzie wymagać deklarowania ilości wody zużywanej na spłukiwanie jako właściwości środowiskowej. Producenci innowacyjnych systemów spłukujących zyskają przewagę.
 
-*GWP ceramiki*: Ceramika sanitarna ma niskie GWP (ok. 5–12 kg CO₂ eq/kg) ze względu na energochłonność wypalania (~1 200°C). Jednak trwałość wyrobu (50–100 lat eksploatacji ceramiki sanitarnej) w przeliczeniu na rok użytkowania daje bardzo niski ślad węglowy. Po publikacji nowych hTS dla armatury sanitarnej oczekuje się deklarowania GWP w DoP&C.
+*GWP ceramiki*: Ceramika sanitarna ma niskie GWP (ok. 5–12 kg CO₂ eq/kg) ze względu na energochłonność wypalania (~1 200°C). Jednak trwałość wyrobu (50–100 lat eksploatacji ceramiki sanitarnej) w przeliczeniu na rok użytkowania daje bardzo niski ślad węglowy. Od dnia rozpoczęcia nowych obowiązków producenci będą deklarować GWP w DoP&C.
 
 *Substancje niebezpieczne w glazurach*: Tradycyjne glazury zawierały tlenek ołowiu jako topnik. Nowoczesne glazury ołowio-wolne stają się normą, a CPR 2024 zaostrza wymagania dotyczące deklarowania składu chemicznego powierzchni kontaktujących się z wodą pitną.
 
@@ -89,13 +89,13 @@ Producent wanny akrylowej (EN 14527) deklaruje:
 |---|---|
 | 8 stycznia 2026 | Rozpoczęcie stosowania przepisów ramowych CPR 2024/3110 |
 | 8 stycznia 2027 | Stosowanie sankcji za naruszenia (Art. 92) |
-| ~2027 | Akty delegowane w zakresie oszczędności wody i GWP dla armatury |
+| Rok po przyjęciu aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę | Początek obowiązku deklarowania GWP (art. 95 ust. 9) |
 | 9 stycznia 2031 | Wygasają EAD (dot. innowacyjnych materiałów sanitarnych) |
 | 8 stycznia 2040 | Zakończenie pełnego okresu przejściowego |
 
 ## Przykłady wyrobów
 
-**Miska WC podwieszana z dual-flush 3/6 l**: Ceramiczna miska WC do montażu podwieszanego, klasa spłukiwania A (EN 997), spłukiwanie 3/6 litrów, wytrzymałość siedziska ≥ 200 kg. Producent (np. Koło, Cersanit, Roca, Duravit) zleca ITT do laboratorium akredytowanego ([ITCZLin](https://www.itczlin.pl)) i uzyskuje certyfikat właściwości użytkowych i zgodności od JN. Na obecnym etapie stosuje wymagania wynikające z hEN i DoP, a po publikacji odpowiedniej hTS będzie przechodził na model DoP&C. System AVS 3.
+**Miska WC podwieszana z dual-flush 3/6 l**: Ceramiczna miska WC do montażu podwieszanego, klasa spłukiwania A (EN 997), spłukiwanie 3/6 litrów, wytrzymałość siedziska ≥ 200 kg. Producent (np. Koło, Cersanit, Roca, Duravit) zleca ITT do laboratorium akredytowanego ([ITCZLin](https://www.itczlin.pl)) i uzyskuje certyfikat właściwości użytkowych i zgodności od JN. Na obecnym etapie stosuje wymagania wynikające z hEN i DoP, a od dnia rozpoczęcia nowych obowiązków dla tej rodziny wyrobów będzie sporządzał DoP&C. System AVS 3.
 
 **Wanna akrylowa 170×75 cm**: Wanna z akrylu ABS 4 mm (wzmocnienie spodnie), długość 170 cm ±10 mm, ugięcie pod 150 kg ≤ 8 mm, odporność na detergenty potwierdzona, Ra ≤ 0,1 µm. EN 14527, system AVS 3. DoP&C zawiera deklarację materiałową i wartości wytrzymałościowe.
 
@@ -107,7 +107,7 @@ Producent wanny akrylowej (EN 14527) deklaruje:
 - [ ] Ustalić system AVS (3 lub 4) i przeprowadzić ITT w akredytowanym laboratorium
 - [ ] Dla AVS 3 – zlecić ITT do NTL ([ITCZLin](https://www.itczlin.pl)) i uzyskać certyfikat od JN (np. przez [Multicert](https://www.multicert.pl), przedstawiciela partnerskich jednostek notyfikowanych)
 - [ ] Sprawdzić skład glazur ceramicznych – wykluczyć ołów i kadm powyżej limitów EN 1388
-- [ ] Przygotować wzór przyszłego DoP&C dla każdego wyrobu oraz plan cyfrowego udostępniania po publikacji odpowiedniej hTS
+- [ ] Przygotować wzór przyszłego DoP&C dla każdego wyrobu oraz plan cyfrowego udostępniania od dnia rozpoczęcia nowych obowiązków dla tej rodziny wyrobów
 - [ ] Wdrożyć FPC z kontrolą wymiarów, jakości glazury i wyników badań partii produkcyjnych
 - [ ] Zebrać dane o zużyciu wody dla muszli WC (litry/spłukiwanie) i przygotować deklarację środowiskową
 - [ ] Sprawdzić substancje niebezpieczne w uszczelkach (ftalany w PVC), powłokach i barwnikach ceramicznych

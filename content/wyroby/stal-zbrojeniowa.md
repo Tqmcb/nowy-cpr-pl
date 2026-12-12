@@ -75,7 +75,7 @@ Klasy ciągliwości (plastyczności):
 **Ekwiwalent węglowy (spawalność):** pręty B500B i B500C muszą mieć CE ≤0,52 (wg EN 10080), co umożliwia spawanie w węzłach zbrojenia prefabrykowanego.
 
 **Wymagania środowiskowe (CPR 2024):**
-Stal zbrojeniowa produkowana w elektrycznym piecu łukowym (EAF) z recyklingu złomu charakteryzuje się GWP ~0,4–0,6 kg CO2eq/kg, co jest 3–4-krotnie niższą wartością niż przy produkcji metodą wielkopiecową (BF, ~1,8–2,2 kg CO2eq/kg). CPR 2024/3110 tworzy ramy do docelowego deklarowania GWP w nowym modelu dokumentacji, ale obowiązek dla tej rodziny będzie zależał od wdrożenia odpowiedniej hTS i okresu koegzystencji.
+Stal zbrojeniowa produkowana w elektrycznym piecu łukowym (EAF) z recyklingu złomu charakteryzuje się GWP ~0,4–0,6 kg CO2eq/kg, co jest 3–4-krotnie niższą wartością niż przy produkcji metodą wielkopiecową (BF, ~1,8–2,2 kg CO2eq/kg). CPR 2024/3110 tworzy ramy do docelowego deklarowania GWP w nowym modelu dokumentacji, ale obowiązek rozpocznie się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę (art. 95 ust. 9).
 
 ## Zmiany względem CPR 305/2011
 

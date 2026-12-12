@@ -196,15 +196,15 @@ const _fallbackPosts: BlogPost[] = [
 Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2024/3110 z dnia 27 listopada 2024 r. ustanawia zharmonizowane warunki wprowadzania do obrotu wyrobów budowlanych. Weszło w życie **7 stycznia 2025 roku**.
 
 ## Kluczowe zmiany
-1. **Cyfrowa Deklaracja Właściwości Użytkowych i Zgodności (DoP&C)** — nowy format, obowiązkowy po publikacji nowych norm zharmonizowanych (hTS)
+1. **Cyfrowa Deklaracja Właściwości Użytkowych i Zgodności (DoP&C)** — nowy format, obowiązkowy od tego samego dnia co wymagania środowiskowe (punkt 4)
 2. **Cyfrowy paszport produktu (DPP)** — unijny rejestr już działa, ale obowiązek dla wyrobów budowlanych wymaga nowej hTS lub EAD oraz aktu delegowanego ustanawiającego system dla budownictwa
 3. **Rozszerzone systemy AVS (dawniej AVCP)** — nowy system 3+ dla aspektów środowiskowych
-4. **Wymagania środowiskowe (GWP)** — obowiązkowe dopiero po wejściu w życie nowych hTS dla danej rodziny wyrobów
+4. **Wymagania środowiskowe (GWP)** — obowiązkowe rok po przyjęciu aktu wykonawczego dla danej rodziny wyrobów, chyba że akt wskaże późniejszą datę
 
 ## Terminy zmian CPR
 - 7 stycznia 2025 — wejście w życie
 - 8 stycznia 2026 — stosowanie głównych przepisów CPR
-- 2026–2029+ — publikacja nowych hTS przez CEN; GWP i DPP obowiązkowe dopiero po zakończeniu okresu koegzystencji dla danej rodziny wyrobów
+- 2026–2029+ — planowane nowe hTS; GWP obowiązkowe rok po przyjęciu aktu wykonawczego dla danej rodziny wyrobów, chyba że akt wskaże późniejszą datę; DPP obowiązkowy 18 miesięcy po wejściu w życie odrębnego aktu delegowanego
 
 ## Obowiązki producentów
 Producenci muszą zapewnić:
@@ -238,7 +238,7 @@ Digital DoP&C to elektroniczna forma deklaracji właściwości użytkowych i zgo
 ## Harmonogram zmian CPR
 - 20 lipca 2026: Uruchomienie unijnego rejestru cyfrowych paszportów
 - II kwartał 2027: Planowany akt delegowany ustanawiający system dla wyrobów budowlanych
-- Po publikacji hTS: Obowiązkowe stosowanie (etapowo wg rodzin wyrobów)
+- 18 miesięcy po wejściu aktu delegowanego w życie: obowiązkowe paszporty wyrobów podlegających nowej hTS lub nowemu EAD
 
 ## Korzyści
 1. Automatyzacja procesów weryfikacji

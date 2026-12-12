@@ -50,7 +50,7 @@ W odróżnieniu od większości rodzin CPR 2024, dla łączników **brakuje szer
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP. Producent wyrobu nieobjętego zharmonizowaną specyfikacją techniczną może sporządzić DoP&C na podstawie europejskiego dokumentu oceny i europejskiej oceny technicznej (art. 13 ust. 1).
 
 Dla łączników na podstawie ETA obowiązuje **system AVS 1** – najwyższy poziom nadzoru:
 
@@ -90,7 +90,7 @@ ETA dla kotew zawiera nie tylko wyniki badań, ale też **parametry obliczeniowe
 ## Zmiany względem CPR 305/2011
 
 1. **Wzmocnienie ścieżki ETA** – CPR 2024 potwierdza i usprawnia ścieżkę ETA jako główną drogę dla łączników, eliminując luki regulacyjne, gdzie część producentów unikała pełnej oceny.
-2. **Obowiązkowe deklaracje środowiskowe** – BWR 7 wymaga oceny GWP kotwy i trwałości antykorozyjnej jako parametrów użytkowych deklarowanych w DoP&C.
+2. **Obowiązkowe deklaracje środowiskowe** – DoP&C sporządzana według CPR 2024/3110 musi zawierać wskaźnik GWP wyrobu (art. 15 ust. 3). Deklaracje sporządzane na podstawie ocen technicznych wydanych według rozporządzenia 305/2011 nie podlegają temu wymaganiu.
 3. **Sejsmika jako wymaganie standardowe** – CPR 2024 wymaga, by producenci dystrybuujący kotwy w strefach sejsmicznych UE (Włochy, Grecja, Rumunia, Czechy) deklarowali właściwości sejsmiczne.
 4. **Nadzór rynkowy** – wzmocnione uprawnienia organów nadzoru do weryfikacji ETA i DoP&C na budowach.
 

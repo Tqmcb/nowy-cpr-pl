@@ -38,7 +38,7 @@ Rodzina obejmuje: systemy sygnalizacji pożarowej (SSP) – centrale, czujniki d
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Wszystkie wyroby z rodziny 10 podlegają **systemowi AVS 1** – najwyższemu poziomowi rygoru certyfikacyjnego. Wynika to wprost z podstawowego wymagania bezpieczeństwa nr 2 CPR: „Bezpieczeństwo pożarowe" – urządzenia ochrony ppoż. muszą działać niezawodnie w sytuacji zagrożenia życia.
 
@@ -94,13 +94,13 @@ Producent klapy dymowej (EN 12101-2) deklaruje:
 |---|---|
 | 8 stycznia 2026 | Rozpoczęcie stosowania przepisów ramowych CPR 2024/3110 |
 | 8 stycznia 2027 | Stosowanie sankcji za naruszenia (Art. 92) |
-| ~2027 | Akty delegowane w zakresie GWP dla substancji gaśniczych |
+| Rok po przyjęciu aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę | Początek obowiązku deklarowania GWP (art. 95 ust. 9) |
 | 9 stycznia 2031 | Wygasają EAD wydane na podstawie CPR 305/2011 |
 | 8 stycznia 2040 | Zakończenie pełnego okresu przejściowego |
 
 ## Przykłady wyrobów
 
-**Czujnik dymu optyczny EN 54-7**: Detektor optyczny punktowy, klasa A, temperatura pracy -10°C do +55°C, zgodny z EN 54-7. CNBOP-PIB (NB 1438) przeprowadza pełne badania ITT obejmujące czułość detekcji dymu, odporność EMC, stabilność termiczną i wilgotnościową. Producent uzyskuje CoCP i na obecnym etapie stosuje wymagania wynikające z hEN i DoP, a po publikacji odpowiedniej hTS będzie przechodził na model DoP&C.
+**Czujnik dymu optyczny EN 54-7**: Detektor optyczny punktowy, klasa A, temperatura pracy -10°C do +55°C, zgodny z EN 54-7. CNBOP-PIB (NB 1438) przeprowadza pełne badania ITT obejmujące czułość detekcji dymu, odporność EMC, stabilność termiczną i wilgotnościową. Producent uzyskuje CoCP i na obecnym etapie stosuje wymagania wynikające z hEN i DoP, a od dnia rozpoczęcia nowych obowiązków dla tej rodziny wyrobów będzie sporządzał DoP&C.
 
 **Tryskacz standardowy K80, T=68°C**: Tryskacz przyścienny, K-faktor K80, temperatura zadziałania 68°C (klasa N – normalna), obudowa mosiężna, powłoka chromowa, EN 12259-1. Każda seria produkcyjna podlega kontroli FPC z badaniem ciśnienia wybuchu i K-faktoru w statystycznie dobranych próbkach.
 
@@ -113,7 +113,7 @@ Producent klapy dymowej (EN 12101-2) deklaruje:
 - [ ] Przeprowadzić pełne badanie ITT pod nadzorem jednostki notyfikowanej (AVS 1)
 - [ ] Wdrożyć system FPC z kompletną dokumentacją procesu produkcji i badań kontrolnych
 - [ ] Uzyskać certyfikat CoCP od jednostki notyfikowanej (CNBOP-PIB lub inna JN z kompetencjami ppoż.)
-- [ ] Przygotować wzór przyszłego DoP&C w języku polskim oraz sposób jego cyfrowego udostępniania po publikacji odpowiedniej hTS
+- [ ] Przygotować wzór przyszłego DoP&C w języku polskim oraz sposób jego cyfrowego udostępniania od dnia rozpoczęcia nowych obowiązków dla tej rodziny wyrobów
 - [ ] Walidacja danych środowiskowych przez JN (System AVS 3+) dla deklaracji GWP w DoP&C
 - [ ] Oznakować wyroby znakiem CE z numerem certyfikatu i numerem JN (1438 dla CNBOP-PIB)
 - [ ] Przeprowadzić przegląd substancji gaśniczych pod kątem GWP (wycofywanie HFC w systemach gazowych)

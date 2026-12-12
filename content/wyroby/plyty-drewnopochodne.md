@@ -42,11 +42,11 @@ Norma zharmonizowana EN 13986 stanowi punkt wyjścia dla oznakowania CE wszystki
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Dla płyt drewnopochodnych z rodziny 14 obowiązuje jeden z dwóch systemów:
 
-- **System AVS 3** – w modelu docelowym będzie dotyczył płyt stosowanych w miejscach krytycznych pod względem nośności lub bezpieczeństwa pożarowego. Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do czasu publikacji odpowiedniej hTS producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
+- **System AVS 3** – w modelu docelowym będzie dotyczył płyt stosowanych w miejscach krytycznych pod względem nośności lub bezpieczeństwa pożarowego. Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do dnia rozpoczęcia nowych obowiązków producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
 - **System AVS 4** – dla płyt niskiego ryzyka (np. dekoracyjne, nieobciążone nośnie). Producent samodzielnie deklaruje właściwości na podstawie własnych badań i ZKP.
 - **System AVS 3+** – stosowany do walidacji danych środowiskowych (wyników LCA) przez jednostkę notyfikowaną; szczególnie istotny ze względu na emisje formaldehydu i VOC.
 
@@ -87,7 +87,7 @@ Większość płyt drewnopochodnych klasyfikuje się jako:
 
 1. **Obowiązkowa deklaracja formaldehydu i VOC** – w CPR 305/2011 deklarowanie emisji było opcjonalne dla wielu zastosowań. CPR 2024/3110 czyni to obowiązkowym elementem DoP&C.
 2. **Nowa klasa E0** – oficjalne uznanie klasy E0 w systemie oceny zgodności UE (wcześniej obecna jedynie w standardach krajowych i CARB w USA).
-3. **Wymagania środowiskowe (GWP)** – po publikacji odpowiednich hTS i aktów wykonawczych trzeba będzie deklarować wskaźnik GWP i inne parametry EPD (EN 15804+A2) dla głównych wyrobów.
+3. **Wymagania środowiskowe (GWP)** – dla głównych wyrobów trzeba będzie deklarować wskaźnik GWP i inne wskaźniki środowiskowe (EN 15804+A2). Obowiązek rozpocznie się rok po przyjęciu aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę.
 4. **DoP&C zamiast DoP** – rozszerzona deklaracja obejmuje właściwości użytkowe i środowiskowe.
 5. **Precyzyjniejsze wymagania dla klejów** – kleje stosowane do płyt muszą spełniać wymagania dotyczące substancji niebezpiecznych, w tym SVHC z listy REACH.
 
@@ -100,7 +100,7 @@ Większość płyt drewnopochodnych klasyfikuje się jako:
 | 9 stycznia 2031 | Wygaśnięcie EAD wydanych na podstawie CPR 305/2011 |
 | 8 stycznia 2040 | Koniec okresu przejściowego |
 
-Producenci, którzy stosowali stare formularze DoP bez deklaracji formaldehydu lub VOC, powinni już teraz przygotować dane i szablony pod przyszłe DoP&C. Sam moment przejścia będzie jednak zależał od publikacji odpowiedniej hTS i zakończenia okresu koegzystencji.
+Producenci, którzy stosowali stare formularze DoP bez deklaracji formaldehydu lub VOC, powinni już teraz przygotować dane i szablony pod przyszłe DoP&C. Obowiązek sporządzania DoP&C rozpocznie się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę (art. 95 ust. 9).
 
 ## Przykłady wyrobów
 

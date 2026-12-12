@@ -33,7 +33,7 @@ Zastosowania łożysk budowlanych obejmują: mosty drogowe i kolejowe (wszystkie
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Łożyska budowlane podlegają wyłącznie **systemowi AVS 1** – najwyższemu poziomowi rygoru w CPR 2024. Wynika to z krytycznej roli tych wyrobów w zapewnieniu nośności i stateczności konstrukcji: awaria łożyska mostowego może prowadzić do katastrofy budowlanej.
 
@@ -99,7 +99,7 @@ Producent łożysk budowlanych zobowiązany jest do deklarowania w DoP&C następ
 - [ ] Zapewnić ważny certyfikat CoCP od jednostki notyfikowanej (AVS 1 – np. przez [Multicert](https://www.multicert.pl), przedstawiciela partnerskich jednostek notyfikowanych)
 - [ ] Przeprowadzić lub zaktualizować badania ITT dla wszystkich deklarowanych właściwości użytkowych
 - [ ] Prowadzić zakładową kontrolę produkcji (FPC) z udokumentowanymi wynikami badań dla każdej partii
-- [ ] Przygotować wzór DoP&C dla każdego wyrobu lub grupy wyrobów oraz plan przejścia z DoP po publikacji odpowiedniej hTS
+- [ ] Przygotować wzór DoP&C dla każdego wyrobu lub grupy wyrobów oraz plan przejścia z DoP od dnia rozpoczęcia nowych obowiązków dla tej rodziny wyrobów
 - [ ] Przygotować dokumentację techniczną zawierającą obliczenia projektowe dla każdego indywidualnego zamówienia
 - [ ] Wdrożyć cyfrowy system identyfikowalności – każde łożysko musi być identyfikowalne do partii produkcyjnej, certyfikatu i wyników badań
 - [ ] Zebrać dane środowiskowe (zawartość stali z recyklingu, GWP procesu) na potrzeby przyszłej EPD

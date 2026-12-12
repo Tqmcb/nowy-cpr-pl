@@ -33,11 +33,11 @@ Rodzina obejmuje: elastyczne membrany dachowe bitumiczne (APP i SBS) oraz polime
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Membrany hydroizolacyjne podlegają systemowi AVS 3 lub AVS 4, w zależności od wymagań konkretnej normy zharmonizowanej i zamierzonego zastosowania:
 
-**System AVS 3** będzie w modelu docelowym stosowany dla membran dachowych (EN 13956), membran fundamentowych (EN 13967, EN 13969) oraz membran do obiektów inżynierskich (EN 14695, EN 13491), gdy przepisy krajowe lub normy wyrobu wskazują na wyższe wymagania – np. gdy wyrób jest przeznaczony do zastosowania w budynkach użyteczności publicznej lub obiektach, których awaria mogłaby powodować poważne konsekwencje. Kluczowy będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do czasu publikacji odpowiedniej hTS producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
+**System AVS 3** będzie w modelu docelowym stosowany dla membran dachowych (EN 13956), membran fundamentowych (EN 13967, EN 13969) oraz membran do obiektów inżynierskich (EN 14695, EN 13491), gdy przepisy krajowe lub normy wyrobu wskazują na wyższe wymagania – np. gdy wyrób jest przeznaczony do zastosowania w budynkach użyteczności publicznej lub obiektach, których awaria mogłaby powodować poważne konsekwencje. Kluczowy będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do dnia rozpoczęcia nowych obowiązków producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
 
 **System AVS 4** jest najmniej restrykcyjny i dotyczy membran do mniej krytycznych zastosowań (np. paroizolacje wewnętrzne EN 13984, folie wstępnego krycia EN 13859). Producent samodzielnie deklaruje wszystkie właściwości i prowadzi FPC bez zaangażowania jednostki notyfikowanej. Wyłącznie sam przeprowadza badania ITT.
 
@@ -61,9 +61,9 @@ Producent elastycznej membrany dachowej (EN 13956) zobowiązany jest deklarować
 
 ## Zmiany względem CPR 305/2011
 
-**DoP → DoP&C i cyfryzacja**: Docelowo DoP&C zastąpi DoP po publikacji odpowiedniej hTS dla tej rodziny wyrobów. Do tego czasu producenci co do zasady posługują się DoP, ale warto już teraz przygotować wzór przyszłego DoP&C oraz sposób cyfrowego udostępniania dokumentów, np. przez link lub kod QR na etykiecie rolki.
+**DoP → DoP&C i cyfryzacja**: Docelowo DoP&C zastąpi DoP rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę. Do tego czasu producenci co do zasady posługują się DoP, ale warto już teraz przygotować wzór przyszłego DoP&C oraz sposób cyfrowego udostępniania dokumentów, np. przez link lub kod QR na etykiecie rolki.
 
-**Właściwości środowiskowe – nowe pola deklaracji**: CPR 2024 wymaga, aby w DoP&C pojawiły się pola dla właściwości środowiskowych. Dla membran kluczowe są: zawartość surowców z recyklingu (regranulet PVC, recyklingowany bitum – tzw. granulat asfaltowy RAP), trwałość wyrobu (gwarantowany czas eksploatacji [lata]), dane dotyczące możliwości recyklingu po zakończeniu użytkowania. Od 2027 oczekiwane jest obowiązkowe deklarowanie GWP według EN 15804.
+**Właściwości środowiskowe – nowe pola deklaracji**: CPR 2024 wymaga, aby w DoP&C pojawiły się pola dla właściwości środowiskowych. Dla membran kluczowe są: zawartość surowców z recyklingu (regranulet PVC, recyklingowany bitum – tzw. granulat asfaltowy RAP), trwałość wyrobu (gwarantowany czas eksploatacji [lata]), dane dotyczące możliwości recyklingu po zakończeniu użytkowania. Deklarowanie GWP stanie się obowiązkowe w tym samym terminie co sporządzanie DoP&C (art. 95 ust. 9).
 
 **System 3+ dla danych środowiskowych**: Producenci membran PVC-P dążący do udziału w przetargach z kryteriami zielonymi (GPP – Green Public Procurement) mogą skorzystać z Systemu 3+ do walidacji danych środowiskowych (wyników LCA). Jednostka notyfikowana waliduje dane środowiskowe i wydaje raport walidacyjny – nie certyfikat. Walidacja wzmacnia pozycję rynkową w zamówieniach publicznych, gdzie GWP staje się kryterium wyboru.
 
@@ -75,14 +75,14 @@ Producent elastycznej membrany dachowej (EN 13956) zobowiązany jest deklarować
 |---|---|
 | 8 stycznia 2026 | Rozpoczęcie stosowania przepisów ramowych CPR 2024/3110 |
 | 8 stycznia 2027 | Stosowanie sankcji za naruszenia (Art. 92) |
-| ~2027 | Oczekiwane akty delegowane dotyczące obowiązkowego GWP |
+| Rok po przyjęciu aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę | Początek obowiązku deklarowania GWP (art. 95 ust. 9) |
 | 9 stycznia 2031 | Wygasają EAD wydane na podstawie CPR 305/2011 |
 | 9 stycznia 2036 | Koniec możliwości stosowania starych ETA dla membran innowacyjnych |
 | 8 stycznia 2040 | Zakończenie pełnego okresu przejściowego |
 
 ## Przykłady wyrobów
 
-**Membrana bitumiczna SBS dachowa**: Rolka membrany grubości 4,2 mm, nośnik z tkaniny z włókna szklanego + poliester, modyfikacja SBS, górna posypka łupkowa. Produkowana według EN 13956. Producent stosuje dziś wymagania właściwe dla hEN, a po publikacji odpowiedniej hTS będzie przechodził na docelowy model DoP&C.
+**Membrana bitumiczna SBS dachowa**: Rolka membrany grubości 4,2 mm, nośnik z tkaniny z włókna szklanego + poliester, modyfikacja SBS, górna posypka łupkowa. Produkowana według EN 13956. Producent stosuje dziś wymagania właściwe dla hEN, a od dnia rozpoczęcia nowych obowiązków dla tej rodziny wyrobów będzie sporządzał DoP&C.
 
 **Membrana PVC-P do fundamentów**: Folia PVC-P grubości 1,5 mm bez wzmocnienia, przeznaczona do izolacji fundamentów i ścian piwnic w kontakcie z gruntem. EN 13969, system AVS 3. Producent musi deklarować odporność na chemikalia glebowe (kwasy humusowe), wodoszczelność i wytrzymałość mechaniczną.
 
@@ -95,9 +95,9 @@ Producent elastycznej membrany dachowej (EN 13956) zobowiązany jest deklarować
 - [ ] Przeprowadzić kompletne badanie ITT w akredytowanym laboratorium dla wszystkich deklarowanych właściwości
 - [ ] Dla systemu 3 – obecnie (AVCP 3) sprawozdanie z badań typu wydaje notyfikowane laboratorium; docelowo (AVS 3 wg CPR 2024/3110) certyfikat wydaje jednostka notyfikowana (o ocenę przez partnerskie jednostki notyfikowane można zapytać [Multicert](https://www.multicert.pl) – ich przedstawiciela w Polsce)
 - [ ] Opracować i wdrożyć procedury FPC (kontrola surowców, kontrola procesu, badania wyrobu gotowego)
-- [ ] Przygotować wzór DoP&C z właściwościami wymaganymi dla tej rodziny wyrobów oraz plan jego cyfrowego udostępniania po publikacji odpowiedniej hTS
+- [ ] Przygotować wzór DoP&C z właściwościami wymaganymi dla tej rodziny wyrobów oraz plan jego cyfrowego udostępniania od dnia rozpoczęcia nowych obowiązków
 - [ ] Przegląd składu wyrobu pod kątem SVHC (szczególnie plastyfikatory w PVC, PAH w bitumie)
-- [ ] Zebrać dane środowiskowe od dostawców bitumu i polimerów do przyszłej EPD (GWP obowiązkowe po publikacji nowych hTS)
+- [ ] Zebrać dane środowiskowe od dostawców bitumu i polimerów do przyszłej EPD (GWP obowiązkowe co do zasady rok po przyjęciu aktu wykonawczego)
 - [ ] Walidacja danych środowiskowych przez JN (System AVS 3+) dla deklaracji GWP w DoP&C
 - [ ] Oznakować wyroby (rolki, opakowania) znakiem CE z wymaganymi informacjami
 - [ ] Zaplanować harmonogram odnawiania badań ITT (typowo co 5 lat lub przy zmianach receptury)

@@ -34,7 +34,7 @@ Rodzina obejmuje: bariery ochronne stalowe (Highway Restraint Systems) – barie
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Rodzina 12 jest zróżnicowana pod względem systemu AVS:
 
@@ -42,7 +42,7 @@ Rodzina 12 jest zróżnicowana pod względem systemu AVS:
 
 Testy zderzeniowe barier to specjalistyczne, kosztowne badania przeprowadzane na akredytowanych torach badawczych. W Europie funkcjonuje kilka laboratoriów zdolnych do przeprowadzenia testów wg EN 1317 z pełnym monitoringiem (akcelerometry, kamery szybkie, pomiary odkształceń). Wyniki testów zderzeniowych stanowią podstawę raportu z klasyfikacji.
 
-**System AVS 3** będzie w modelu docelowym stosowany dla **bezpiecznych słupów drogowych** (EN 12767), **słupów oświetleniowych** (EN 40-2) i **znaków drogowych** (EN 1463-1, EN 12966). Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do czasu publikacji odpowiedniej hTS producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
+**System AVS 3** będzie w modelu docelowym stosowany dla **bezpiecznych słupów drogowych** (EN 12767), **słupów oświetleniowych** (EN 40-2) i **znaków drogowych** (EN 1463-1, EN 12966). Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do dnia rozpoczęcia nowych obowiązków producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
 
 **System AVS 3+** – walidacja danych środowiskowych. Gdy producent deklaruje w DoP&C właściwości środowiskowe (np. GWP — potencjał globalnego ocieplenia, obliczony metodą LCA zgodnie z EN 15804+A2), wyniki te muszą zostać zwalidowane przez jednostkę notyfikowaną w Systemie AVS 3+. Walidacja potwierdza rzetelność obliczeń LCA i ma zastosowanie, gdy producent deklaruje właściwości środowiskowe w DoP&C.
 
@@ -95,7 +95,7 @@ Ocenę zgodności wyposażenia dróg prowadzą jednostki notyfikowane – o cert
 |---|---|
 | 8 stycznia 2026 | Rozpoczęcie stosowania przepisów ramowych CPR 2024/3110 |
 | 8 stycznia 2027 | Stosowanie sankcji za naruszenia (Art. 92) |
-| ~2027 | Akty delegowane w zakresie GWP i trwałości dla wyposażenia dróg |
+| Rok po przyjęciu aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę | Początek obowiązku deklarowania GWP (art. 95 ust. 9) |
 | 9 stycznia 2031 | Wygasają EAD wydane na podstawie CPR 305/2011 |
 | 8 stycznia 2040 | Zakończenie pełnego okresu przejściowego |
 
@@ -103,9 +103,9 @@ Ocenę zgodności wyposażenia dróg prowadzą jednostki notyfikowane – o cert
 
 **Bariera stalowa SP-04 klasy N2/W4/A**: Stalowa bariera bezpieczeństwa jednostronna, typ W-bariera, klasa powstrzymywania N2, szerokość robocza W4 (≤ 1,3 m), ASI klasy A. EN 1317-2. Produkowana z blachy stalowej S355MC 4 mm, cynkowanie ogniowe 85 µm. System AVS 1 – producent posiada CoCP od jednostki notyfikowanej potwierdzający wyniki testu zderzeniowego TB32 (900 kg, 100 km/h, 20°) i TB11 (1500 kg, 100 km/h, 20°).
 
-**Stalowy słup oświetleniowy 8 m, klasa CE**: Słup conical stalowy wysokości 8 m, grubość ścianki 4 mm, klasa pasywnego bezpieczeństwa LE (Low Energy, 70 km/h), EN 12767 i EN 40-2. Cynkowanie ogniowe wg EN ISO 1461. System AVS 3 – NTL przeprowadza ITT (obliczenia statyczne, badanie grubości cynku, test uderzeniowy), JN wydaje certyfikat, a producent na obecnym etapie stosuje wymagania wynikające z hEN i DoP. Po publikacji odpowiedniej hTS będzie przechodził na model DoP&C.
+**Stalowy słup oświetleniowy 8 m, klasa CE**: Słup conical stalowy wysokości 8 m, grubość ścianki 4 mm, klasa pasywnego bezpieczeństwa LE (Low Energy, 70 km/h), EN 12767 i EN 40-2. Cynkowanie ogniowe wg EN ISO 1461. System AVS 3 – NTL przeprowadza ITT (obliczenia statyczne, badanie grubości cynku, test uderzeniowy), JN wydaje certyfikat, a producent na obecnym etapie stosuje wymagania wynikające z hEN i DoP. Od dnia rozpoczęcia nowych obowiązków będzie sporządzał DoP&C.
 
-**Folia retrorefleksyjna klasy RA2**: Folia mikropryzmatyczna do znaków drogowych, klasa retrorefleksji RA2, R2, trwałość 10 lat gwarantowana, EN 1463-1. System AVS 3 – producent (3M, ORAFOL, Avery Dennison) zleca ITT do NTL (laboratorium fotometryczne), uzyskuje certyfikat od JN i na obecnym etapie stosuje wymagania wynikające z hEN i DoP. Po publikacji odpowiedniej hTS będzie przechodził na model DoP&C.
+**Folia retrorefleksyjna klasy RA2**: Folia mikropryzmatyczna do znaków drogowych, klasa retrorefleksji RA2, R2, trwałość 10 lat gwarantowana, EN 1463-1. System AVS 3 – producent (3M, ORAFOL, Avery Dennison) zleca ITT do NTL (laboratorium fotometryczne), uzyskuje certyfikat od JN i na obecnym etapie stosuje wymagania wynikające z hEN i DoP. Od dnia rozpoczęcia nowych obowiązków będzie sporządzał DoP&C.
 
 ## Checklist producenta
 

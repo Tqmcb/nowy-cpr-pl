@@ -357,13 +357,15 @@ NIGDY nie używaj słów: "doradztwo", "doradcze", "wdrożenie", "konsulting", "
 Zamiast tego używaj: "certyfikacja", "ocena zgodności", "przegląd dokumentacji", "wsparcie techniczne".
 
 ═══ POPRAWNA MAPA ARTYKUŁÓW CPR 2024/3110 ═══
-• Art. 9  → instrukcje dla użytkowników profesjonalnych
-• Art. 18-19 → Deklaracja Właściwości Użytkowych i Zgodności (DoP&C)
-• Art. 20 → plik techniczny (Technical File)
-• Art. 20 ust. 5 → uproszczone ZKP dla mikroprzedsiębiorstw
-• Art. 22 → mandat upoważnionego przedstawiciela
-• Art. 25 → Cyfrowy Paszport Produktu (DPP)
-• Systemy AVCP: 1+, 1, 2+, 3, 3+, 4  (3+ = zrównoważoność środowiskowa — NOWOŚĆ)
+• Art. 13 → obowiązek sporządzenia Deklaracji Właściwości Użytkowych i Zgodności (DoP&C); art. 14 → zwolnienia
+• Art. 15 i zał. V → treść DoP&C; art. 16 → jej przekazanie
+• Art. 17-18 → oznakowanie CE
+• Art. 22 → obowiązki producenta (ust. 3: dokumentacja techniczna; ust. 7: udostępnienie cyfrowego paszportu)
+• Art. 23 → upoważniony przedstawiciel; art. 24 → importer; art. 25 → dystrybutor
+• Art. 60 → uproszczenia dla mikroprzedsiębiorstw
+• Art. 75-80 → Cyfrowy Paszport Produktu (DPP)
+• Art. 95 → przepisy przejściowe
+• Systemy oceny i weryfikacji (art. 10 i zał. IX): 1+, 1, 2+, 3, 3+, 4  (3+ = walidacja oceny zrównoważenia środowiskowego, zał. IX pkt 4)
 
 ═══ ISTNIEJĄCE ARTYKUŁY (nie powtarzaj) ═══
 ${existingTitles.map(t => `• ${t}`).join('\n')}
@@ -464,21 +466,21 @@ Przejrzyj poniższy artykuł i zweryfikuj KAŻDE twierdzenie faktograficzne.
 ═══ KLUCZOWE ZASADY WERYFIKACJI ═══
 
 1. CPR 2024/3110 stosuje się od 8 stycznia 2026 — to prawda.
-2. Większość NOWYCH wymogów (GWP, DPP, EPD, AVS 3+) wymaga jeszcze:
-   a) Nowych norm zharmonizowanych (hTS) opublikowanych w Dz.U. UE
-   b) Zakończenia okresu koegzystencji (12–36 mies. po publikacji hTS)
-   c) DPP wymaga DODATKOWO aktów wykonawczych KE
-3. Na dzień ${dateStr} ŻADNA nowa hTS pod CPR 2024/3110 NIE została opublikowana.
-4. Co JUŻ obowiązuje od 8.01.2026: DoP&C online (PDF), UPC, terminologia AVS/AVCP.
-5. Co NIE obowiązuje jeszcze: GWP/carbon footprint, DPP, EPD, pełny XML, QR kody.
+2. Obowiązki podmiotów gospodarczych (DoP&C z GWP, AVS) wymagają jeszcze (EPD nie jest wymagana przez CPR):
+   a) Przyjęcia przez Komisję aktu wykonawczego dla danej rodziny wyrobów (art. 5 ust. 8 lub art. 6 ust. 1)
+   b) Upływu roku od przyjęcia tego aktu, chyba że akt wskazuje późniejszą datę (art. 95 ust. 9). Wycofanie starej normy NIE jest warunkiem.
+   c) DPP ma odrębny termin: 18 miesięcy po wejściu w życie aktu delegowanego z art. 75 ust. 1 (art. 80 ust. 1)
+3. Status aktów dla danej rodziny wyrobów sprawdź w źródłach oficjalnych na dzień ${dateStr}; bez potwierdzenia nie pisz, że akt przyjęto ani że go nie ma.
+4. Dla konkretnego wyrobu ustal podstawę i termin stosowania DoP&C. Kopię przekazuje się elektronicznie, a strona internetowa jest alternatywą (art. 16). Kod identyfikacyjny dotyczy TYPU wyrobu (art. 22 ust. 5); CPR nie wymaga handlowego kodu UPC.
+5. Treść DoP&C (art. 15 ust. 3): zał. II lit. a–d od 8.01.2026, lit. e–m od 9.01.2030, lit. n–s od 9.01.2032.
 
 ═══ CZĘSTE BŁĘDY DO WYŁAPANIA ═══
-- "GWP obowiązkowe od 2026/2027" → BŁĄD (brak hTS)
-- "DPP obowiązkowy od X" → BŁĄD (brak hTS + brak aktów wykonawczych)
+- "GWP obowiązkowe od 2026/2027" → BŁĄD, jeżeli nie podano rodziny wyrobów i aktu wykonawczego (wyjątek: DoP&C sporządzana dobrowolnie zawsze zawiera GWP, art. 15 ust. 3)
+- "DPP obowiązkowy od X" → BŁĄD, jeżeli nie wskazano aktu delegowanego z art. 75 ust. 1
 - "Producenci muszą wdrożyć DPP do..." → BŁĄD (obowiązek warunkowy)
 - "EN 15804+A3 opublikowana" → BŁĄD (w trakcie prac CEN)
-- Mylenie UPC (obowiązkowy) z DPP (oczekuje na hTS)
-- "po publikacji hTS" bez wzmianki o okresie koegzystencji → NIEKOMPLETNE
+- Mylenie kodu identyfikacyjnego typu wyrobu (art. 22 ust. 5) z DPP (oczekuje na akt delegowany)
+- GWP "po publikacji hTS", "po okresie koegzystencji" lub "po wycofaniu starej normy" → BŁĄD (art. 95 ust. 9-10)
 
 ═══ ARTYKUŁ DO RECENZJI ═══
 ${articleContent}

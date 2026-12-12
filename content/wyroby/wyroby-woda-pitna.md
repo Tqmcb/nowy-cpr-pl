@@ -26,7 +26,7 @@ Rodzina 29 obejmuje wszelkie wyroby budowlane, które w warunkach normalnego uż
 - **Powłoki wewnętrzne zbiorników** i rurociągów wodociągowych (cementy, żywice epoksydowe, polietylen)
 - **Uszczelnienia** złączy instalacji wodociągowych mających kontakt z wodą
 
-Kluczowe kryterium to **przeznaczenie** – rura PE-100 identycznego materiału objęta jest rodziną 29 jeśli transportuje wodę pitną, a rodziną 28 jeśli transportuje gaz lub inne media. Zakres stosowania musi być wyraźnie zadeklarowany w dokumentacji wyrobu; docelowo po publikacji odpowiedniej hTS będzie ujmowany w DoP&C.
+Kluczowe kryterium to **przeznaczenie** – rura PE-100 identycznego materiału objęta jest rodziną 29 jeśli transportuje wodę pitną, a rodziną 28 jeśli transportuje gaz lub inne media. Zakres stosowania musi być wyraźnie zadeklarowany w dokumentacji wyrobu; docelowo od dnia rozpoczęcia nowych obowiązków dla tej rodziny wyrobów będzie ujmowany w DoP&C.
 
 ## Normy zharmonizowane
 
@@ -40,12 +40,12 @@ Kluczowe kryterium to **przeznaczenie** – rura PE-100 identycznego materiału 
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Rodzina 29 jest jedną z nielicznych rodzin wyrobów budowlanych objętych **systemem AVS 1** – najwyższym poziomem nadzoru nad stałością właściwości użytkowych:
 
-- **System AVS 1** – dla wyrobów o krytycznym znaczeniu dla zdrowia publicznego (rury magistralne, armatura do wody pitnej w instalacjach publicznych): jednostka notyfikowana przeprowadza certyfikację wyrobu (product certification), wstępne badanie typu (ITT) oraz nadzoruje ZKP. Po publikacji odpowiedniej hTS producent będzie przechodził na **Deklarację Właściwości Użytkowych i Zgodności (DoP&C)** po uzyskaniu certyfikatu wyrobu od jednostki notyfikowanej.
-- **System AVS 3** – w modelu docelowym będzie dotyczył wyrobów o niższym profilu ryzyka (np. indywidualnych zaworów odcinających w instalacjach mieszkaniowych). Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do czasu publikacji odpowiedniej hTS producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
+- **System AVS 1** – dla wyrobów o krytycznym znaczeniu dla zdrowia publicznego (rury magistralne, armatura do wody pitnej w instalacjach publicznych): jednostka notyfikowana przeprowadza certyfikację wyrobu (product certification), wstępne badanie typu (ITT) oraz nadzoruje ZKP. Od dnia rozpoczęcia nowych obowiązków producent będzie sporządzał **Deklarację Właściwości Użytkowych i Zgodności (DoP&C)** po uzyskaniu certyfikatu wyrobu od jednostki notyfikowanej.
+- **System AVS 3** – w modelu docelowym będzie dotyczył wyrobów o niższym profilu ryzyka (np. indywidualnych zaworów odcinających w instalacjach mieszkaniowych). Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do dnia rozpoczęcia nowych obowiązków producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
 
 **System 3+** – walidacja danych środowiskowych (wyników LCA); istotna dla producentów deklarujących właściwości wg BWR 7 (np. trwałość rur miedzianych i możliwość odzysku metalu po demontażu instalacji).
 
@@ -103,7 +103,7 @@ Szczególną cechą rodziny 29 jest konieczność spełnienia **wymagań higieni
 - [ ] Przeprowadzić testy higieniczne: organoleptyczne, migracji metali, biostymulacji
 - [ ] Zweryfikować zawartość ołowiu w stopach metali (limit 0,3–0,5% Pb)
 - [ ] Wdrożyć ZKP i uzyskać certyfikat ZKP (AVS 1) lub samodzielnie certyfikować (AVS 3)
-- [ ] Przygotować wzór przyszłego DoP&C z pełną deklaracją właściwości higienicznych oraz plan przejścia po publikacji odpowiedniej hTS
+- [ ] Przygotować wzór przyszłego DoP&C z pełną deklaracją właściwości higienicznych oraz plan przejścia od dnia rozpoczęcia nowych obowiązków dla tej rodziny wyrobów
 - [ ] Walidacja danych środowiskowych przez JN (System AVS 3+) dla deklaracji GWP w DoP&C
 - [ ] Oznaczyć wyrób znakiem CE i udostępnić DoP&C w języku polskim
 - [ ] Ocenić GWP materiału i możliwość recyklingu po demontażu (BWR 7)

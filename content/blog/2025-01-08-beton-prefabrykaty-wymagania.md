@@ -78,7 +78,7 @@ Beton towarowy produkowany na terenie UE musi spełniać wymagania normy EN 206 
 
 Nowe rozporządzenie wprowadza dodatkowe wymogi dotyczące:
 
-1. **Deklarowania wskaźników środowiskowych** (GWP, ODP) – obowiązkowe po zakończeniu okresu koegzystencji (12–36 mies.) po publikacji nowej normy zharmonizowanej (hTS) dla betonu w Dz.U. UE (publikacja hTS przewidywana ok. 2027–2028, obowiązek ok. 2028–2030)
+1. **Deklarowania wskaźników środowiskowych** (GWP, a od 9 stycznia 2030 r. także m.in. ODP) – obowiązek rozpocznie się rok po przyjęciu przez Komisję aktu wykonawczego dla danej rodziny wyrobów, chyba że akt wskaże późniejszą datę (art. 95 ust. 9)
 2. **Informacji o składnikach** (cement, kruszywa, domieszki) w paszporcie wyrobu
 3. **Współczynnika cyrkularności** – zawartość materiałów z recyklingu
 

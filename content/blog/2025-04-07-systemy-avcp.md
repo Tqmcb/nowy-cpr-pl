@@ -159,7 +159,7 @@ Systemy 1+, 1, 2+ wymagają FPC - procedur zapewniających:
 - **System 3+** — nowy system dedykowany walidacji danych środowiskowych (wyników analizy cyklu życia — LCA)
 - **AVCP → AVS** — zmiana nazwy systemu (Assessment and Verification of Constancy of Performance → Assessment and Verification Systems)
 - **DoP → DoP&C** — Deklaracja Właściwości Użytkowych staje się Deklaracją Właściwości Użytkowych i Zgodności
-- Docelowo obowiązkowe deklarowanie właściwości środowiskowych — przede wszystkim śladu węglowego (GWP) i kolejnych wskaźników (ODP, AP, EP, POCP, ADP, WDP) — etapami, osobno dla każdej rodziny wyrobów po publikacji nowej normy zharmonizowanej
+- Docelowo obowiązkowe deklarowanie właściwości środowiskowych — przede wszystkim śladu węglowego (GWP) i kolejnych wskaźników (ODP, AP, EP, POCP, ADP, WDP) — etapami, osobno dla każdej rodziny wyrobów, w terminie wynikającym z aktu wykonawczego Komisji
 - Cyfrowa dostępność DoP&C (link online od 8.01.2026); format XML po aktach delegowanych KE
 - Obowiązek deklarowania wskaźników środowiskowych — osobno dla każdej rodziny wyrobów, bez jednej globalnej daty granicznej
 

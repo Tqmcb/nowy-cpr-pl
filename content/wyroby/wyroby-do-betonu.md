@@ -40,14 +40,14 @@ Do rodziny 26 należą również wyroby do naprawy betonu (zaprawy naprawcze wg 
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Dla rodziny 26 obowiązują systemy AVS (Assessment and Verification of Constancy of Performance) nr **2+** i **3**:
 
-- **System AVS 2+** – dla domieszek do betonu (EN 934-2) i kluczowych dodatków mineralnych: jednostka notyfikowana przeprowadza certyfikację zakładowej kontroli produkcji (ZKP), a producent wykonuje wstępne badanie typu. Po publikacji odpowiedniej hTS certyfikat ZKP będzie warunkiem przejścia na model DoP&C.
-- **System AVS 3** – w modelu docelowym będzie dotyczył domieszek do zapraw murarskich (EN 934-3) i betonu natryskowego (EN 934-5). Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do czasu publikacji odpowiedniej hTS producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
+- **System AVS 2+** – dla domieszek do betonu (EN 934-2) i kluczowych dodatków mineralnych: jednostka notyfikowana przeprowadza certyfikację zakładowej kontroli produkcji (ZKP), a producent wykonuje wstępne badanie typu. Od dnia rozpoczęcia nowych obowiązków certyfikat ZKP będzie warunkiem przejścia na model DoP&C.
+- **System AVS 3** – w modelu docelowym będzie dotyczył domieszek do zapraw murarskich (EN 934-3) i betonu natryskowego (EN 934-5). Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do dnia rozpoczęcia nowych obowiązków producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
 
-W modelu docelowym CPR 2024/3110 producent będzie wystawiał **Deklarację Właściwości Użytkowych i Zgodności (DoP&C)**, a certyfikat ZKP wystawiony przez jednostkę notyfikowaną będzie stanowił jej załącznik. Do czasu publikacji odpowiedniej hTS co do zasady stosuje się dotychczasowe dokumenty wynikające z hEN.
+W modelu docelowym CPR 2024/3110 producent będzie wystawiał **Deklarację Właściwości Użytkowych i Zgodności (DoP&C)**, a certyfikat ZKP wystawiony przez jednostkę notyfikowaną będzie stanowił jej załącznik. Do dnia rozpoczęcia nowych obowiązków co do zasady stosuje się dotychczasowe dokumenty wynikające z hEN.
 
 **System AVS 3+** – walidacja danych środowiskowych. Jeżeli producent będzie deklarował w DoP&C właściwości środowiskowe (np. GWP — potencjał globalnego ocieplenia, obliczony metodą LCA zgodnie z EN 15804+A2), wyniki mogą wymagać walidacji w systemie 3+ po opublikowaniu odpowiednich hTS i aktów wykonawczych. Walidacja potwierdza rzetelność obliczeń LCA.
 
@@ -60,7 +60,7 @@ W modelu docelowym CPR 2024/3110 producent będzie wystawiał **Deklarację Wła
 - Opóźnianie: czas wiązania wydłużony o ≥ 90 minut
 
 **Właściwości środowiskowe – priorytet CPR 2024:**
-- Potencjał globalnego ocieplenia (GWP) – parametr docelowo deklarowany dla dodatków mineralnych po publikacji odpowiednich hTS
+- Potencjał globalnego ocieplenia (GWP) – parametr docelowo deklarowany dla dodatków mineralnych od dnia rozpoczęcia nowych obowiązków dla tej rodziny wyrobów
 - Zawartość substancji regulowanych (chlorki, alkalia) – limity wpływające na trwałość zbrojenia
 - Biodegradowalność składników organicznych domieszek
 
@@ -101,7 +101,7 @@ CPR 2024 po raz pierwszy wyraźnie stwarza ramy dla **uzupełniających materia�
 - [ ] Uzyskać certyfikat ZKP od jednostki notyfikowanej (system AVS 2+)
 - [ ] Przeprowadzić badania chlorków, alkaliów i substancji szkodliwych
 - [ ] Walidacja danych środowiskowych przez JN (System AVS 3+) dla deklaracji GWP w DoP&C
-- [ ] Przygotować wzór DoP&C i plan przejścia z DoP po publikacji odpowiedniej hTS oraz odpowiednio zaktualizować oznakowanie CE
+- [ ] Przygotować wzór DoP&C i plan przejścia z DoP od dnia rozpoczęcia nowych obowiązków dla tej rodziny wyrobów oraz odpowiednio zaktualizować oznakowanie CE
 - [ ] Ocenić i zadeklarować GWP wyrobu (BWR 7)
 - [ ] Sprawdzić zawartość substancji SVHC i zarejestrować w bazie SCIP
 - [ ] Zaktualizować kartę charakterystyki (SDS) zgodnie z CLP i REACH

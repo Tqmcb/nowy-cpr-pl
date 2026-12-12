@@ -82,11 +82,10 @@ Każdy wyrób izolacyjny z oznakowaniem CE musi posiadać:
 
 ## CPR 2024 – nowe wymogi dla izolacji
 
-Po wejściu w życie zaktualizowanych norm zharmonizowanych (hTS) dla wyrobów izolacyjnych — publikacja przewidywana ok. 2027–2029 w Dz.U. UE zgodnie z planem prac KE COM(2025) 772, po zakończeniu okresu koegzystencji (ok. 12–24 mies.) — wyroby izolacyjne będą musiały deklarować:
+Według planu prac KE COM(2025) 772 dostarczenie nowych norm dla wyrobów izolacyjnych i przyjęcie aktu wykonawczego są planowane na 2029 r. Obowiązek stosowania norm rozpocznie się rok po przyjęciu aktu, chyba że akt wskaże późniejszą datę (art. 95 ust. 9 CPR 2024/3110). Od tego dnia producenci będą musieli deklarować:
 
-- **GWP (Global Warming Potential)** – potencjał globalnego ocieplenia
-- **ODP (Ozone Depletion Potential)** – niszczenie warstwy ozonowej
-- **Zawartość materiałów z recyklingu**
+- **GWP (Global Warming Potential)** – cztery charakterystyki dotyczące skutków zmiany klimatu,
+- **ODP (Ozone Depletion Potential)** – zubożenie warstwy ozonowej, wymagane w DoP&C od 9 stycznia 2030 r., wraz z pozostałymi charakterystykami z załącznika II lit. e–m.
 
 Ma to szczególne znaczenie dla EPS i XPS (związane z HBCD i blowing agents) oraz PIR/PUR.
 

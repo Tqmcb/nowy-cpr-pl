@@ -18,7 +18,7 @@ sources:
 
 Norma **EN 15804** to fundament europejskiego systemu deklaracji środowiskowych wyrobów budowlanych (EPD — *Environmental Product Declaration*). Jej aktualna wersja z poprawką +A2 obowiązuje od 2019 r. i wyznaczyła nowe standardy oceny cyklu życia (LCA) w budownictwie. Trwają prace nad kolejną — już trzecią — poprawką, oznaczaną roboczo jako **EN 15804+A3**.
 
-Dla producentów wyrobów budowlanych zmiana ta nie jest kwestią odległej przyszłości. CPR 2024/3110 przewiduje docelowo obowiązkowe wskaźniki środowiskowe powiązane z EN 15804 — obowiązek wejdzie w życie osobno dla każdej rodziny wyrobów, po opublikowaniu nowych norm zharmonizowanych (hTS). Na marzec 2026 żadna nowa hTS nie została jeszcze opublikowana. Wymagania nowego systemu AVS 3+ bezpośrednio odwołują się do tej normy. Warto już teraz rozumieć kierunek rewizji.
+Dla producentów wyrobów budowlanych zmiana ta nie jest kwestią odległej przyszłości. CPR 2024/3110 przewiduje docelowo obowiązkowe wskaźniki środowiskowe powiązane z EN 15804 — obowiązek wejdzie w życie osobno dla każdej rodziny wyrobów, co do zasady rok po przyjęciu przez Komisję aktu wykonawczego dotyczącego nowej normy zharmonizowanej (hTS). Na marzec 2026 żadna nowa hTS nie została jeszcze opublikowana. Wymagania nowego systemu AVS 3+ bezpośrednio odwołują się do tej normy. Warto już teraz rozumieć kierunek rewizji.
 
 ---
 
@@ -44,11 +44,11 @@ Trzy główne czynniki napędzają prace nad kolejną rewizją:
 
 ### 1. Nowe wymagania CPR 2024/3110
 
-Rozporządzenie CPR 2024/3110 przewiduje **obowiązkową deklarację wskaźnika GWP** (Global Warming Potential) dla wyrobów budowlanych objętych nowymi normami zharmonizowanymi (hTS) — obowiązek aktywuje się po zakończeniu okresu koegzystencji (typowo 12–36 mies.) po publikacji zaktualizowanej hTS dla danej rodziny wyrobów w Dz.U. UE (na marzec 2026 żadna hTS nie opublikowana). Jednocześnie nowy **system AVS 3+** (*AVCP zrównoważoność środowiskowa*) wymaga, by EPD były sporządzane i weryfikowane według aktualnych zasad EN 15804.
+Rozporządzenie CPR 2024/3110 przewiduje **obowiązkową deklarację wskaźnika GWP** (Global Warming Potential) dla wyrobów budowlanych objętych nowymi normami zharmonizowanymi (hTS) — obowiązek rozpoczyna się rok po przyjęciu aktu wykonawczego dla danej rodziny wyrobów, chyba że akt wskaże późniejszą datę (art. 95 ust. 9). Na marzec 2026 żadna nowa hTS nie została jeszcze opublikowana. W **systemie AVS 3+** jednostka notyfikowana waliduje ocenę zrównoważenia środowiskowego wykonaną przez producenta, w tym dane wejściowe i założenia (załącznik IX pkt 4). EPD może być źródłem danych do tej oceny.
 
-To stworzyło konieczność doprecyzowania normy w zakresie:
+Nowe przepisy stworzyły konieczność doprecyzowania normy w zakresie:
 - minimalnych wymagań dla EPD używanych w AVS 3+,
-- zakresu modułów obowiązkowych (A1–A3 bezwzględnie, C+D jako zalecane),
+- zakresu modułów obowiązkowych (w DoP&C właściwości środowiskowe podaje się dla całego cyklu życia wyrobu – art. 15 ust. 2),
 - warunków walidacji przez jednostki notyfikowane.
 
 ### 2. Aktualizacja metodyki Environmental Footprint (EF)
@@ -133,7 +133,7 @@ Jeśli producent planuje inwestycję w pełne LCA/EPD, warto:
 
 ### Planowanie budżetu dla AVS 3+
 
-Jeśli producent sporządza EPD dobrowolnie lub na potrzeby przetargów (GPP), deklaracja powinna spełniać bieżące wymagania EN 15804+A2. System AVS 3+ stanie się obowiązkowy dopiero po opublikowaniu nowej normy zharmonizowanej (hTS) dla danej grupy wyrobów — na marzec 2026 żadna nowa hTS nie została jeszcze opublikowana. Koszty aktualizacji EPD do +A3 powinny być uwzględnione w budżecie R&D na lata 2026–2029.
+Jeśli producent sporządza EPD dobrowolnie lub na potrzeby przetargów (GPP), deklaracja powinna spełniać bieżące wymagania EN 15804+A2. System AVS 3+ stanie się obowiązkowy rok po przyjęciu aktu wykonawczego dla danej rodziny wyrobów, chyba że akt wskaże późniejszą datę. Na marzec 2026 żadna nowa hTS nie została jeszcze opublikowana. Koszty aktualizacji EPD do +A3 powinny być uwzględnione w budżecie R&D na lata 2026–2029.
 
 ### Deklaracje DPP-ready
 

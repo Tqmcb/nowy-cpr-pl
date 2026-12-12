@@ -65,7 +65,7 @@ Polski producent nie musi stosować się do tych przepisów na własnym rynku. A
 
 W Polsce podstawą prawną GPP jest **ustawa Prawo zamówień publicznych z 2021 roku** (Dz.U. 2021 poz. 1129 ze zm.). Artykuł 246 PZP nakłada na zamawiających obowiązek stosowania kryterium najlepszego stosunku ceny do jakości, w ramach którego dopuszczalne jest uwzględnianie kryteriów środowiskowych. Ustawa nie narzuca jednak konkretnych wskaźników GWP ani minimalnych progów EPD — ich zastosowanie zależy od decyzji zamawiającego.
 
-Równoległą podstawę stanowi **CPR 2024/3110** jako rozporządzenie UE stosowane bezpośrednio w Polsce od 8 stycznia 2026 roku — bez potrzeby transpozycji do prawa krajowego. CPR 2024 włącza GWP do katalogu właściwości użytkowych wyrobu budowlanego, jednak **obowiązek jego deklarowania w DoP&C stanie się skuteczny dopiero po przyjęciu odpowiednich norm zharmonizowanych i aktów delegowanych**. Zamawiający publiczni mogą już dziś wymagać EPD jako kryterium przetargowego na podstawie PZP — jednak nie wynika to jeszcze wprost z CPR, lecz z autonomicznej decyzji zamawiającego.
+Równoległą podstawę stanowi **CPR 2024/3110** jako rozporządzenie UE stosowane bezpośrednio w Polsce od 8 stycznia 2026 roku — bez potrzeby transpozycji do prawa krajowego. CPR 2024 włącza GWP do katalogu właściwości użytkowych wyrobu budowlanego, jednak **obowiązek jego deklarowania w DoP&C rozpocznie się osobno dla każdej rodziny wyrobów, rok po przyjęciu aktu wykonawczego, chyba że akt wskaże późniejszą datę**. Zamawiający publiczni mogą już dziś wymagać EPD jako kryterium przetargowego na podstawie PZP — jednak nie wynika to jeszcze wprost z CPR, lecz z autonomicznej decyzji zamawiającego.
 
 **Gdzie GPP pojawia się już dziś w Polsce:**
 

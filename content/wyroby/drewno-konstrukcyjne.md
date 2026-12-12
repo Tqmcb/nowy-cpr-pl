@@ -31,7 +31,7 @@ Drewno jest jednym z najstarszych materiałów konstrukcyjnych, lecz CPR 2024/31
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Dla drewna konstrukcyjnego z rodziny 13 obowiązuje:
 
@@ -78,7 +78,7 @@ Najistotniejsze zmiany dla producentów drewna konstrukcyjnego wynikające z CPR
 | 9 stycznia 2031 | Wygaśnięcie EAD wydanych na podstawie CPR 305/2011 |
 | 8 stycznia 2040 | Koniec okresu przejściowego |
 
-Producenci, którzy uzyskali certyfikację pod CPR 305/2011, nie muszą automatycznie przechodzić na DoP&C z dniem 8 stycznia 2026. W praktyce moment przejścia będzie zależał od publikacji odpowiedniej hTS dla danej rodziny wyrobów oraz odnowienia certyfikacji.
+Producenci, którzy uzyskali certyfikację pod CPR 305/2011, nie muszą automatycznie przechodzić na DoP&C z dniem 8 stycznia 2026. Nowe obowiązki zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę (art. 95 ust. 9). Termin ten nie zależy od daty odnowienia certyfikatu.
 
 ## Przykłady wyrobów
 

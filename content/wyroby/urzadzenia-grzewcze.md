@@ -39,12 +39,12 @@ Główne właściwości użytkowe deklarowane w DoP&C obejmują: sprawność ene
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Dla rodziny 27 obowiązują systemy AVS (Assessment and Verification of Constancy of Performance) nr **3** i **4**:
 
 - **System AVS 4** – dla urządzeń grzewczych niższej klasy, o prostszym profilu właściwości deklarowanych, stosowanych w standardowych warunkach budowlanych: producent samodzielnie przeprowadza badanie typu i zakładową kontrolę produkcji (ZKP).
-- **System AVS 3** – w modelu docelowym będzie dotyczył urządzeń z rozszerzonymi deklaracjami (emisje, efektywność energetyczna, odporność ogniowa). Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do czasu publikacji odpowiedniej hTS producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP; nowy układ dokumentacji i oznakowania będzie wynikał z przyszłej specyfikacji.
+- **System AVS 3** – w modelu docelowym będzie dotyczył urządzeń z rozszerzonymi deklaracjami (emisje, efektywność energetyczna, odporność ogniowa). Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do dnia rozpoczęcia nowych obowiązków producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP; nowy układ dokumentacji i oznakowania będzie wynikał z przyszłej specyfikacji.
 
 **System 3+** – dla walidacji danych środowiskowych (wyników LCA) dotyczących GWP urządzenia grzewczego i spalania paliw.
 
@@ -102,7 +102,7 @@ Dla rodziny 27 obowiązują systemy AVS (Assessment and Verification of Constanc
 - [ ] Wybrać właściwy system AVS (3 lub 4) i odpowiednią normę zharmonizowaną
 - [ ] Zlecić badania ITT w laboratorium notyfikowanym (AVS 3): sprawność, NOx, CO, PM
 - [ ] Wdrożyć zakładową kontrolę produkcji (ZKP) i prowadzić jej dokumentację
-- [ ] Przygotować wzór przyszłego DoP&C z deklaracją wszystkich wymaganych właściwości oraz plan przejścia po publikacji odpowiedniej hTS
+- [ ] Przygotować wzór przyszłego DoP&C z deklaracją wszystkich wymaganych właściwości oraz plan przejścia od dnia rozpoczęcia nowych obowiązków dla tej rodziny wyrobów
 - [ ] Ocenić GWP urządzenia i ująć w DoP&C (BWR 7)
 - [ ] Walidacja danych środowiskowych przez JN (System AVS 3+) dla deklaracji GWP w DoP&C
 - [ ] Umieścić oznakowanie CE na urządzeniu i w dokumentacji sprzedażowej
