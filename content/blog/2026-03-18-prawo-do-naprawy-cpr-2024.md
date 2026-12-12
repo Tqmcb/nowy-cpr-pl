@@ -121,9 +121,9 @@ Przy projektowaniu nowych wyrobów lub aktualizacji istniejących uwzględnij:
 
 | Data | Wymaganie |
 |---|---|
-| 8 stycznia 2026 | CPR 2024/3110 w pełni obowiązuje — system AVS 3+ dostępny dobrowolnie; deklarowanie właściwości środowiskowych stanie się obowiązkiem dopiero po publikacji nowej hTS dla danej grupy wyrobów |
+| 8 stycznia 2026 | Ogólna data rozpoczęcia stosowania CPR 2024/3110; deklarowanie właściwości środowiskowych stanie się obowiązkiem osobno dla każdej rodziny wyrobów |
 | 2026–2027 | Komisja KE opracowuje akty delegowane ESPR dla wyrobów budowlanych |
-| 2027–2032 | GWP (ślad węglowy) obowiązkowy po zakończeniu okresu koegzystencji (12–36 mies.) po publikacji nowej hTS dla danych rodzin wyrobów w Dz.U. UE |
+| Osobno dla każdej rodziny wyrobów | GWP (ślad węglowy) obowiązkowy rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny, chyba że akt wskaże późniejszą datę (art. 95 ust. 9) |
 | 2028–2030 | Spodziewane akty delegowane ESPR z wymaganiami trwałości i naprawialności |
 
 ## Podsumowanie — dlaczego warto działać już teraz?

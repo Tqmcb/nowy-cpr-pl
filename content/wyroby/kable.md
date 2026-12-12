@@ -77,7 +77,7 @@ Do klas B1ca–Dca dochodzą dodatkowe podklasy:
 ## Zmiany względem CPR 305/2011
 
 1. **Kable już objęte CPR od 2017** – CPR 2024 nie zmienia zasadniczo systemu, ale aktualizuje wymagania dokumentacyjne i dostosowuje DoP&C do nowego formatu.
-2. **Obowiązkowe deklaracje środowiskowe (BWR 7)** – po raz pierwszy kable muszą deklarować GWP i zawartość recyklatu (miedź z odzysku ma GWP ok. 10× niższe niż pierwotna).
+2. **Obowiązkowe deklaracje środowiskowe (BWR 7)** – producenci kabli będą musieli deklarować GWP rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę (art. 95 ust. 9). Miedź z odzysku ma GWP ok. 10× niższe niż pierwotna.
 3. **Rozszerzenie na kable LSZH** – CPR 2024 jasno wskazuje, że kable bezhalogenowe deklarujące niskie emisje HF powinny korzystać z podklas s1a/s1b w klasyfikacji dymu.
 4. **Precyzja dla kabli data center** – instalacje centrum danych (Cat 6A, Cat 8, kable optyczne) uzyskały klarowniejszy status w rodzinie 31.
 

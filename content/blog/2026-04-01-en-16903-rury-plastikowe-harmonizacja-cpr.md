@@ -82,26 +82,24 @@ To jest **jedyny moment, w którym norma CEN staje się normą zharmonizowaną p
 
 **Bez tej publikacji norma NIE jest zharmonizowana pod CPR — niezależnie od tego, co napisano na okładce normy CEN, niezależnie od tego, czy norma zawiera Załącznik ZA, niezależnie od opinii jakiegokolwiek eksperta.** Tylko OJEU rozstrzyga.
 
-### Krok 5: Okres koegzystencji
+### Krok 5: Rok na przygotowanie
 
-Po publikacji w OJEU rozpoczyna się **okres koegzystencji** — zazwyczaj trwający od 12 do 36 miesięcy. W tym czasie obowiązują równolegle stara i nowa norma:
+Normę można stosować dobrowolnie od dnia przyjęcia aktu wykonawczego (art. 5 ust. 8), a od wejścia specyfikacji w życie producent może na jej podstawie sporządzić DoP&C. Obowiązek zaczyna się **rok po przyjęciu aktu wykonawczego**, chyba że akt wskaże późniejszą datę (art. 95 ust. 9 CPR 2024/3110).
 
-- producenci mogą wystawiać DoP&C na podstawie nowej normy (i uzyskiwać CE),
-- producenci mogą też kontynuować stosowanie starej normy,
-- obie ścieżki są prawnie ważne i równoważne.
+Ten rok daje producentom czas na przystosowanie się, zebranie wymaganych danych (np. LCA/GWP), przejście przez audyt jednostki notyfikowanej i wdrożenie zmian w dokumentacji i oznakowaniu.
 
-Okres koegzystencji daje producentom czas na przystosowanie się, zebranie wymaganych danych (np. LCA/GWP), przejście przez audyt jednostki notyfikowanej i wdrożenie zmian w dokumentacji i oznakowaniu.
+### Krok 6: CE staje się obowiązkowe
 
-### Krok 6: Data wycofania — CE staje się obowiązkowe
-
-Po zakończeniu okresu koegzystencji stara norma **traci status normy zharmonizowanej**. Od tej daty:
+Po upływie roku od przyjęcia aktu wykonawczego (albo w późniejszej dacie wskazanej w akcie):
 
 - nowe partie wyrobów muszą być objęte DoP&C opartą na nowej normie zharmonizowanej,
 - oznakowanie CE jest **obowiązkowe** dla wyrobów wchodzących w zakres normy,
 - brak CE = zakaz wprowadzania na rynek UE,
-- wyroby wprowadzone na rynek przed datą wycofania na podstawie starej normy mogą pozostać w obrocie.
+- wyroby wprowadzone na rynek przed tą datą mogą pozostać w obrocie.
 
-To dopiero po tym kroku producent rur — lub jakiegokolwiek innego wyrobu budowlanego — ma prawny obowiązek oznakowania CE.
+Jeżeli dla danej rodziny istniała starsza norma zharmonizowana, Komisja wycofuje odniesienie do niej w ciągu roku od rozpoczęcia stosowania nowych obowiązków (art. 95 ust. 10). Początek obowiązku nie zależy od tego wycofania.
+
+Rok od przyjęcia aktu dotyczy wyłącznie obowiązków wynikających z nowej specyfikacji. Wyroby, które już dziś wymagają oznakowania CE według rozporządzenia 305/2011, nadal muszą je mieć.
 
 ---
 
@@ -128,24 +126,22 @@ CPR 2024/3110 wprowadził nową koncepcję normy zharmonizowanej — **hTS (harm
 
 Norma EN 16903:2026 opracowana przez CEN/TC 155 jest normą PCR do celów EPD — bez mandatu CPR nie zawiera elementów wymaganych przez hTS. Gdyby jednak KE wydała mandat normalizacyjny dla tej kategorii wyrobów w ramach CPR 2024, komitet CEN/TC 155 musiałby opracować nową wersję normy lub znaczący suplement z wymaganym Załącznikiem ZA oraz elementami środowiskowymi.
 
-Realny termin harmonizacji tej kategorii wyrobów: optymistycznie **2028–2030**, przy założeniu że KE zdecyduje się na wydanie mandatu.
+Terminu harmonizacji tej kategorii wyrobów nie można dziś podać. Wyjaśniamy to w następnej części.
 
 ---
 
 ## Kiedy producenci rur muszą się przygotować?
 
-Poniżej przedstawiamy szacunkowy harmonogram — na podstawie aktualnej wiedzy o procesach normalizacyjnych KE i CEN — zakładający, że KE zdecyduje się mandatować tę kategorię wyrobów pod CPR 2024:
+Plan prac Komisji COM(2025) 772 wskazuje dla rur i zbiorników niestykających się z wodą do spożycia (rodzina 28) dwa etapy przygotowawcze:
 
-| Etap | Szacowany termin |
+| Etap | Planowany termin |
 |---|---|
-| Mandat normalizacyjny KE dla rur z tworzyw sztucznych | 2026–2027 (niepewny, brak potwierdzenia) |
-| Opracowanie hTS przez CEN/TC 155 z Załącznikiem ZA | 2027–2029 |
-| Ocena Załącznika ZA przez Komisję Europejską | 2029–2030 |
-| Akt wykonawczy — publikacja odniesienia w OJEU | 2030–2031 |
-| Początek okresu koegzystencji | 2030–2031 |
-| CE obowiązkowe (koniec koegzystencji) | 2032–2033 |
+| Ustalenie, które wyroby zostaną objęte pracami | 2028 |
+| Ustalenie zasadniczych charakterystyk, klas i wartości progowych | 2029 |
 
-**Wniosek:** Nawet w najbardziej optymistycznym scenariuszu producenci rur z tworzyw sztucznych mają realnie **6–8 lat** na przygotowanie do ewentualnego obowiązku CE pod CPR 2024. Nie ma powodu do paniki — ale jest powód do wczesnego planowania.
+Terminów wniosku normalizacyjnego, dostarczenia norm i przyjęcia aktu wykonawczego plan nie podaje.
+
+**Wniosek:** na podstawie planu nie da się wyliczyć roku, w którym oznakowanie CE rur według CPR 2024/3110 stanie się obowiązkowe. Obowiązek rozpocznie się rok po przyjęciu aktu wykonawczego, chyba że akt wskaże późniejszą datę.
 
 ---
 
@@ -198,7 +194,7 @@ Dla kontrastu:
 | Producenci rur muszą dziś stosować CE pod CPR | **Nieprawda** — brak normy zharmonizowanej |
 | KE planuje wydać mandat dla rur z tworzyw sztucznych | **Niepotwierdzone** — brak publicznej informacji |
 | Przyszła hTS dla rur może wymagać GWP/LCA | **Prawdopodobne** — zgodnie z CPR 2024/3110 |
-| CE dla rur z tworzyw sztucznych mogłoby być wymagane w 2032+ | **Spekulacja** — szacunek oparty na typowych terminach |
+| Znany jest rok wprowadzenia obowiązkowego CE dla rur z tworzyw sztucznych | **Nieprawda** — plan prac Komisji nie podaje terminu aktu wykonawczego |
 
 ---
 

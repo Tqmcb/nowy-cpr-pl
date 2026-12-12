@@ -15,7 +15,7 @@ sources:
 
 # Digital DoP&C — Cyfrowa Deklaracja Właściwości Użytkowych i Zgodności
 
-Od **8 stycznia 2026** wszystkie Deklaracje Właściwości Użytkowych i Zgodności (DoP&C) muszą być udostępniane w formie cyfrowej zgodnie z CPR 2024/3110. Nowa nazwa dokumentu — DoP&C zamiast dotychczasowej DoP — odzwierciedla rozszerzone wymogi: deklaracja musi teraz potwierdzać nie tylko właściwości użytkowe, ale też **zgodność** wyrobu z wymaganiami CPR 2024.
+Producent przekazuje kopię Deklaracji Właściwości Użytkowych i Zgodności (DoP&C) drogą elektroniczną (art. 16 ust. 1 CPR 2024/3110). Może też udostępnić ją na stronie internetowej, jeżeli spełni warunki z art. 16 ust. 2. Nowa nazwa dokumentu — DoP&C zamiast dotychczasowej DoP — odzwierciedla rozszerzone wymogi: deklaracja musi teraz potwierdzać nie tylko właściwości użytkowe, ale też **zgodność** wyrobu z wymaganiami CPR 2024.
 
 ## Czym jest DoP&C i czym różni się od DoP?
 
@@ -25,16 +25,16 @@ DoP (Deklaracja Właściwości Użytkowych) to dokument z CPR 305/2011. CPR 2024
 |---|---|---|
 | Format | Papier lub PDF | Papier/PDF nadal dopuszczalne; docelowo XML po aktach delegowanych KE |
 | Zawartość | Właściwości użytkowe | Właściwości użytkowe + potwierdzenie zgodności |
-| Dostępność | Dołączana do wyrobu | Online minimum 10 lat (od 8.01.2026); pełny XML po aktach delegowanych |
+| Dostępność | Dołączana do wyrobu | Kopia przekazywana drogą elektroniczną albo udostępniana na stronie internetowej (art. 16) |
 | Środowisko | Opcjonalnie | Obowiązkowo etapami — oddzielnie dla każdej grupy wyrobów |
 | System | AVCP | AVS |
 
-> **Ważne**: Od 8.01.2026 obowiązkowy jest **dostęp online** do DoP&C (min. link na stronie producenta z możliwością pobrania). Format XML oraz centralny system europejski wymagają aktów delegowanych KE — oczekiwanych nie wcześniej niż 2027.
+> **Ważne**: Publikacja DoP&C na stronie internetowej jest **dozwoloną alternatywą**, a nie obowiązkiem (art. 16). Format XML oraz centralny system europejski wymagają aktów delegowanych KE — oczekiwanych nie wcześniej niż 2027.
 
 ## Wymagania techniczne (stan na luty 2026)
 
-### Co jest wymagane już teraz (od 8.01.2026)
-- DoP&C dostępna online — co najmniej bezpłatny link do pobrania na stronie producenta
+### Co jest wymagane od producenta, który sporządza DoP&C
+- przekazanie kopii DoP&C drogą elektroniczną albo udostępnienie jej na stronie internetowej na warunkach z art. 16 ust. 2
 - Przechowywanie przez **10 lat** od daty wprowadzenia wyrobu do obrotu
 - Format PDF jest akceptowany jako forma "cyfrowej" dostępności
 
@@ -48,25 +48,23 @@ DoP (Deklaracja Właściwości Użytkowych) to dokument z CPR 305/2011. CPR 2024
 
 ### Oznakowanie wyrobu (stan na luty 2026)
 - **Dobrowolny QR kod** na etykiecie CE prowadzący do DoP&C — dobra praktyka, ale jeszcze nie obowiązkowy
-- **Numer referencyjny lub link URL** w dokumentacji — wystarczający do spełnienia wymogu dostępności online
+- **Numer referencyjny lub link URL** w dokumentacji — ułatwia odbiorcy znalezienie dokumentu
 - Obowiązkowy QR kod na etykiecie: dopiero po aktach delegowanych KE
 
 ## Harmonogram zmian CPR
 
 | Data | Wymóg |
 |------|-------|
-| **7 stycznia 2025** | Wejście w życie CPR 2024/3110; możliwość dobrowolnego stosowania DoP&C |
-| **8 stycznia 2026** | Obowiązek stosowania DoP&C; wymagana dostępność online (min. link/PDF na stronie producenta) |
+| **7 stycznia 2025** | Wejście w życie CPR 2024/3110 |
+| **8 stycznia 2026** | Ogólna data rozpoczęcia stosowania CPR 2024/3110. DoP&C staje się obowiązkowa osobno dla każdej rodziny wyrobów (art. 95 ust. 9) |
 | **8 stycznia 2027** | Sankcje za naruszenia (Art. 92 CPR 2024) |
-| **2027–2032** | Obowiązek deklarowania GWP w DoP&C — aktywuje się dla każdej rodziny wyrobów po zakończeniu okresu koegzystencji (12–36 mies.) po publikacji nowej hTS w Dz.U. UE |
+| **Osobno dla każdej rodziny wyrobów** | Obowiązek deklarowania GWP w DoP&C — rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny, chyba że akt wskaże późniejszą datę (art. 95 ust. 9) |
 
 ## Dane środowiskowe w DoP&C
 
-Nowością w DoP&C jest konieczność uwzględnienia **danych środowiskowych** (etapami, poprzez akty delegowane Komisji). Producent będzie musiał deklarować:
+Nowością w DoP&C jest konieczność uwzględnienia **danych środowiskowych** (osobno dla każdej rodziny wyrobów). Producent będzie musiał deklarować:
 - **GWP** (Global Warming Potential) — kg CO₂ eq na jednostkę wyrobu
-- Wskaźniki ODP, AP, EP, POCP, ADP, WDP
-- Zawartość materiałów z recyklingu
-- Trwałość wyrobu
+- Od 9 stycznia 2030 r. także wskaźniki ODP, AP, EP, POCP, ADP i WDP (art. 15 ust. 3)
 
 Dane te mogą być weryfikowane przez **System AVS 3+** (nowy system w CPR 2024 przeznaczony do walidacji danych środowiskowych) — jednostka notyfikowana sprawdza poprawność obliczeń LCA i wydaje raport walidacyjny.
 
@@ -93,7 +91,7 @@ Europejskie platformy DoP&C:
 4. **Zaktualizuj etykiety CE** — dodaj QR kody prowadzące do DoP&C online
 5. **Zmigruj dokumentację** istniejących wyrobów (stare DoP → nowe DoP&C)
 6. **Zbierz dane środowiskowe** od dostawców (pod kątem przyszłego obowiązku GWP)
-7. **Przetestuj system** przed 8 stycznia 2026
+7. **Przetestuj system** przed rozpoczęciem nowych obowiązków dla Twojej rodziny wyrobów
 
 ---
 

@@ -36,11 +36,11 @@ Rodzina 21 obejmuje również **systemy ETICS** (ang. External Thermal Insulatio
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Dla wyrobów z rodziny 21 obowiązuje:
 
-- **System AVS 3** – w modelu docelowym będzie dotyczył tynków zewnętrznych stosowanych w obiektach o wymaganiach ogniowych lub konstrukcyjnych oraz zestawów ścianek działowych o deklarowanej odporności ogniowej (EI 30, EI 60, EI 120). Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu, w tym w badaniach ogniowych. Do czasu publikacji odpowiedniej hTS producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
+- **System AVS 3** – w modelu docelowym będzie dotyczył tynków zewnętrznych stosowanych w obiektach o wymaganiach ogniowych lub konstrukcyjnych oraz zestawów ścianek działowych o deklarowanej odporności ogniowej (EI 30, EI 60, EI 120). Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu, w tym w badaniach ogniowych. Do dnia rozpoczęcia nowych obowiązków producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
 - **System AVS 4** – dla większości tynków dekoracyjnych, materiałów do spoinowania i wyrobów pomocniczych. Producent samodzielnie przeprowadza badania i deklaruje właściwości.
 - **System AVS 3+** – walidacja danych środowiskowych (wyników LCA) dla deklaracji GWP i wskaźników środowiskowych.
 

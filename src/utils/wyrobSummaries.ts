@@ -100,7 +100,7 @@ export function buildWyrobSnapshot(wyrob: ProductFamily | null): WyrobSnapshot |
   return {
     familySummary: familyParagraphs.join(" ").trim() || wyrob.excerpt,
     currentStatus:
-      "Na dziś dla tej rodziny trzeba opierać się przede wszystkim na obowiązującej hEN lub ETA, aktualnym systemie AVCP i klasycznej DoP. Nowe obowiązki CPR 2024 dla konkretnego wyrobu materializują się dopiero po publikacji odpowiedniej hTS, aktów KE i zakończeniu okresu przejściowego.",
+      "Na dziś dla tej rodziny trzeba opierać się przede wszystkim na obowiązującej hEN lub ETA, aktualnym systemie AVCP i klasycznej DoP. Nowe obowiązki CPR 2024 dla konkretnego wyrobu zaczynają się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny, chyba że akt wskaże późniejszą datę.",
     changes,
     actions,
   };

@@ -32,17 +32,15 @@ Uchwalenie CPR 2024/3110 uruchomiło bardzo intensywny cykl przeglądów i aktua
 
 ## Mechanizm okresu przejściowego — jak to działa?
 
-Zanim przejdziemy do konkretnych norm, konieczne jest wyjaśnienie kluczowego mechanizmu: **okresu koegzystencji** (ang. coexistence period).
-
-Gdy Komisja Europejska publikuje w Dzienniku Urzędowym UE (OJEU) odniesienie do nowej lub zaktualizowanej normy zharmonizowanej, nie oznacza to natychmiastowego obowiązku stosowania nowej normy. Równolegle przez określony czas (zazwyczaj 12–36 miesięcy) obowiązuje stara norma. Ten właśnie okres nazywamy **okresem koegzystencji**.
+Publikacja nowej normy przez CEN nie oznacza jeszcze obowiązku jej stosowania. O terminie decyduje akt wykonawczy Komisji Europejskiej (art. 5 ust. 8 i art. 95 ust. 9–10 CPR 2024/3110).
 
 **Przebieg w czasie:**
 
-1. **Publikacja odniesienia w OJEU** — nowa norma zyskuje status normy zharmonizowanej, ale stara nadal obowiązuje.
-2. **Okres koegzystencji** — producenci mogą stosować zarówno starą, jak i nową normę; DoP&C wystawiane na podstawie obu są prawnie ważne.
-3. **Wycofanie starej normy** — po zakończeniu okresu koegzystencji stara norma traci status normy zharmonizowanej. Od tego momentu obowiązkowe jest stosowanie nowej normy.
+1. **Przyjęcie aktu wykonawczego** — Komisja wprowadza obowiązek stosowania normy, który rozpocznie się później (punkt 2). Od dnia przyjęcia aktu normę można stosować dobrowolnie (art. 5 ust. 8).
+2. **Rok po przyjęciu aktu** — zaczynają się nowe obowiązki dla danej rodziny wyrobów, w tym sporządzanie DoP&C z danymi środowiskowymi. Akt może wskazać późniejszą datę, ale tylko w wyjątkowych, uzasadnionych przypadkach.
+3. **W ciągu kolejnego roku** — Komisja wycofuje odniesienia do starych norm zharmonizowanych.
 
-**Ważna pułapka:** DoP&C wystawione na podstawie starej normy przed datą jej wycofania pozostają ważne dla wyrobów już wprowadzonych na rynek. Jednak nowe partie wyrobów muszą być oceniane według nowej normy od daty obowiązkowości.
+**Na co uważać:** początek nowych obowiązków nie zależy od wycofania starej normy. Producent, który czeka na jej wycofanie, może przekroczyć termin.
 
 ---
 
@@ -59,7 +57,7 @@ Najważniejszy przykład to **EN 206-1:2026 dla betonu**. Norma wprowadza klasy 
 - podstawę obliczeń LCA zgodną z EN 15804+A2 i EN 16757:2022,
 - EPD lub równoważną dokumentację danych środowiskowych, jeżeli wymaga tego zamawiający.
 
-To jest informacja bardzo ważna dla rynku betonu już teraz, bo inwestorzy i generalni wykonawcy mogą zacząć wpisywać GWR do specyfikacji. **Nie oznacza to jednak automatycznie, że obowiązek CPR 2024 dla betonu został już uruchomiony.** Formalne obowiązki DoP&C w zakresie danych środowiskowych zależą od publikacji właściwej hTS w Dzienniku Urzędowym UE i od zakończenia okresu koegzystencji.
+To jest informacja bardzo ważna dla rynku betonu już teraz, bo inwestorzy i generalni wykonawcy mogą zacząć wpisywać GWR do specyfikacji. **Nie oznacza to jednak automatycznie, że obowiązek CPR 2024 dla betonu został już uruchomiony.** Formalne obowiązki DoP&C w zakresie danych środowiskowych zależą od aktu wykonawczego Komisji i zaczynają się rok po jego przyjęciu, chyba że akt wskaże późniejszą datę.
 
 Takie normy warto śledzić osobno: jako „normy przygotowujące rynek do CPR 2024", a nie jako „normy już aktywujące obowiązek CPR".
 
@@ -77,7 +75,7 @@ Jest to jedna z najważniejszych rodzin norm dla producentów wyrobów budowlany
 - EN 13170 — wyroby z ekspandowanego korka (ICB),
 - EN 13171 — wyroby z włókien drewnianych (WF).
 
-**Oczekiwana zmiana:** Komisja Europejska zleciła CEN opracowanie wersji zaktualizowanych, które będą uwzględniały obowiązkową deklarację **śladu węglowego (GWP-total — potencjał globalnego ocieplenia) w zakresie A1–A3** (etap produkcji, zgodnie z EN 15804+A2). Zgodnie z planem prac KE COM(2025) 772, planowane publikacje w OJEU to lata 2027–2029, z okresem koegzystencji wynoszącym 24 miesiące.
+**Oczekiwana zmiana:** Nowe normy mają umożliwić deklarowanie **śladu węglowego (GWP – potencjał globalnego ocieplenia)**. W DoP&C producent podaje cztery charakterystyki dotyczące skutków zmiany klimatu dla całego cyklu życia wyrobu (art. 15 ust. 3). Według planu prac KE COM(2025) 772 dostarczenie norm i przyjęcie aktu wykonawczego są planowane na 2029 r. Obowiązek rozpocznie się rok po przyjęciu aktu, chyba że akt wskaże późniejszą datę.
 
 **Co to znaczy dla producenta wyrobów izolacyjnych?**
 Będzie konieczne przeprowadzenie **analizy cyklu życia (LCA)** zgodnej z EN 15804+A2, aby obliczyć wartość śladu węglowego (GWP-total). Wyniki mogą być udokumentowane w formie EPD (Deklaracji Środowiskowej Wyrobu) — dokumentu dobrowolnego, ale ułatwiającego spełnienie wymogów.
@@ -94,7 +92,7 @@ Norma EN 14351-1 obejmuje okna i drzwi zewnętrzne (z wyjątkiem drzwi przeciwpo
 - Ujednolicenie metod obliczania współczynnika U (przenikania ciepła) z nowymi wydaniami EN 10077.
 - Potencjalne rozszerzenie na drzwi wejściowe do budynków mieszkalnych.
 
-**Termin:** Prace normalizacyjne w CEN/TC 33 są zaawansowane; publikacja odniesienia w OJEU oczekiwana w 2027 roku.
+**Termin:** Według planu prac KE COM(2025) 772 normy mają zostać dostarczone w 2028 r., a akt wykonawczy ma zostać przyjęty w 2029 r.
 
 ---
 

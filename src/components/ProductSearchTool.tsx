@@ -563,8 +563,8 @@ export function ProductSearchTool() {
                     { year: "Gru 2024", title: "Publikacja CPR (UE) 2024/3110", desc: "Publikacja w Dzienniku Urzędowym UE i początek biegu terminów", done: true },
                     { year: "7 sty 2025", title: "Wejście w życie", desc: "Wybrane przepisy zaczęły obowiązywać (Art. 1–4, 9, 10, 37, 89, 90)", done: true },
                     { year: "8 sty 2026", title: "Stosowanie głównych przepisów", desc: "Główne obowiązki CPR 2024/3110 wchodzą w życie; stary format DoP (305/2011) nadal ważny dla wyrobów objętych istniejącymi normami EN", active: true },
-                    { year: "2026–2029+", title: "Nowe normy zharmonizowane", desc: "Komisja przyjmuje nowe HTS dla kolejnych rodzin wyrobów; nowy format DoP&C staje się obowiązkowy dla danej rodziny 12 miesięcy po mandacie normy" },
-                    { year: "7 sty 2040", title: "Pełne wygaśnięcie CPR 305/2011", desc: "Ostateczny koniec okresu przejściowego — wszystkie wyroby budowlane objęte wyłącznie nowym CPR 2024/3110" }
+                    { year: "2026–2029+", title: "Nowe normy zharmonizowane", desc: "Komisja przyjmuje nowe HTS dla kolejnych rodzin wyrobów; nowy format DoP&C staje się obowiązkowy dla danej rodziny rok po przyjęciu aktu wykonawczego, chyba że akt wskaże późniejszą datę" },
+                    { year: "8 sty 2040", title: "Pełne uchylenie CPR 305/2011", desc: "Tracą moc pozostałe przepisy rozporządzenia 305/2011 wymienione w art. 94" }
                   ].map((item, index) => (
                     <div key={index} className="flex items-start gap-4">
                       <div className={`w-16 flex-shrink-0 text-sm font-bold flex items-center gap-2 ${item.active || item.done ? 'text-[oklch(55%_.22_27)]' : 'text-slate-400'}`}>

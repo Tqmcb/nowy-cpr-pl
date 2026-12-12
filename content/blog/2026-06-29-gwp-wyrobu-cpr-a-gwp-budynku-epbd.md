@@ -44,9 +44,9 @@ Na poziomie wyrobu Komisja zapowiedziała w Planie Prac trzy konkretne kierunki,
 
 - **Dane z unijnego systemu handlu uprawnieniami do emisji (EU ETS) jako wsad.** Komisja zamierza przyjąć akt delegowany uznający dane z systemu handlu emisjami za dopuszczalne wejście do oceny zrównoważenia środowiskowego dla tych grup wyrobów, w których pokrywają one znaczną część emisji cyklu życia.
 - **Obowiązkowe konserwatywne europejskie zbiory danych tła.** Tam, gdzie producent nie dysponuje danymi specyficznymi dla swojego zakładu, mają być stosowane obowiązkowo europejskie zbiory danych tła o charakterze konserwatywnym — czyli celowo ostrożnym, tak by brak danych własnych nie premiował producenta.
-- **Obowiązkowa etykieta śladu węglowego na cemencie.** Wprowadzenie etykiety prezentującej współczynnik globalnego ocieplenia ma nastąpić wraz z nadaniem obowiązkowości nowym normom dotyczącym cementu; Komisja celuje w czwarty kwartał 2027 roku.
+- **Obowiązkowa etykieta śladu węglowego na cemencie.** Wprowadzenie etykiety prezentującej współczynnik globalnego ocieplenia ma nastąpić wraz z nadaniem obowiązkowości nowym normom dotyczącym cementu; przyjęcie aktu w sprawie tych norm Komisja zaplanowała na czwarty kwartał 2027 r., a ich stosowanie stanie się obowiązkowe co do zasady rok później.
 
-Ważne zastrzeżenie: ślad węglowy wyrobu nie jest jeszcze obowiązkowy dla wszystkich wyrobów. Stanie się nim stopniowo, wraz z nowymi normami i po okresie koegzystencji ze starym reżimem. Do tego czasu deklaracja środowiskowa wyrobu pozostaje w wielu przypadkach dobrowolna — co nie znaczy, że bez wartości rynkowej.
+Ważne zastrzeżenie: ślad węglowy wyrobu nie jest jeszcze obowiązkowy dla wszystkich wyrobów. Obowiązek rozpocznie się osobno dla każdej rodziny wyrobów: rok po przyjęciu przez Komisję aktu wykonawczego dotyczącego nowej normy, chyba że akt wskaże późniejszą datę (art. 95 ust. 9 CPR 2024/3110). Do tego czasu deklaracja środowiskowa wyrobu pozostaje w wielu przypadkach dobrowolna — co nie znaczy, że bez wartości rynkowej.
 
 ## Dlaczego rozdzielenie reżimów ma znaczenie dla producenta
 

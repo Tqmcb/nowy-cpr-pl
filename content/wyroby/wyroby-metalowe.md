@@ -34,7 +34,7 @@ Rodzina 20 wyróżnia się tym, że **certyfikacja EN 1090 dotyczy nie tylko pro
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Rodzina 20 stosuje dwa poziomy nadzoru, zależne od klasy wykonania (EXC):
 
@@ -101,7 +101,7 @@ Deklarowanie metody produkcji i GWP w DoP&C otwiera przewagę konkurencyjną dla
 | 9 stycznia 2031 | Wygaśnięcie EAD wydanych pod CPR 305/2011 |
 | 8 stycznia 2040 | Koniec okresu przejściowego |
 
-Wytwórnie posiadające certyfikat EN 1090 pod CPR 305/2011 nie muszą automatycznie przechodzić na DoP&C z dniem 8 stycznia 2026. W praktyce termin przejścia będzie zależał od publikacji odpowiedniej hTS, okresu koegzystencji i odnowienia certyfikacji.
+Wytwórnie posiadające certyfikat EN 1090 pod CPR 305/2011 nie muszą automatycznie przechodzić na DoP&C z dniem 8 stycznia 2026. W praktyce termin przejścia wynika z aktu wykonawczego Komisji dla tej rodziny wyrobów: nowe obowiązki zaczynają się rok po jego przyjęciu, chyba że akt wskaże późniejszą datę (art. 95 ust. 9).
 
 ## Przykłady wyrobów
 

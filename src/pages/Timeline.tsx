@@ -68,7 +68,7 @@ const TIMELINE_EVENTS: TimelineEvent[] = [
     sortDate: "2026-01-08",
     title: "Stosowanie przepisów instytucjonalnych CPR 2024",
     description:
-      "Zaczynają obowiązywać przepisy ramowe rozporządzenia: nowe definicje, ramy dla jednostek notyfikowanych oraz przepisy o nadzorze rynku (przepisy o sankcjach – od 8 stycznia 2027 r.). Jednak bez opublikowanych nowych zharmonizowanych specyfikacji technicznych (hTS) producenci nadal stosują dotychczasowe normy zharmonizowane (hEN) i wystawiają DoP na starych zasadach.",
+      "Ogólna data rozpoczęcia stosowania rozporządzenia. Definicje stosuje się już od 7 stycznia 2025 r., a przepisy o sankcjach – od 8 stycznia 2027 r. Do dnia rozpoczęcia nowych obowiązków dla danej rodziny wyrobów producenci nadal stosują dotychczasowe normy zharmonizowane (hEN) i wystawiają DoP na starych zasadach.",
     phase: "teraz",
     category: ["prawo"],
     icon: Scale,
@@ -80,7 +80,7 @@ const TIMELINE_EVENTS: TimelineEvent[] = [
     sortDate: "2026-01-08",
     title: "Okres przejściowy — stare hEN nadal obowiązują",
     description:
-      "Dopóki Komisja nie opublikuje nowych hTS dla danej rodziny wyrobów, producenci stosują dotychczasowe normy hEN i systemy AVCP. Nowe obowiązki (DoP&C, AVS, oznakowanie CE) będą stosowane dla danej rodziny wyrobów od roku po przyjęciu aktu wykonawczego dla tej rodziny, chyba że akt wskaże późniejszy termin (art. 95 ust. 9 CPR 2024/3110); producent może dobrowolnie stosować hTS wcześniej, od ich wejścia w życie. Przejście następuje stopniowo, rodzina po rodzinie.",
+      "Dopóki Komisja nie opublikuje nowych hTS dla danej rodziny wyrobów, producenci stosują dotychczasowe normy hEN i systemy AVCP. Nowe obowiązki (DoP&C, AVS, oznakowanie CE) będą stosowane dla danej rodziny wyrobów od roku po przyjęciu aktu wykonawczego dla tej rodziny, chyba że akt wskaże późniejszy termin (art. 95 ust. 9 CPR 2024/3110); producent może dobrowolnie stosować normę wcześniej, od dnia przyjęcia aktu (art. 5 ust. 8). Przejście następuje stopniowo, rodzina po rodzinie.",
     phase: "teraz",
     category: ["prawo", "producent"],
     icon: Clock,
@@ -92,7 +92,7 @@ const TIMELINE_EVENTS: TimelineEvent[] = [
     sortDate: "2026-01-08",
     title: "Nowe ramy dla importerów i dystrybutorów",
     description:
-      "Rozporządzenie wprowadza rozszerzone obowiązki importerów i dystrybutorów (art. 24–25). Praktyczne stosowanie tych przepisów zależy jednak od publikacji hTS — do tego czasu obowiązują dotychczasowe zasady.",
+      "Rozporządzenie wprowadza rozszerzone obowiązki importerów i dystrybutorów (art. 24–25). Dla danej rodziny wyrobów zaczyna się je stosować rok po przyjęciu przez Komisję aktu wykonawczego, chyba że akt wskaże późniejszą datę. Do tego czasu obowiązują dotychczasowe zasady.",
     phase: "teraz",
     category: ["prawo"],
     icon: Building2,
@@ -134,11 +134,11 @@ const TIMELINE_EVENTS: TimelineEvent[] = [
     article: "Art. 95 ust. 8–9",
   },
   {
-    date: "Po publikacji hTS",
+    date: "Rok po akcie wykonawczym",
     sortDate: "2026-06-01",
-    title: "System AVS i DoP&C — po publikacji nowych hTS",
+    title: "System AVS i DoP&C — osobno dla każdej rodziny wyrobów",
     description:
-      "Nowy system Oceny i Weryfikacji Stałości Właściwości Użytkowych (AVS) z 6 poziomami (1+, 1, 2+, 3+, 3, 4) oraz nowa Deklaracja Właściwości Użytkowych i Zgodności (DoP&C) zaczną obowiązywać dla danej rodziny wyrobów dopiero po opublikowaniu odpowiedniej zharmonizowanej specyfikacji technicznej (hTS). Do tego czasu obowiązują systemy AVCP i stare DoP. Systemy AVS zdefiniowane są w Załączniku IX, a wzór DoP&C w Załączniku V.",
+      "Nowy system Oceny i Weryfikacji Stałości Właściwości Użytkowych (AVS) z 6 poziomami (1+, 1, 2+, 3+, 3, 4) oraz nowa Deklaracja Właściwości Użytkowych i Zgodności (DoP&C) zaczną obowiązywać dla danej rodziny wyrobów rok po przyjęciu przez Komisję aktu wykonawczego dotyczącego zharmonizowanej specyfikacji technicznej (hTS), chyba że akt wskaże późniejszą datę (art. 95 ust. 9). Do tego czasu obowiązują systemy AVCP i stare DoP. Systemy AVS zdefiniowane są w Załączniku IX, a wzór DoP&C w Załączniku V.",
     phase: "przyszlosc",
     category: ["jn", "producent"],
     icon: Shield,

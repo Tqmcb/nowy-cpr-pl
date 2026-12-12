@@ -24,7 +24,7 @@ CPR 2024/3110 **nie wymaga wprost posiadania EPD**. Wymaga natomiast docelowo **
 
 EPD to **narzędzie** — znormalizowany sposób obliczenia i udokumentowania tych danych. Sam dokument EPD pozostaje **dobrowolny**, ale dane, które zawiera (GWP i inne wskaźniki), staną się obowiązkowe w DoP&C.
 
-> **Kiedy dokładnie?** Obowiązek deklarowania właściwości środowiskowych wchodzi **osobno dla każdej rodziny wyrobów**, dopiero gdy CEN opublikuje nową zharmonizowaną specyfikację techniczną (hTS — harmonized Technical Specification) w Dzienniku Urzędowym UE, a potem minie jeszcze **12–36 miesięcy okresu koegzystencji**. Na kwiecień 2026 żadna nowa hTS nie została jeszcze opublikowana. Pierwsze spodziewane są w latach 2027–2029 (zgodnie z planem prac KE COM(2025) 772), więc realny obowiązek dla większości wyrobów to najwcześniej **2029–2031**.
+> **Kiedy dokładnie?** Obowiązek deklarowania właściwości środowiskowych rozpoczyna się **osobno dla każdej rodziny wyrobów**. Następuje to **rok po przyjęciu przez Komisję aktu wykonawczego**, który wprowadza obowiązek stosowania nowej normy zharmonizowanej (hTS — harmonised technical specification), chyba że akt wskaże późniejszą datę (art. 95 ust. 9 CPR 2024/3110). Na kwiecień 2026 żadna nowa hTS nie została jeszcze opublikowana. Według planu prac KE COM(2025) 772 akt wykonawczy dotyczący pierwszych nowych norm dla cementu ma zostać przyjęty w IV kwartale 2027 r. Jeżeli Komisja dotrzyma tego terminu, producenci cementów objętych aktem będą musieli deklarować GWP rok później.
 
 ## Co to jest EPD?
 
@@ -63,7 +63,7 @@ W każdej z tych grup EPD nie zastępuje oceny zgodności wyrobu. Może natomias
 
 ## Co będzie wymagane, gdy obowiązek wejdzie w życie?
 
-Gdy dla danej rodziny wyrobów zakończy się okres koegzystencji po publikacji nowej zharmonizowanej specyfikacji technicznej (hTS), producent będzie musiał podać w DoP&C co najmniej:
+Gdy dla danej rodziny wyrobów upłynie rok od przyjęcia aktu wykonawczego (albo nadejdzie późniejsza data wskazana w tym akcie), producent będzie musiał podać w DoP&C co najmniej:
 
 - **Ślad węglowy (GWP)** — potencjał globalnego ocieplenia [kg CO₂ eq]
 - Oraz kolejne wskaźniki z Załącznika II CPR 2024 (ODP, AP, EP, POCP — etapami do 2032)
@@ -137,7 +137,7 @@ Program EPD odpowiada za zasady publikacji, rejestrację dokumentu i nadzór nad
 
 ## Podsumowanie
 
-EPD to dobrowolne narzędzie, ale dane, które zawiera — przede wszystkim ślad węglowy (GWP) — staną się obowiązkowe w DoP&C po wejściu w życie nowych norm zharmonizowanych dla poszczególnych rodzin wyrobów. Pełna EPD jest inwestycją w długoterminową konkurencyjność i gotowość na przyszłe wymogi CPR 2024.
+EPD to dobrowolne narzędzie, ale dane, które zawiera — przede wszystkim ślad węglowy (GWP) — staną się obowiązkowe w DoP&C osobno dla każdej rodziny wyrobów, w terminie wynikającym z aktu wykonawczego Komisji. Pełna EPD jest inwestycją w długoterminową konkurencyjność i gotowość na przyszłe wymogi CPR 2024.
 
 ---
 

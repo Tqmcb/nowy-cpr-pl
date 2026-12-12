@@ -36,11 +36,11 @@ Wyróżniające cechy rodziny 19 z perspektywy CPR 2024/3110:
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Dla wyrobów z rodziny 19 obowiązuje:
 
-- **System AVS 3** – w modelu docelowym będzie dotyczył podłóg stosowanych w obiektach użyteczności publicznej, gdzie wymagania bezpieczeństwa pożarowego i antypoślizgowości są krytyczne. Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do czasu publikacji odpowiedniej hTS producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
+- **System AVS 3** – w modelu docelowym będzie dotyczył podłóg stosowanych w obiektach użyteczności publicznej, gdzie wymagania bezpieczeństwa pożarowego i antypoślizgowości są krytyczne. Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do dnia rozpoczęcia nowych obowiązków producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
 - **System AVS 4** – dla podłóg mieszkalnych i wyrobów pomocniczych, gdzie producent samodzielnie deklaruje właściwości na podstawie własnych badań.
 - **System AVS 3+** – walidacja danych środowiskowych (wyników LCA) dla deklaracji GWP, emisji VOC i wskaźników cyrkulacyjnych.
 
@@ -84,9 +84,9 @@ Dla wykładzin PVC i LVT (Luxury Vinyl Tile):
 
 ## Zmiany względem CPR 305/2011
 
-1. **Docelowa deklaracja emisji VOC** – CPR 2024 wzmacnia znaczenie emisji lotnych związków organicznych dla wyrobów podłogowych do zastosowań wewnętrznych, ale obowiązek produktowy będzie zależał od wdrożenia odpowiedniej hTS dla rodziny.
+1. **Docelowa deklaracja emisji VOC** – CPR 2024 wzmacnia znaczenie emisji lotnych związków organicznych dla wyrobów podłogowych do zastosowań wewnętrznych, ale obowiązek rozpocznie się w terminie wynikającym z aktu wykonawczego Komisji.
 2. **Klasa E0 oficjalnie uznana** – obok E1 i E2.
-3. **Docelowe deklarowanie GWP** – nowe dla całej rodziny, ale aktywowane dopiero po publikacji odpowiedniej hTS i zakończeniu okresu koegzystencji.
+3. **Docelowe deklarowanie GWP** – nowe dla całej rodziny, obowiązkowe rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę (art. 95 ust. 9).
 4. **Substancje SVHC** – producenci LVT (PVC) muszą sprawdzić i zadeklarować brak ftalanów DEHP, DBP, DIBP i BBP (wpisanych na listę SVHC REACH).
 5. **Cyrkulacja** – deklarowanie zawartości materiałów z recyklingu i możliwości recyklingu na końcu życia wyrobu.
 

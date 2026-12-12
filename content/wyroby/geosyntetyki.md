@@ -82,11 +82,11 @@ Deklarowane właściwości geosyntetyków różnią się w zależności od zasto
 
 ## Zmiany względem CPR 305/2011
 
-**DoP → DoP&C**: To docelowa zmiana nazewnictwa i dokumentacji, która dla tej rodziny wyrobów będzie wdrażana po publikacji odpowiedniej hTS. Już teraz warto przygotować szablon przyszłego DoP&C oraz sposób jego cyfrowego udostępniania.
+**DoP → DoP&C**: To docelowa zmiana nazewnictwa i dokumentacji, która dla tej rodziny wyrobów nastąpi rok po przyjęciu przez Komisję aktu wykonawczego, chyba że akt wskaże późniejszą datę. Już teraz warto przygotować szablon przyszłego DoP&C oraz sposób jego cyfrowego udostępniania.
 
 **Właściwości środowiskowe – wyzwanie dla polymerów**: CPR 2024 otwiera trudne pytania dla producentów geosyntetyków wykonanych z polimerów kopalnych (PP, PE, PVC). Mikrodrobiny plastiku i biodegradowalność geosyntetyków po zakończeniu eksploatacji stają się coraz ważniejszym tematem. Nowe wymagania CPR 2024 w zakresie trwałości i właściwości środowiskowych będą wymagały deklarowania projektowanego okresu eksploatacji (design working life) dla kluczowych zastosowań (50 lat dla składowisk, nasypów drogowych).
 
-**GWP i zawartość surowców z recyklingu**: Po publikacji nowych hTS i zakończeniu okresu koegzystencji producenci geosyntetyków będą musieli deklarować GWP i zawartość surowców wtórnych. Wyroby z recyclowanego polipropylenu (rPP) lub polietylenu (rPE) będą miały przewagę w zamówieniach publicznych GPP. Producenci, którzy wcześniej zainwestują w EPD i surowce z recyklingu, zyskają przewagę rynkową.
+**GWP i zawartość surowców z recyklingu**: Producenci geosyntetyków będą musieli deklarować GWP rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę (art. 95 ust. 9). Wyroby z recyclowanego polipropylenu (rPP) lub polietylenu (rPE) będą miały przewagę w zamówieniach publicznych GPP. Producenci, którzy wcześniej zainwestują w EPD i surowce z recyklingu, zyskają przewagę rynkową.
 
 **System 3+ dla danych środowiskowych**: Producenci geomembran stosowanych w zamówieniach publicznych (autostrady, składowiska komunalne finansowane ze środków UE) mogą zwalidować dane środowiskowe (wyniki LCA) przez System 3+, uzyskując raport walidacyjny od jednostki notyfikowanej. To podnosi wiarygodność danych środowiskowych w przetargach GDDKiA i gmin.
 
@@ -96,7 +96,7 @@ Deklarowane właściwości geosyntetyków różnią się w zależności od zasto
 |---|---|
 | 8 stycznia 2026 | Rozpoczęcie stosowania przepisów ramowych CPR 2024/3110 |
 | 8 stycznia 2027 | Stosowanie sankcji za naruszenia (Art. 92) |
-| ~2027 | Akty delegowane z obowiązkowym GWP dla geosyntetyków |
+| Rok po przyjęciu aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę | Początek obowiązku deklarowania GWP (art. 95 ust. 9) |
 | 9 stycznia 2031 | Wygasają EAD wydane na podstawie CPR 305/2011 |
 | 8 stycznia 2040 | Zakończenie pełnego okresu przejściowego |
 

@@ -222,7 +222,7 @@ function HomePage() {
                   </h1>
 
                   <p className="drop-cap min-w-0 w-[calc(100vw-2rem)] max-w-[calc(100vw-2rem)] break-words text-lg md:w-auto md:max-w-2xl md:text-xl leading-[1.6] mb-6" style={{ color: "oklch(42% .02 264)" }}>
-                    Od 8 stycznia 2026 stosuje się nowe rozporządzenie CPR 2024/3110 dotyczące wyrobów budowlanych. Ramy prawne wchodzą teraz, ale GWP, EPD i paszport produktu pojawią się oddzielnie dla każdej grupy wyrobów — razem z nowymi hTS. Sprawdź co dotyczy{" "}
+                    Od 8 stycznia 2026 stosuje się nowe rozporządzenie CPR 2024/3110 dotyczące wyrobów budowlanych. Obowiązek deklarowania GWP rozpocznie się oddzielnie dla każdej rodziny wyrobów, a termin wprowadzenia paszportu produktu określi odrębny akt Komisji. Sprawdź, co dotyczy{" "}
                     <span
                       className="inline-block font-serif italic transition-all duration-400"
                       style={{
@@ -308,15 +308,15 @@ function HomePage() {
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
                   <div className="lg:col-span-7">
                     <p className="font-serif text-2xl md:text-3xl lg:text-[2.25rem] leading-[1.25] italic" style={{ color: "oklch(20% .03 264)", fontWeight: 400 }}>
-                      „CPR 2024 obowiązuje od 8 stycznia 2026, ale <span style={{ color: "oklch(55% .22 27)", fontStyle: "normal", fontWeight: 500 }}>GWP, EPD i paszport produktu jeszcze nie są obowiązkowe</span> — i nie będą dla nikogo w tym samym momencie."
+                      „CPR 2024 obowiązuje od 8 stycznia 2026, ale <span style={{ color: "oklch(55% .22 27)", fontStyle: "normal", fontWeight: 500 }}>deklarowanie GWP i paszport produktu nie są jeszcze obowiązkowe</span>, a ich terminy wynikają z odrębnych aktów Komisji."
                     </p>
                   </div>
                   <div className="lg:col-span-5 lg:border-l lg:pl-8" style={{ borderColor: "oklch(86% .012 264)" }}>
                     <p className="text-base leading-[1.7] mb-4" style={{ color: "oklch(42% .02 264)" }}>
-                      Obowiązek wchodzi <strong style={{ color: "oklch(20% .03 264)", fontWeight: 600 }}>oddzielnie dla każdej grupy wyrobów</strong>, dopiero gdy CEN opublikuje nową normę zharmonizowaną (hTS). Po publikacji jeszcze 12–36 miesięcy okresu przejściowego.
+                      Obowiązek deklarowania GWP rozpoczyna się <strong style={{ color: "oklch(20% .03 264)", fontWeight: 600 }}>oddzielnie dla każdej grupy wyrobów</strong>: rok po przyjęciu przez Komisję aktu wykonawczego dotyczącego nowej normy zharmonizowanej (hTS), chyba że akt wskaże późniejszą datę.
                     </p>
                     <p className="text-base leading-[1.7]" style={{ color: "oklch(42% .02 264)" }}>
-                      Na dziś żadna nowa hTS nie wyszła. Pierwsze spodziewane 2027–2029 — realny obowiązek dla większości wyrobów <strong style={{ color: "oklch(55% .22 27)", fontWeight: 600 }}>najwcześniej 2029–2031</strong>.
+                      Według planu prac Komisji akt wykonawczy dotyczący pierwszych nowych norm dla cementu ma zostać przyjęty w IV kwartale 2027 r. Jeżeli Komisja dotrzyma tego terminu, producenci cementów objętych aktem będą musieli deklarować GWP <strong style={{ color: "oklch(55% .22 27)", fontWeight: 600 }}>od IV kwartału 2028 r.</strong>
                     </p>
                   </div>
                 </div>
@@ -338,8 +338,8 @@ function HomePage() {
                   {[
                     { year: "Grudzień 2024", text: "Publikacja rozporządzenia (EU) 2024/3110", done: true },
                     { year: "7·I·2025", text: "Wejście w życie — 20 dni po publikacji w Dz.U. UE", done: true },
-                    { year: "8·I·2026", text: "Przepisy ramowe CPR; stare hEN i AVCP nadal obowiązują do publikacji hTS", done: true },
-                    { year: "2027–2028+", text: "Pierwsze hTS, DoP&C, system AVS, cyfrowy paszport produktu (DPP)" }
+                    { year: "8·I·2026", text: "Przepisy ramowe CPR; dotychczasowe hEN zachowują ważność do wycofania ich przez Komisję lub uchylenia w inny sposób", done: true },
+                    { year: "2027–2028+", text: "Pierwsze hTS, a rok po przyjęciu aktu wykonawczego – DoP&C i system AVS" }
                   ].map((item, idx) => (
                     <div key={idx} className="flex gap-6 items-start py-5" style={{ borderTop: idx === 0 ? "none" : "1px solid oklch(92% .008 264)" }}>
                       <div className="w-32 flex-shrink-0 flex items-center gap-2">

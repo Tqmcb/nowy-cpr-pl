@@ -30,7 +30,7 @@ Jednocześnie rodzina 15 stoi przed największym wyzwaniem środowiskowym spośr
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Dla cementu, wapna i spoiw hydraulicznych obowiązuje wyłącznie **System AVS 1+** – najwyższy stopień nadzoru zewnętrznego:
 
@@ -70,11 +70,11 @@ Certyfikację cementu w systemie AVS 1+ prowadzą jednostki notyfikowane. Polscy
 - HL 2, HL 3,5, HL 5 – wapno hydrauliczne
 
 **Wymagania środowiskowe (kluczowe dla CPR 2024):**
-Cement portlandzki CEM I ma **jeden z najwyższych wskaźników GWP** spośród wszystkich materiałów budowlanych (~850–950 kg CO2eq/t). CPR 2024/3110 tworzy ramy do docelowego deklarowania GWP w dokumentacji wyrobu, ale obowiązek produktowy dla danej rodziny aktywuje się dopiero po publikacji odpowiedniej hTS i zakończeniu okresu koegzystencji. Cementy niskowęglowe (CEM III z żużlem, CEM VI, geopolimery) mają GWP o 30–60% niższe – co już dziś staje się ważną przewagą rynkową.
+Cement portlandzki CEM I ma **jeden z najwyższych wskaźników GWP** spośród wszystkich materiałów budowlanych (~850–950 kg CO2eq/t). CPR 2024/3110 tworzy ramy do docelowego deklarowania GWP w dokumentacji wyrobu, ale obowiązek rozpocznie się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę (art. 95 ust. 9). Cementy niskowęglowe (CEM III z żużlem, CEM VI, geopolimery) mają GWP o 30–60% niższe – co już dziś staje się ważną przewagą rynkową.
 
 ## Zmiany względem CPR 305/2011
 
-1. **Docelowe deklarowanie GWP** – CPR 2024 przygotowuje grunt pod obowiązkowe deklarowanie śladu węglowego wyrobu, ale dla cementu stanie się to wymaganiem dopiero po publikacji odpowiedniej hTS i wdrożeniu nowych zasad dla tej rodziny.
+1. **Docelowe deklarowanie GWP** – producenci cementu będą musieli deklarować ślad węglowy wyrobu od terminu podanego wyżej, w części „Wymagania środowiskowe”.
 2. **System 3+ dla danych środowiskowych** – nowy system walidacji danych środowiskowych wzmacnia wiarygodność deklaracji, ale jego praktyczne zastosowanie zależy od dalszych aktów KE i wdrożenia wymogów środowiskowych w specyfikacjach dla rodziny.
 3. **DoP&C jako model docelowy** – nowa deklaracja docelowo połączy właściwości użytkowe z danymi środowiskowymi; do czasu przejścia rodziny na hTS producenci cementu nadal zasadniczo działają na bazie hEN i DoP.
 4. **Nacisk na cementy niskoemisyjne** – CPR 2024 promuje stosowanie materiałów o niskim GWP, co w praktyce oznacza przewagę konkurencyjną dla CEM III, CEM V i CEM VI.

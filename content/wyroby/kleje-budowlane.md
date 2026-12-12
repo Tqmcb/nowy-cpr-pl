@@ -32,12 +32,12 @@ Klasyfikacja klejów do płytek wg EN 12004-1 obejmuje trzy grupy chemiczne: **C
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Dla rodziny 25 obowiązują systemy AVS (Assessment and Verification of Constancy of Performance) nr **3** i **4**, zależnie od klasy wyrobu i deklarowanego zastosowania.
 
 - **System AVS 4** – kleje klasy C1 i D1 w standardowych zastosowaniach wewnętrznych: producent samodzielnie przeprowadza badanie wstępne i prowadzi zakładową kontrolę produkcji (ZKP) bez udziału jednostki notyfikowanej.
-- **System AVS 3** – w modelu docelowym będzie dotyczył klejów ulepszonych (C2, D2), reaktywnych (R1/R2), odkształcalnych (S1/S2) oraz do zastosowań zewnętrznych i stref mokrych. Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do czasu publikacji odpowiedniej hTS producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP; nowy układ dokumentacji i oznakowania CE będzie wynikał z przyszłej specyfikacji.
+- **System AVS 3** – w modelu docelowym będzie dotyczył klejów ulepszonych (C2, D2), reaktywnych (R1/R2), odkształcalnych (S1/S2) oraz do zastosowań zewnętrznych i stref mokrych. Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do dnia rozpoczęcia nowych obowiązków producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP; nowy układ dokumentacji i oznakowania CE będzie wynikał z przyszłej specyfikacji.
 
 **System AVS 3+** – walidacja danych środowiskowych. Gdy producent deklaruje w DoP&C właściwości środowiskowe (np. GWP — potencjał globalnego ocieplenia, obliczony metodą LCA zgodnie z EN 15804+A2), wyniki te muszą zostać zwalidowane przez jednostkę notyfikowaną w Systemie AVS 3+. Walidacja potwierdza rzetelność obliczeń LCA i ma zastosowanie, gdy producent deklaruje właściwości środowiskowe w DoP&C.
 
@@ -71,7 +71,7 @@ Dla rodziny 25 obowiązują systemy AVS (Assessment and Verification of Constanc
 | Rozpoczęcie stosowania przepisów ramowych | **8 stycznia 2026** |
 | Obowiązek stosowania kar przez państwa członkowskie | **8 stycznia 2027** |
 
-Producenci klejów budowlanych powinni wykorzystać ten okres na przygotowanie dokumentacji technicznej, szablonów przyszłego DoP&C oraz procedur ZKP zgodnych z CPR 2024. Sam moment przejścia będzie zależał od publikacji odpowiedniej hTS i zakończenia okresu koegzystencji.
+Producenci klejów budowlanych powinni wykorzystać ten okres na przygotowanie dokumentacji technicznej, szablonów przyszłego DoP&C oraz procedur ZKP zgodnych z CPR 2024. Obowiązek sporządzania DoP&C rozpocznie się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę (art. 95 ust. 9).
 
 ## Przykłady wyrobów i zastosowania
 

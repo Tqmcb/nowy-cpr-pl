@@ -7,7 +7,7 @@ category: "Izolacje"
 avs_system: "1 / 3 / 3+"
 normy: ["EN 13162", "EN 13163", "EN 13164", "EN 13165", "EN 13166", "EN 13170", "EN 13171", "EN 13499", "EN 13500"]
 tags: ["izolacja", "wełna mineralna", "styropian", "XPS", "ETICS", "CPR 2024"]
-excerpt: "Izolacja termiczna i systemy ETICS – rodzina 4 CPR 2024. Wełna mineralna, EPS (styropian), XPS, pianka PUR, perlit. System AVS 1 lub 3. Deklarowanie GWP obowiązkowe po publikacji nowych hTS — kluczowe dla pozycjonowania rynkowego."
+excerpt: "Izolacja termiczna i systemy ETICS – rodzina 4 CPR 2024. Wełna mineralna, EPS (styropian), XPS, pianka PUR, perlit. System AVS 1 lub 3. Deklarowanie GWP stanie się obowiązkowe co do zasady rok po przyjęciu aktu wykonawczego Komisji dla tej rodziny wyrobów."
 image_url: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800"
 ---
 
@@ -37,11 +37,11 @@ Rodzina obejmuje: wyroby z wełny mineralnej skalnej i szklanej (MW), styropian 
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 **System AVS 1** obowiązuje dla wyrobów izolacyjnych stosowanych w ogniochronnych systemach izolacji, jeśli norma wyrobu lub przepis krajowy wskazuje na zastosowanie krytyczne (np. izolacja o funkcji ogniochronnej). W praktyce AVS 1 dotyczy wyrobów z wełny mineralnej deklarowanych jako materiał klasy A1/A2 stosowany w systemach ogniochronnych, gdzie jednostka notyfikowana certyfikuje FPC i wydaje CoCP.
 
-**System AVS 3** będzie w modelu docelowym standardem dla większości wyrobów termoizolacyjnych: EPS, XPS, PUR/PIR, szkło komórkowe, wełna drzewna. Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do czasu publikacji odpowiedniej hTS producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
+**System AVS 3** będzie w modelu docelowym standardem dla większości wyrobów termoizolacyjnych: EPS, XPS, PUR/PIR, szkło komórkowe, wełna drzewna. Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do dnia rozpoczęcia nowych obowiązków producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
 
 **System AVS 3+** – walidacja danych środowiskowych. Jeżeli producent będzie deklarował w DoP&C właściwości środowiskowe (np. GWP — potencjał globalnego ocieplenia, obliczony metodą LCA zgodnie z EN 15804+A2), wyniki mogą wymagać walidacji w systemie 3+ po opublikowaniu odpowiednich hTS i aktów wykonawczych. Walidacja potwierdza rzetelność obliczeń LCA.
 
@@ -60,7 +60,7 @@ Systemy ETICS (EN 13499, EN 13500) często wprowadzane są na rynek na podstawie
 
 ## Zmiany względem CPR 305/2011
 
-**Rewolucja środowiskowa – GWP stanie się parametrem rynkowym**: CPR 2024 wprowadza ramy prawne dla obowiązkowego deklarowania właściwości środowiskowych, ale obowiązek wchodzi w życie dopiero po publikacji nowej normy zharmonizowanej (hTS) dla danej rodziny wyrobów i zakończeniu okresu koegzystencji. Dla izolacji termicznej – rodziny o kluczowym znaczeniu klimatycznym – oznacza to konieczność sporządzenia EPD (Environmental Product Declaration) i deklarowania wskaźnika GWP w kg CO₂ eq/m² lub kg CO₂ eq/m³.
+**Rewolucja środowiskowa – GWP stanie się parametrem rynkowym**: CPR 2024 wprowadza ramy prawne dla obowiązkowego deklarowania właściwości środowiskowych, ale obowiązek rozpoczyna się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę (art. 95 ust. 9). Dla izolacji termicznej – rodziny o kluczowym znaczeniu klimatycznym – oznacza to konieczność obliczenia i deklarowania wskaźnika GWP w kg CO₂ eq/m² lub kg CO₂ eq/m³.
 
 Szacunkowe wartości GWP dla typowych wyrobów izolacyjnych (dane orientacyjne dla 1 m³):
 - Wełna skalna: ok. 80–150 kg CO₂ eq/m³ (~1,0–2,0 kg CO₂ eq/kg)
@@ -74,7 +74,7 @@ Te wartości będą musiały być deklarowane w DoP&C i będą bezpośrednio wid
 
 **System 3+ — walidacja danych środowiskowych przez jednostkę notyfikowaną**: Nowy System 3+ (nowość w CPR 2024, nieistniejący w CPR 305/2011) umożliwia producentowi złożenie danych środowiskowych (wyników LCA) do jednostki notyfikowanej w celu walidacji. Jednostka wydaje Raport z Walidacji (nie certyfikat!), potwierdzający zgodność metodyki z EN 15804+A2 oraz dokładność danych. Walidacja danych środowiskowych przez System 3+ jest dobrowolna, ale silnie podnosi wiarygodność deklaracji środowiskowych – szczególnie w przetargach publicznych.
 
-**Cyfrowy paszport produktu**: Dla wyrobów termoizolacyjnych nie ma jeszcze obowiązku tworzenia paszportu. Powstanie on dopiero po wejściu w życie właściwej hTS i aktu delegowanego dla budownictwa. Paszport będzie mógł łączyć DoP&C, wymagane dane środowiskowe, informacje o składzie oraz instrukcję montażu i demontażu.
+**Cyfrowy paszport produktu**: Dla wyrobów termoizolacyjnych nie ma jeszcze obowiązku tworzenia paszportu. Obowiązek rozpocznie się 18 miesięcy po wejściu w życie aktu delegowanego ustanawiającego system paszportów dla wyrobów budowlanych (art. 80 ust. 1). Obejmie wyroby podlegające nowym specyfikacjom technicznym lub europejskim dokumentom oceny wydanym na podstawie CPR 2024/3110. Paszport będzie mógł łączyć DoP&C, wymagane dane środowiskowe, informacje o składzie oraz instrukcję montażu i demontażu.
 
 **Substancje niebezpieczne**: CPR 2024 zaostrza monitorowanie SVHC. Producenci EPS korzystający z trudnopalnych środków chemicznych muszą zapewnić aktualną dokumentację o braku regulowanych substancji; producenci XPS muszą wykazać przejście na środki spieniające HFO zamiast HFC (wymóg rozporządzenia F-gaz).
 
@@ -84,14 +84,14 @@ Te wartości będą musiały być deklarowane w DoP&C i będą bezpośrednio wid
 |---|---|
 | 8 stycznia 2026 | Rozpoczęcie stosowania przepisów ramowych CPR 2024/3110 |
 | 8 stycznia 2027 | Stosowanie sankcji (Art. 92); EPD i GWP w przygotowaniu |
-| ~2028–2029 | Obowiązkowe deklarowanie GWP — po publikacji nowych hTS i upływie koegzystencji |
+| Rok po przyjęciu aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę | Początek obowiązku deklarowania GWP (art. 95 ust. 9) |
 | 2027–2028 | Rozbudowa bazy EPD dla wyrobów izolacyjnych (np. epd.org.pl) |
 | 9 stycznia 2031 | Wygasają EAD (w tym dla systemów ETICS na ETA) |
 | 8 stycznia 2040 | Zakończenie pełnego okresu przejściowego |
 
 ## Przykłady wyrobów
 
-**Styropian EPS 100 fasadowy**: Płyta EPS o gęstości 18–20 kg/m³, λD = 0,038 W/mK, klasa CS(10)100, reakcja na ogień: klasa E. Norma EN 13163. Producent stosuje dziś wymagania wynikające z obowiązujących hEN, a docelowo po publikacji odpowiedniej hTS będzie przechodził na model DoP&C. Kluczowe zadanie już teraz to przygotowanie danych środowiskowych i ewentualne zlecenie EPD.
+**Styropian EPS 100 fasadowy**: Płyta EPS o gęstości 18–20 kg/m³, λD = 0,038 W/mK, klasa CS(10)100, reakcja na ogień: klasa E. Norma EN 13163. Producent stosuje dziś wymagania wynikające z obowiązujących hEN, a docelowo od dnia rozpoczęcia nowych obowiązków dla tej rodziny wyrobów będzie sporządzał DoP&C. Kluczowe zadanie już teraz to przygotowanie danych środowiskowych i ewentualne zlecenie EPD.
 
 **Wełna skalna lamelowa do ETICS**: Płyta lamelowa z wełny skalnej 50 mm, λD = 0,040 W/mK, klasa A1. EN 13162, system AVS 1 (jako część systemu ogniochronnego) lub AVS 3 (jako samodzielny wyrób). GWP wełny skalnej jest korzystniejszy niż XPS, co stanie się argumentem handlowym po wejściu w życie nowych hTS.
 

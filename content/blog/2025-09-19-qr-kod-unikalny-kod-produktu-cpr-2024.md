@@ -5,7 +5,7 @@ date: "2025-09-19"
 author: "dr inż. Robert Dynarowski | Redakcja NowyCPR.pl | Multicert Sp. z o.o."
 category: "Cyfryzacja"
 tags: ["QR kod", "kod wyrobu", "CPR 2024", "oznakowanie", "identyfikacja cyfrowa"]
-excerpt: "CPR 2024/3110 wprowadza wymóg cyfrowej dostępności DoP&C (od 8.01.2026 wystarczy link/URL na stronie producenta) oraz unikalny kod identyfikacyjny wyrobu. Sam kod QR nie jest jeszcze obowiązkowy — stanie się nim po aktach delegowanych KE. Dowiedz się jak wdrożyć te wymogi krok po kroku."
+excerpt: "CPR 2024/3110 przewiduje przekazywanie kopii DoP&C drogą elektroniczną oraz niepowtarzalny kod identyfikacyjny typu wyrobu. Sam kod QR nie jest jeszcze obowiązkowy. Dowiedz się, jak wdrożyć te wymogi krok po kroku."
 image_url: /images/blog/qr-kod-unikalny-kod-produktu-c.jpg
 template: "przewodnik"
 sources:
@@ -16,12 +16,12 @@ sources:
 ## Nowy wymiar oznakowania — cyfryzacja w CPR 2024
 
 > **Stan prawny — marzec 2026:**
-> - ✅ **Dostęp online do DoP&C obowiązkowy od 8.01.2026** — producent wystawiający DoP&C musi udostępnić ją bezpłatnie w internecie (link/URL na stronie producenta, PDF do pobrania). Spełnienie tego wymogu nie wymaga kodu QR — wystarczy adres URL w dokumentacji. *Uwaga: producenci posiadający stary DoP (ważny na mocy przepisów przejściowych do 8.01.2040) nie są zobowiązani do natychmiastowego przejścia na DoP&C.*
+> - ✅ **Kopię DoP&C przekazuje się drogą elektroniczną** — producent może też udostępnić ją na stronie internetowej, jeżeli spełni warunki z art. 16 ust. 2. Kod QR nie jest do tego wymagany. *Uwaga: DoP&C staje się obowiązkowa osobno dla każdej rodziny wyrobów, rok po przyjęciu aktu wykonawczego, chyba że akt wskaże późniejszą datę (art. 95 ust. 9).*
 > - ⚠️ **Kod QR na wyrobie/opakowaniu — jeszcze nie obowiązkowy.** QR kod to najwygodniejszy sposób na spełnienie wymogu cyfrowej dostępności, ale obowiązkowy będzie dopiero po opublikowaniu przez KE aktów delegowanych (oczekiwanych nie wcześniej niż 2027).
-> - ⚠️ **Unikalny kod identyfikacyjny wyrobu (UPC)** — wymóg wynika z CPR 2024/3110, jednak realne ryzyko kar jest niskie, gdyż polska Nowa Ustawa o Wyrobach Budowlanych (NUWB) nie została jeszcze uchwalona.
+> - ⚠️ **Niepowtarzalny kod identyfikacyjny typu wyrobu (dalej: unikalny kod identyfikacyjny)** — wymaga go art. 22 ust. 5. Obowiązek rozpoczyna się w tym samym terminie co obowiązek sporządzania DoP&C dla danej rodziny wyrobów.
 > - **Cyfrowy Paszport Produktu (DPP) nie jest jeszcze obowiązkowy.** Obowiązek dla wyrobów budowlanych rozpocznie się 18 miesięcy po wejściu w życie aktu delegowanego ustanawiającego system dla budownictwa. Obejmie wyroby podlegające nowym hTS lub EAD wydanym na podstawie CPR 2024/3110.
 
-Rozporządzenie CPR 2024/3110 wprowadza nowe wymagania dotyczące cyfrowej dostępności dokumentacji wyrobów budowlanych. Od 8 stycznia 2026 roku DoP&C (Deklaracja Właściwości Użytkowych i Zgodności) musi być dostępna online — producent musi zapewnić bezpłatny dostęp do aktualnego dokumentu przez minimum 10 lat. Celem tej zmiany jest umożliwienie wszystkim uczestnikom łańcucha dostaw natychmiastowego dostępu do aktualnej dokumentacji wyrobu. Poniżej opisujemy jak technicznie wdrożyć te wymogi — od najprostszego (link/URL) po najbardziej zaawansowane (QR kod, GS1 Digital Link).
+Rozporządzenie CPR 2024/3110 wprowadza nowe wymagania dotyczące cyfrowej dostępności dokumentacji wyrobów budowlanych. Producent przekazuje kopię DoP&C (Deklaracji Właściwości Użytkowych i Zgodności) drogą elektroniczną albo udostępnia ją na stronie internetowej na warunkach z art. 16 ust. 2. Celem tej zmiany jest umożliwienie wszystkim uczestnikom łańcucha dostaw natychmiastowego dostępu do aktualnej dokumentacji wyrobu. Poniżej opisujemy, jak technicznie wdrożyć te wymogi — od najprostszego (link/URL) po najbardziej zaawansowane (QR kod, GS1 Digital Link).
 
 ## Czym jest unikalny kod identyfikacyjny wyrobu?
 
@@ -111,11 +111,11 @@ Taki system powinien automatycznie:
 
 | Data | Wymóg | Status |
 |------|-------|--------|
-| **8 stycznia 2026** | Cyfrowy dostęp do DoP&C (link/URL na stronie producenta) | ✅ Obowiązuje — URL wystarczy |
-| **8 stycznia 2026** | Unikalny kod identyfikacyjny wyrobu (UPC) | ✅ Obowiązuje — ryzyko kar niskie (NUWB w trakcie uchwalania) |
+| **rok po przyjęciu aktu wykonawczego dla danej rodziny wyrobów lub później, jeżeli akt tak stanowi** | Przekazywanie kopii DoP&C drogą elektroniczną (art. 16) | ⏳ Termin osobny dla każdej rodziny wyrobów |
+| **rok po przyjęciu aktu wykonawczego dla danej rodziny wyrobów lub później, jeżeli akt tak stanowi** | Niepowtarzalny kod identyfikacyjny typu wyrobu (art. 22 ust. 5) | ⏳ Termin osobny dla każdej rodziny wyrobów |
 | **po aktach delegowanych KE (ok. 2027)** | Obowiązkowy QR kod na etykiecie / wyrobie | ⏳ Wymaga aktów delegowanych KE |
-| **po publikacji nowej hTS + zakończeniu koegzystencji** | Deklarowanie GWP i wskaźników środowiskowych | ⏳ Żadna nowa hTS jeszcze nie opublikowana |
-| **po hTS + aktach KE (ok. 2028–2029)** | Cyfrowy Paszport Produktu (DPP) | ⏳ Nie obowiązuje |
+| **rok po przyjęciu aktu wykonawczego dla danej rodziny wyrobów lub później, jeżeli akt tak stanowi** | Deklarowanie GWP i wskaźników środowiskowych | ⏳ Żadna nowa hTS jeszcze nie opublikowana |
+| **18 miesięcy po wejściu w życie aktu delegowanego dla budownictwa** | Cyfrowy Paszport Produktu (DPP) | ⏳ Nie obowiązuje |
 
 **Co warto zrobić już teraz:** Niezależnie od terminu obowiązkowego kodu QR, wdrożenie QR kodów prowadzących do DoP&C to dobra praktyka — ułatwia pracę inspektorom, dystrybutorów i wykonawcom, a jednocześnie buduje infrastrukturę techniczną pod przyszłe wymagania (DPP).
 

@@ -16,7 +16,7 @@ sources:
 
 # CPCR — Complementary Product Category Rules w obliczeniach LCA dla wyrobów budowlanych
 
-CPR 2024/3110 przewiduje, że deklarowanie właściwości środowiskowych wyrobów budowlanych — w tym **śladu węglowego (GWP — Global Warming Potential)** — stanie się obowiązkiem. Obowiązek aktywuje się dla każdej rodziny wyrobów po zakończeniu okresu koegzystencji (zazwyczaj 12–36 miesięcy) następującego po publikacji nowej normy zharmonizowanej (hTS — harmonized Technical Specification) w Dzienniku Urzędowym UE — na marzec 2026 żadna taka norma nie została jeszcze opublikowana. Kluczowym narzędziem do obliczenia tych danych jest **analiza cyklu życia (LCA — Life Cycle Assessment)**, której wyniki mogą być udokumentowane w formie Deklaracji Środowiskowej Wyrobu (EPD — Environmental Product Declaration). Jednak sama norma EN 15804+A2 nie wystarczy. Dla każdej grupy wyrobów konieczne jest zastosowanie **CPCR — Complementary Product Category Rules** (uzupełniających zasad kategorii wyrobu).
+CPR 2024/3110 przewiduje, że deklarowanie właściwości środowiskowych wyrobów budowlanych — w tym **śladu węglowego (GWP — Global Warming Potential)** — stanie się obowiązkiem. Obowiązek rozpoczyna się dla każdej rodziny wyrobów rok po przyjęciu przez Komisję aktu wykonawczego, który wprowadza obowiązek stosowania nowej normy zharmonizowanej (hTS — harmonised technical specification), chyba że akt wskaże późniejszą datę (art. 95 ust. 9). Na marzec 2026 żadna taka norma nie została jeszcze opublikowana. Kluczowym narzędziem do obliczenia tych danych jest **analiza cyklu życia (LCA — Life Cycle Assessment)**, której wyniki mogą być udokumentowane w formie Deklaracji Środowiskowej Wyrobu (EPD — Environmental Product Declaration). Jednak sama norma EN 15804+A2 nie wystarczy. Dla każdej grupy wyrobów konieczne jest zastosowanie **CPCR — Complementary Product Category Rules** (uzupełniających zasad kategorii wyrobu).
 
 ## Czym są CPCR?
 
@@ -85,7 +85,7 @@ CPCR określa, jakie dane **pierwotne (primary data)** producent musi zebrać sa
 
 ## CPCR a obowiązek deklaracji GWP w CPR 2024/3110
 
-Zgodnie z CPR 2024/3110 producenci wyrobów budowlanych będą zobowiązani do deklarowania wskaźnika **GWP-total (Global Warming Potential)** jako obowiązkowej właściwości użytkowej. Obowiązek aktywuje się dla danej rodziny wyrobów dopiero po zakończeniu okresu koegzystencji po publikacji nowej normy zharmonizowanej (hTS) w Dz.U. UE — dla poszczególnych rodzin wyrobów przewiduje się lata **2027–2030** (z uwzględnieniem 12–36 mies. okresu koegzystencji), choć żadna hTS nie została jeszcze opublikowana (stan: marzec 2026).
+Zgodnie z CPR 2024/3110 producenci wyrobów budowlanych będą zobowiązani do deklarowania wskaźnika **GWP-total (Global Warming Potential)** jako obowiązkowej właściwości użytkowej. Obowiązek rozpoczyna się dla danej rodziny wyrobów rok po przyjęciu aktu wykonawczego, chyba że akt wskaże późniejszą datę. Żadna hTS nie została jeszcze opublikowana (stan: marzec 2026).
 
 **EPD oparta na CPCR** jest uznawana jako referencyjny dokument do wykazania tej właściwości. Bez prawidłowego CPCR:
 - EPD może zostać odrzucona przez weryfikatora
@@ -134,7 +134,7 @@ W każdym przypadku wybór i uzasadnienie PCR muszą być udokumentowane w rapor
 
 ## Podsumowanie
 
-CPCR to kluczowy element normatywny, bez którego poprawna EPD dla wyrobu budowlanego nie jest możliwa. Ich znaczenie rośnie wprost proporcjonalnie do zaostrzania wymagań środowiskowych CPR 2024/3110. Producenci planujący deklarowanie GWP — a gdy dla ich wyrobów wejdzie w życie nowa hTS, będą musieli — powinni już teraz zidentyfikować właściwy CPCR dla swoich wyrobów i uwzględnić go w harmonogramie przygotowania do certyfikacji.
+CPCR to kluczowy element normatywny, bez którego poprawna EPD dla wyrobu budowlanego nie jest możliwa. Ich znaczenie rośnie wprost proporcjonalnie do zaostrzania wymagań środowiskowych CPR 2024/3110. Producenci będą musieli deklarować GWP rok po przyjęciu aktu wykonawczego dla ich rodziny wyrobów, chyba że akt wskaże późniejszą datę. Już teraz powinni zidentyfikować właściwy CPCR dla swoich wyrobów i uwzględnić go w harmonogramie przygotowania do certyfikacji.
 
 ---
 

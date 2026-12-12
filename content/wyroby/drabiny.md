@@ -57,12 +57,12 @@ Komisja Europejska sygnalizuje, że rodzina 36 może zostać połączona z rodzi
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Dla rodziny 36 obowiązują systemy AVS (Assessment and Verification of Constancy of Performance) nr **3** i **4**:
 
 - **System AVS 4** – dla drabin o prostszym profilu właściwości (drabiny do niskich instalacji, standardowe stalowe bez systemu bezpieczeństwa): producent samodzielnie wykonuje badania wstępne i prowadzi ZKP.
-- **System AVS 3** – w modelu docelowym będzie dotyczył drabin na znacznych wysokościach (> 3 m), z koszem ochronnym lub szyną bezpieczeństwa, w obiektach użyteczności publicznej. Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do czasu publikacji odpowiedniej hTS producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
+- **System AVS 3** – w modelu docelowym będzie dotyczył drabin na znacznych wysokościach (> 3 m), z koszem ochronnym lub szyną bezpieczeństwa, w obiektach użyteczności publicznej. Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do dnia rozpoczęcia nowych obowiązków producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP.
 
 **System 3+** – walidacja danych środowiskowych (wyników LCA) dla producentów deklarujących właściwości środowiskowe drabin stalowych lub aluminiowych (GWP stali i aluminium, udział metali z recyklingu).
 
@@ -112,7 +112,7 @@ Rodzina 36 jest **całkowicie nową rodziną** – nie istniała w CPR 305/2011.
 | Rozpoczęcie stosowania przepisów ramowych | **8 stycznia 2026** |
 | Obowiązek stosowania kar przez państwa członkowskie | **8 stycznia 2027** |
 
-Producenci drabin trwałych wchodzą na nowy rynek regulacyjny – wiele firm dotychczas nie podlegało CPR. W praktyce już teraz warto uporządkować dokumentację, badania i proces certyfikacji, ale zakres obowiązków produktowych będzie zależał od publikacji odpowiedniej hTS i harmonogramu jej wejścia w życie dla tej rodziny.
+Producenci drabin trwałych wchodzą na nowy rynek regulacyjny – wiele firm dotychczas nie podlegało CPR. W praktyce już teraz warto uporządkować dokumentację, badania i proces certyfikacji, ale nowe obowiązki rozpoczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę.
 
 ## Przykłady wyrobów i zastosowania
 

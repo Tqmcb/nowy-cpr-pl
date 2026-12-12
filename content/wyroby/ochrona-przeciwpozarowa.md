@@ -55,7 +55,7 @@ Rodzina 35 dzieli się na cztery główne podkategorie:
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Rodzina 35 jako całość objęta jest **systemem AVS 1** – jednym z najbardziej rygorystycznych w CPR:
 
@@ -128,7 +128,7 @@ Czasy odporności: 15, 20, 30, 45, 60, 90, 120, 180, 240 minut.
 - [ ] Opracować tablice zastosowań (Field of Application) dla wszystkich deklarowanych konfiguracji
 - [ ] Uzyskać certyfikat zgodności AVS 1 od jednostki notyfikowanej
 - [ ] Wdrożyć ZKP i poddać ją stałemu nadzorowi jednostki notyfikowanej
-- [ ] Przygotować wzór przyszłego DoP&C z miejscem na certyfikat jako załącznik po publikacji odpowiedniej hTS
+- [ ] Przygotować wzór przyszłego DoP&C z miejscem na certyfikat jako załącznik, do stosowania od dnia rozpoczęcia nowych obowiązków dla tej rodziny wyrobów
 - [ ] Walidacja danych środowiskowych przez JN (System AVS 3+) dla deklaracji GWP w DoP&C
 - [ ] Oznaczyć wyrób CE i udostępnić DoP&C cyfrowo (kod QR)
 - [ ] Ocenić substancje niebezpieczne w składzie i zadeklarować w kontekście BWR 7

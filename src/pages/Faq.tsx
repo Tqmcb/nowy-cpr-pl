@@ -57,14 +57,14 @@ const FAQ_DATA: FaqItem[] = [
   {
     question: "Co to jest CPR 2024/3110 i czym różni się od CPR 305/2011?",
     answer:
-      "Rozporządzenie (UE) 2024/3110 (CPR 2024) to nowe rozporządzenie o wyrobach budowlanych, które docelowo zastąpi Rozporządzenie 305/2011. Kluczowe zmiany, wchodzące w życie stopniowo po publikacji nowych zharmonizowanych specyfikacji technicznych (hTS), to: zastąpienie Deklaracji Właściwości Użytkowych (DoP) nową Deklaracją Właściwości Użytkowych i Zgodności (DoP&C), nowy system oceny AVS zamiast AVCP, obowiązkowe deklarowanie GWP (potencjału globalnego ocieplenia), wprowadzenie Cyfrowego Paszportu Produktu (DPP) oraz rozszerzone obowiązki dla importerów i dystrybutorów. **Uwaga**: Dopóki nie zostaną opublikowane hTS dla danej rodziny wyrobów, producenci nadal stosują dotychczasowe normy hEN i systemy AVCP.",
+      "Rozporządzenie (UE) 2024/3110 (CPR 2024) to nowe rozporządzenie o wyrobach budowlanych, które docelowo zastąpi Rozporządzenie 305/2011. Kluczowe zmiany, wprowadzane osobno dla każdej rodziny wyrobów, to: zastąpienie Deklaracji Właściwości Użytkowych (DoP) nową Deklaracją Właściwości Użytkowych i Zgodności (DoP&C), nowy system oceny AVS zamiast AVCP, obowiązkowe deklarowanie GWP (potencjału globalnego ocieplenia), wprowadzenie Cyfrowego Paszportu Produktu (DPP) oraz rozszerzone obowiązki dla importerów i dystrybutorów. **Uwaga**: Obowiązek sporządzania DoP&C zaczyna się rok po przyjęciu przez Komisję aktu wykonawczego dla danej rodziny wyrobów, chyba że akt wskaże późniejszą datę. DPP ma odrębny termin: 18 miesięcy po wejściu w życie aktu delegowanego ustanawiającego system paszportów, i obejmie wyroby podlegające nowej hTS lub nowemu EAD. Do czasu rozpoczęcia nowych obowiązków producenci stosują dotychczasowe normy hEN i systemy AVCP.",
     category: "ogolne",
     keywords: ["CPR", "305/2011", "2024/3110", "zmiana", "nowe rozporządzenie"],
   },
   {
     question: "Kiedy nowe przepisy CPR 2024 zaczęły obowiązywać?",
     answer:
-      "CPR 2024 wszedł w życie 7 stycznia 2025 r. (20 dni po publikacji w Dz.U. UE w dniu 18 grudnia 2024 r.). Od 8 stycznia 2026 r. stosuje się przepisy ramowe: definicje, ramy instytucjonalne oraz zasady nadzoru rynku. **Jednak konkretne obowiązki produktowe** — wystawianie DoP&C zamiast DoP, stosowanie systemu AVS i nowe oznakowanie CE — wchodzą w życie **dopiero po opublikowaniu nowych zharmonizowanych specyfikacji technicznych (hTS)** dla danej rodziny wyrobów. Do tego czasu producenci stosują dotychczasowe normy hEN i wystawiają DoP na starych zasadach. Sankcje za naruszenia obowiązują od 8 stycznia 2027 r. Okres przejściowy kończy się 8 stycznia 2040 r. (pełne uchylenie CPR 305/2011).",
+      "CPR 2024 wszedł w życie 7 stycznia 2025 r. (20 dni po publikacji w Dz.U. UE w dniu 18 grudnia 2024 r.). Część przepisów, w tym definicje, stosuje się od 7 stycznia 2025 r. Ogólną datą rozpoczęcia stosowania rozporządzenia jest 8 stycznia 2026 r. **Jednak konkretne obowiązki produktowe** — wystawianie DoP&C zamiast DoP, stosowanie systemu AVS i nowe oznakowanie CE — zaczynają się **rok po przyjęciu przez Komisję aktu wykonawczego dla danej rodziny wyrobów**, chyba że akt wskaże późniejszą datę (art. 95 ust. 9). Do tego czasu producenci stosują dotychczasowe normy hEN i wystawiają DoP na starych zasadach. Sankcje za naruszenia obowiązują od 8 stycznia 2027 r. Okres przejściowy kończy się 8 stycznia 2040 r. (pełne uchylenie CPR 305/2011).",
     category: "ogolne",
     keywords: ["termin", "data", "wejście w życie", "okres przejściowy", "2025", "2026"],
   },
@@ -80,7 +80,7 @@ const FAQ_DATA: FaqItem[] = [
   {
     question: "Czy potrzebuję jednostki notyfikowanej (JN) do certyfikacji?",
     answer:
-      "To zależy od systemu oceny przypisanego do Twojego wyrobu. **Uwaga**: Nowy system AVS (z CPR 2024) zacznie obowiązywać dla danego wyrobu dopiero po publikacji odpowiedniej hTS. Do tego czasu obowiązuje dotychczasowy system AVCP z CPR 305/2011. Docelowo w systemach **AVS 1+** i **AVS 1** — tak, potrzebujesz certyfikatu właściwości użytkowych i zgodności wydanego przez jednostkę notyfikowaną (JN). W **AVS 2+** — JN certyfikuje system FPC. W **AVS 3** — JN wydaje certyfikat wyrobu na podstawie ITT przeprowadzonego przez notyfikowane laboratorium (NTL). W nowym **AVS 3+** — JN wydaje raport walidacyjny danych środowiskowych (LCA). W **AVS 4** — producent samodzielnie deklaruje właściwości. System AVCP/AVS danego wyrobu znajdziesz w obowiązującej normie hEN lub w Załączniku IX do CPR 2024.",
+      "To zależy od systemu oceny przypisanego do Twojego wyrobu. **Uwaga**: Nowy system AVS (z CPR 2024) zacznie obowiązywać dla danego wyrobu rok po przyjęciu aktu wykonawczego dla jego rodziny, chyba że akt wskaże późniejszą datę. Do tego czasu obowiązuje dotychczasowy system AVCP z CPR 305/2011. Docelowo w systemach **AVS 1+** i **AVS 1** — tak, potrzebujesz certyfikatu właściwości użytkowych i zgodności wydanego przez jednostkę notyfikowaną (JN). W **AVS 2+** — JN certyfikuje system FPC. W **AVS 3** — JN wydaje certyfikat wyrobu na podstawie ITT przeprowadzonego przez notyfikowane laboratorium (NTL). W nowym **AVS 3+** — JN wydaje raport walidacyjny danych środowiskowych (LCA). W **AVS 4** — producent samodzielnie deklaruje właściwości. System AVCP/AVS danego wyrobu znajdziesz w obowiązującej normie hEN lub w Załączniku IX do CPR 2024.",
     category: "producent",
     keywords: ["jednostka notyfikowana", "JN", "certyfikat", "AVS 1+", "AVS 1", "AVS 3", "AVS 4"],
   },
@@ -110,7 +110,7 @@ const FAQ_DATA: FaqItem[] = [
   {
     question: "Czym system AVS różni się od starego AVCP?",
     answer:
-      "System AVS (Assessment and Verification System) **docelowo zastąpi** stary AVCP z CPR 305/2011, ale dopiero po publikacji nowych hTS dla danej rodziny wyrobów. Do tego czasu obowiązują dotychczasowe systemy AVCP. Główne różnice między AVS a AVCP są następujące: **Nowy system 3+** — szósty poziom (wcześniej w AVCP było 5: 1+, 1, 2+, 3, 4) przeznaczony do walidacji danych środowiskowych (LCA, GWP, EPD); JN wydaje raport walidacyjny zamiast certyfikatu wyrobu. **Nowa rola JN w AVS 3**: JN wydaje pełny certyfikat właściwości użytkowych i zgodności wyrobu (w starym AVCP 3 NTL wydawało tylko raport z badań — bez certyfikatu i bez numeru JN w oznakowaniu CE). **AVS 4 z elementem nadzoru rynku**: producent nadal deklaruje sam, ale organy nadzoru mogą zlecić JN badanie próbek po wprowadzeniu wyrobu do obrotu. Systemy 1+, 1 i 2+ działają zasadniczo jak w AVCP. Wszystkie systemy AVS są zdefiniowane w Załączniku IX CPR 2024. **Uwaga (maj 2026)**: projekt aktu delegowanego KE przypisującego systemy AVS do rodzin wyrobów z Załącznika VII pozostaje w fazie konsultacji (rewizja XII 2025) i nie został jeszcze formalnie przyjęty.",
+      "System AVS (Assessment and Verification System) **docelowo zastąpi** stary AVCP z CPR 305/2011, ale dopiero rok po przyjęciu aktu wykonawczego dla danej rodziny wyrobów, chyba że akt wskaże późniejszą datę. Do tego czasu obowiązują dotychczasowe systemy AVCP. Główne różnice między AVS a AVCP są następujące: **Nowy system 3+** — szósty poziom (wcześniej w AVCP było 5: 1+, 1, 2+, 3, 4) przeznaczony do walidacji danych środowiskowych (LCA, GWP, EPD); JN wydaje raport walidacyjny zamiast certyfikatu wyrobu. **Nowa rola JN w AVS 3**: JN wydaje pełny certyfikat właściwości użytkowych i zgodności wyrobu (w starym AVCP 3 NTL wydawało tylko raport z badań — bez certyfikatu i bez numeru JN w oznakowaniu CE). **AVS 4 z elementem nadzoru rynku**: producent nadal deklaruje sam, ale organy nadzoru mogą zlecić JN badanie próbek po wprowadzeniu wyrobu do obrotu. Systemy 1+, 1 i 2+ działają zasadniczo jak w AVCP. Wszystkie systemy AVS są zdefiniowane w Załączniku IX CPR 2024. **Uwaga (maj 2026)**: projekt aktu delegowanego KE przypisującego systemy AVS do rodzin wyrobów z Załącznika VII pozostaje w fazie konsultacji (rewizja XII 2025) i nie został jeszcze formalnie przyjęty.",
     category: "certyfikacja",
     keywords: ["AVS", "AVCP", "system oceny", "1+", "2+", "3+", "zmiana"],
   },
@@ -124,7 +124,7 @@ const FAQ_DATA: FaqItem[] = [
   {
     question: "Co to jest ZKP (Zakładowa Kontrola Produkcji / FPC)?",
     answer:
-      "ZKP (FPC — Factory Production Control) to stały, wewnętrzny system kontroli produkcji prowadzony przez producenta, zgodny z wymaganiami odpowiedniej normy zharmonizowanej. Obejmuje: kontrolę surowców, monitorowanie procesu produkcji, badania wyrobu gotowego, kalibrację sprzętu, zarządzanie reklamacjami i działania korygujące. Obecnie, według AVCP z CPR 305/2011, w systemie 1+ i 1 ZKP jest poddawany inspekcji przez JN. Docelowo, według AVS z CPR 2024, po publikacji hTS zasady pozostaną podobne, ale zmieni się numeracja systemów. Dokumentacja ZKP musi być przechowywana przez co najmniej 10 lat.",
+      "ZKP (FPC — Factory Production Control) to stały, wewnętrzny system kontroli produkcji prowadzony przez producenta, zgodny z wymaganiami odpowiedniej normy zharmonizowanej. Obejmuje: kontrolę surowców, monitorowanie procesu produkcji, badania wyrobu gotowego, kalibrację sprzętu, zarządzanie reklamacjami i działania korygujące. Obecnie, według AVCP z CPR 305/2011, w systemie 1+ i 1 ZKP jest poddawany inspekcji przez JN. Docelowo, według AVS z CPR 2024, zasady pozostaną podobne, ale zmieni się numeracja systemów. Dokumentacja ZKP musi być przechowywana przez co najmniej 10 lat.",
     category: "certyfikacja",
     keywords: ["ZKP", "FPC", "kontrola produkcji", "inspekcja", "audyt"],
   },
@@ -133,7 +133,7 @@ const FAQ_DATA: FaqItem[] = [
   {
     question: "Co to jest DoP&C i czym różni się od starego DoP?",
     answer:
-      "DoP&C (Deklaracja Właściwości Użytkowych i Zgodności) to nowy dokument wprowadzony przez CPR 2024, który **docelowo zastąpi** dotychczasową Deklarację Właściwości Użytkowych (DoP). **Ważne**: Obowiązek wystawiania DoP&C zamiast DoP wchodzi w życie dopiero po opublikowaniu nowej zharmonizowanej specyfikacji technicznej (hTS) dla danej rodziny wyrobów. Do tego czasu producenci wystawiają DoP na dotychczasowych zasadach. **Kluczowe różnice między DoP&C a DoP**: DoP&C łączy deklarację właściwości użytkowych z deklaracją zgodności. Zawiera dodatkowe informacje o substancjach niebezpiecznych (SVHC), danych środowiskowych (GWP — po wejściu w życie hTS) oraz danych do DPP. Wzór DoP&C jest ustandaryzowany w Załączniku V CPR 2024.",
+      "DoP&C (Deklaracja Właściwości Użytkowych i Zgodności) to nowy dokument wprowadzony przez CPR 2024, który **docelowo zastąpi** dotychczasową Deklarację Właściwości Użytkowych (DoP). **Ważne**: Obowiązek wystawiania DoP&C zamiast DoP rozpoczyna się rok po przyjęciu przez Komisję aktu wykonawczego dla danej rodziny wyrobów, chyba że akt wskaże późniejszą datę. Do tego czasu producenci wystawiają DoP na dotychczasowych zasadach. **Kluczowe różnice między DoP&C a DoP**: DoP&C łączy deklarację właściwości użytkowych z deklaracją zgodności. Zawiera dodatkowe informacje o substancjach niebezpiecznych (SVHC), danych środowiskowych (GWP) oraz danych do DPP. Wzór DoP&C jest ustandaryzowany w Załączniku V CPR 2024.",
     category: "dokumentacja",
     keywords: ["DoP&C", "DoP", "deklaracja", "deklaracja zgodności", "wzór"],
   },
@@ -163,7 +163,7 @@ const FAQ_DATA: FaqItem[] = [
   {
     question: "Co z wyrobami z ETA? Czy moja ETA nadal jest ważna?",
     answer:
-      "Europejskie Oceny Techniczne (ETA) wydane na podstawie CPR 305/2011 pozostają ważne w okresie przejściowym. **Kluczowe terminy**: Istniejące ETA wydane przed 8 stycznia 2026 r. mogą być stosowane do zakończenia ich ważności lub do **9 stycznia 2031 r.** (co nastąpi wcześniej). Po tej dacie ETA oparte na starych EAD tracą moc i producent musi uzyskać nową ETA lub przejść na normę zharmonizowaną. Nowe ETA będą wydawane na podstawie Europejskich Dokumentów Oceny (EAD) zgodnych z CPR 2024.",
+      "Europejskie Oceny Techniczne (ETA) wydane na podstawie CPR 305/2011 pozostają ważne w okresie przejściowym. **Kluczowe terminy**: Europejskie Dokumenty Oceny (EAD) z wykazu opublikowanego do 8 stycznia 2026 r. zachowują ważność do **9 stycznia 2031 r.**, chyba że wygasły wcześniej z innych powodów. Na podstawie ETA wydanych według tych EAD wyroby można wprowadzać do obrotu najpóźniej do **9 stycznia 2036 r.** (art. 95 ust. 4). Możliwość ta ustaje wcześniej, gdy nowa zharmonizowana specyfikacja techniczna obejmie ten sam wyrób i to samo zamierzone zastosowanie (art. 95 ust. 5). Na podstawie EAD z tego wykazu można nadal wydawać nowe ETA w okresie ważności EAD.",
     category: "eta-normy",
     keywords: ["ETA", "EAD", "ocena techniczna", "ważność", "2031"],
   },
@@ -186,14 +186,14 @@ const FAQ_DATA: FaqItem[] = [
   {
     question: "Czy deklarowanie GWP jest już obowiązkowe?",
     answer:
-      "**Jeszcze nie** — ale będzie. Obowiązkowe deklarowanie potencjału globalnego ocieplenia (GWP) wyrobu wejdzie w życie po opublikowaniu odpowiednich hTS (zharmonizowanych specyfikacji technicznych) dla danej rodziny wyrobów. Przewidywany termin: **2028+** dla pierwszych rodzin. Producenci powinni już teraz przygotowywać dane LCA (Life Cycle Assessment) i EPD (Environmental Product Declaration) zgodnie z EN 15804+A2. Metodyka obliczania GWP musi być zgodna z normami ISO 14040/44 i EN 15804.",
+      "**Jeszcze nie** — ale będzie. Obowiązkowe deklarowanie potencjału globalnego ocieplenia (GWP) wyrobu rozpocznie się rok po przyjęciu przez Komisję aktu wykonawczego dla danej rodziny wyrobów, chyba że akt wskaże późniejszą datę (art. 95 ust. 9). Według planu prac Komisji akt wykonawczy dotyczący pierwszych nowych norm dla cementu ma zostać przyjęty w IV kwartale 2027 r. Jeżeli Komisja dotrzyma tego terminu, producenci cementów objętych aktem będą musieli deklarować GWP od IV kwartału 2028 r. Producenci powinni już teraz przygotowywać dane LCA (Life Cycle Assessment) i EPD (Environmental Product Declaration) zgodnie z EN 15804+A2. Metodyka obliczania GWP musi być zgodna z normami ISO 14040/44 i EN 15804.",
     category: "srodowisko",
     keywords: ["GWP", "ocieplenie", "globalny", "CO2", "deklaracja środowiskowa", "LCA"],
   },
   {
     question: "Co to jest EPD i czy jest obowiązkowa?",
     answer:
-      "EPD (Environmental Product Declaration / Deklaracja Środowiskowa Produktu) to standardowy dokument opisujący wpływ wyrobu na środowisko w całym cyklu życia. Opracowywana wg EN 15804+A2. **Obecnie**: EPD nie jest obowiązkowa na mocy CPR, ale jest coraz częściej wymagana w przetargach publicznych (GPP — Green Public Procurement) i certyfikacji budynków (BREEAM, LEED). **W przyszłości**: CPR 2024 uczyni dane środowiskowe (w tym GWP z EPD) obowiązkowymi po wejściu w życie nowych hTS. Warto przygotować EPD już teraz.",
+      "EPD (Environmental Product Declaration / Deklaracja Środowiskowa Produktu) to standardowy dokument opisujący wpływ wyrobu na środowisko w całym cyklu życia. Opracowywana wg EN 15804+A2. **Obecnie**: EPD nie jest obowiązkowa na mocy CPR, ale jest coraz częściej wymagana w przetargach publicznych (GPP — Green Public Procurement) i certyfikacji budynków (BREEAM, LEED). **W przyszłości**: CPR 2024 uczyni dane środowiskowe (w tym GWP z EPD) obowiązkowymi osobno dla każdej rodziny wyrobów: rok po przyjęciu aktu wykonawczego, chyba że akt wskaże późniejszą datę. Warto przygotować EPD już teraz.",
     category: "srodowisko",
     keywords: ["EPD", "deklaracja środowiskowa", "EN 15804", "BREEAM", "LEED", "przetarg"],
   },

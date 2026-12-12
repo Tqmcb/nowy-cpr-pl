@@ -31,11 +31,11 @@ Rodzina obejmuje: płyty gipsowo-kartonowe (GKB – standardowe, GKF – ogniood
 
 ## System AVS i certyfikacja
 
-> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Dla danej rodziny wyrobów obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe będą stosowane dopiero po publikacji odpowiedniej hTS; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
+> **Uwaga:** Poniższy opis pokazuje model docelowy CPR 2024/3110. Obowiązki takie jak DoP&C, AVS, nowe oznakowanie CE i wymogi środowiskowe zaczną się rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę; do tego czasu co do zasady stosuje się hEN, AVCP i DoP.
 
 Wyroby gipsowe podlegają systemowi **AVS 3 lub AVS 4**:
 
-**System AVS 3** będzie w modelu docelowym stosowany dla płyt gipsowo-kartonowych (EN 520), płyt gipsowo-włóknowych (EN 15283-1, EN 15283-2) i kompozytowych paneli gipsowych (EN 13950). Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do czasu publikacji odpowiedniej hTS producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP. Jest to kierunek właściwy dla wiodących producentów (Knauf, Saint-Gobain/Rigips, Siniat) operujących w trybie ciągłej produkcji masowej.
+**System AVS 3** będzie w modelu docelowym stosowany dla płyt gipsowo-kartonowych (EN 520), płyt gipsowo-włóknowych (EN 15283-1, EN 15283-2) i kompozytowych paneli gipsowych (EN 13950). Istotny będzie udział notyfikowanego laboratorium technicznego (NTL) w badaniu typu. Do dnia rozpoczęcia nowych obowiązków producenci tej rodziny zasadniczo działają jednak według obowiązujących hEN, AVCP i DoP. Jest to kierunek właściwy dla wiodących producentów (Knauf, Saint-Gobain/Rigips, Siniat) operujących w trybie ciągłej produkcji masowej.
 
 **System AVS 4** dotyczy tynków gipsowych i mas szpachlowych (EN 13279-1) oraz prostszych elementów gipsowych. Producent samodzielnie przeprowadza ITT, zarządza FPC i wydaje DoP&C bez zaangażowania jednostki notyfikowanej.
 
@@ -64,11 +64,11 @@ Dla tynków gipsowych (EN 13279-1):
 
 ## Zmiany względem CPR 305/2011
 
-**DoP → DoP&C**: Docelowo DoP&C zastąpi DoP po publikacji odpowiedniej hTS dla tej rodziny wyrobów. Do tego czasu producenci co do zasady pozostają przy DoP, ale dla dużych producentów (Knauf, Rigips) już teraz rozsądne jest przygotowanie wzorów DoP&C i sposobu cyfrowego udostępniania dokumentów.
+**DoP → DoP&C**: Docelowo DoP&C zastąpi DoP rok po przyjęciu przez Komisję aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę. Do tego czasu producenci co do zasady pozostają przy DoP, ale dla dużych producentów (Knauf, Rigips) już teraz rozsądne jest przygotowanie wzorów DoP&C i sposobu cyfrowego udostępniania dokumentów.
 
 **Właściwości środowiskowe – gips ma przewagę**: CPR 2024 jest szansą dla producentów gipsu. Gips jako materiał wykazuje szereg korzystnych cech środowiskowych: pełna możliwość recyklingu (gips z rozbiórki może być przetworzony i użyty ponownie – zamknięta pętla recyklingu Knauf, Rigips), niskie GWP w porównaniu z alternatywnymi wyrobami ściennymi, zdolność do regulacji wilgotności (pasywna klimatyzacja wnętrz), naturalny surowiec (anhydryt, alabaster) lub produkt uboczny odsiarczania (FGD gypsum – gips syntetyczny z elektrowni).
 
-Deklarowanie GWP dla płyt gipsowo-kartonowych (obowiązkowe po publikacji nowych hTS) będzie korzystne dla gipsu: typowe GWP dla 1 m² płyty GKB 12,5 mm wynosi ok. 2,5–4,0 kg CO₂ eq/m², co jest niskie w porównaniu z alternatywnymi rozwiązaniami.
+Deklarowanie GWP dla płyt gipsowo-kartonowych (obowiązkowe co do zasady rok po przyjęciu aktu wykonawczego) będzie korzystne dla gipsu: typowe GWP dla 1 m² płyty GKB 12,5 mm wynosi ok. 2,5–4,0 kg CO₂ eq/m², co jest niskie w porównaniu z alternatywnymi rozwiązaniami.
 
 **System 3+ dla walidacji danych środowiskowych**: Wiodący producenci gipsu w Polsce (Knauf, Rigips/Saint-Gobain, Siniat) już teraz posiadają programowe EPD branżowe. CPR 2024 daje im możliwość walidacji danych środowiskowych (wyników LCA) przez System 3+ – wydania raportu walidacyjnego przez jednostkę notyfikowaną, co podnosi wiarygodność danych w zamówieniach publicznych GPP.
 
@@ -80,7 +80,7 @@ Deklarowanie GWP dla płyt gipsowo-kartonowych (obowiązkowe po publikacji nowyc
 |---|---|
 | 8 stycznia 2026 | Rozpoczęcie stosowania przepisów ramowych CPR 2024/3110 |
 | 8 stycznia 2027 | Stosowanie sankcji (Art. 92); przygotowanie EPD intensywne |
-| ~2027 | Akty delegowane z obowiązkowym GWP dla wyrobów gipsowych |
+| Rok po przyjęciu aktu wykonawczego dla tej rodziny wyrobów, chyba że akt wskaże późniejszą datę | Początek obowiązku deklarowania GWP (art. 95 ust. 9) |
 | 9 stycznia 2031 | Wygasają EAD wydane na podstawie CPR 305/2011 |
 | 8 stycznia 2040 | Zakończenie pełnego okresu przejściowego |
 
